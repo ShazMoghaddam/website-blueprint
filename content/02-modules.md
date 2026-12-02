@@ -10,4 +10,4 @@ status: draft
 - Hybrids: businesses that book and sell
 - Which modules each business type needs
 - Chart: business types against modules, drawn with Bezel Charts' matrix chart
-- Our three examples, module by module
+- The three examples, module by module
