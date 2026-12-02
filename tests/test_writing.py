@@ -14,7 +14,13 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # Everything a reader sees, plus the code (em dashes count everywhere).
 PROSE = sorted(
-    [*ROOT.glob("content/*.md"), *ROOT.glob("*.md"), *ROOT.glob("blueprint/templates/*.html")]
+    [
+        *ROOT.glob("content/*.md"),
+        *ROOT.glob("*.md"),
+        *ROOT.glob("research/*.md"),
+        *ROOT.glob("data/*.md"),
+        *ROOT.glob("blueprint/templates/*.html"),
+    ]
 )
 ALL_TEXT = sorted(
     p
@@ -25,6 +31,9 @@ ALL_TEXT = sorted(
 )
 
 EM_DASH = "\u2014"  # written as a code so this file passes its own check
+
+# Names of organisations and reports keep their own spelling.
+PROPER_NAMES = ("Pew Research Center", "Consumer Search Behavior")
 
 # US spelling -> British spelling. Checked as whole words, ignoring case.
 US_TO_UK = {
@@ -64,6 +73,8 @@ def prose_lines(path: Path):
         line = re.sub(r"https?://\S+", " ", line)
         line = re.sub(r"<[^>]*>", " ", line)
         line = re.sub(r"\$\{\w+\}", " ", line)  # template placeholders
+        for name in PROPER_NAMES:
+            line = line.replace(name, " ")
         yield n, line
 
 

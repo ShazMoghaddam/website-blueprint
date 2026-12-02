@@ -11,4 +11,4 @@ status: draft
 - Accessibility from day one
 - Layout, type, colour and motion in 2026 (researched, with sources)
 - Speed and why it sells
-- Patterns for our three examples
+- Patterns for the three examples

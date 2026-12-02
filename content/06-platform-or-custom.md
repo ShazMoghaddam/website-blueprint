@@ -11,4 +11,4 @@ status: draft
 - What a custom build gives you, and what it costs to own
 - The middle ground: custom front, platform behind
 - Diagram: a decision flowchart
-- Our three examples: what we'd choose and why
+- The three examples: what I'd choose and why

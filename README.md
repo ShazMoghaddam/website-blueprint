@@ -10,7 +10,7 @@ A living blueprint for building modern websites for any business, big or small: 
 
 **[Read it online →](https://shazmoghaddam.github.io/website-blueprint/)** 11 chapters, light and dark, with search.
 
-**Contents:** [The chapters](#the-chapters) · [Three example businesses](#three-example-businesses) · [How it's built](#how-its-built) · [Run it](#run-it) · [Layout](#layout) · [Writing rules](#writing-rules)
+**Contents:** [The chapters](#the-chapters) · [Three example businesses](#three-example-businesses) · [Research and data](#research-and-data) · [How it's built](#how-its-built) · [Run it](#run-it) · [Layout](#layout) · [Writing rules](#writing-rules)
 
 ## The chapters
 
@@ -35,6 +35,13 @@ Three fictional businesses run through every chapter, so each idea is shown work
 - **Dog care:** books walks and day care, and sells food, treats and grooming products.
 - **Yoga studio:** books classes, sells memberships and class packs, and sells mats, bottles and bands.
 - **School:** shares news and term dates, handles admissions enquiries and takes payments for trips and clubs.
+
+## Research and data
+
+Trends and figures are researched on the web, never written from memory.
+
+- **[research/sources.md](research/sources.md):** what I found, in my own words, with a link and a date for every source and a note on scope (UK, US or global). It also lists what's still to research.
+- **[data/](data/README.md):** the figures behind the charts, one CSV per chart. Every row has a source, a link, a published date and the date I last checked it, plus an `estimate` column so my own estimates can never pass as sourced facts. `tests/test_data.py` enforces all of this.
 
 ## How it's built
 
@@ -79,12 +86,14 @@ blueprint/build.py    turns content/ into the site
 blueprint/templates/  the page template
 blueprint/assets/     CSS, the search script and the fonts
 docs/                 the built site, served by GitHub Pages (don't edit by hand)
-tests/                writing rules, chapter details, links and accessibility
+research/             research notes with dated sources
+data/                 chart figures, each row with its source and date
+tests/                writing rules, data sources, chapter details, links and accessibility
 ```
 
 ## Writing rules
 
-Plain English, British spelling and no em dashes. Every figure links to its source with a date, and anything that's our own estimate is labelled as one. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full list.
+Plain English, British spelling and no em dashes. Every figure links to its source with a date, and anything that's my own estimate is labelled as one. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full list.
 
 ## Licence
 

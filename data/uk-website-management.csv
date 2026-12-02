@@ -1,0 +1,25 @@
+method,size_band,share_pct,estimate,source,source_url,published,checked
+Mix of in-house and external,All businesses,29,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+Mix of in-house and external,Sole traders,27,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+Mix of in-house and external,Micro (1 to 9 staff),32,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+Mix of in-house and external,Small (10 to 49),40,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+Mix of in-house and external,Medium (50 to 249),42,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+Mix of in-house and external,Large (250+),36,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+Entirely in-house,All businesses,27,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+Entirely in-house,Sole traders,29,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+Entirely in-house,Micro (1 to 9 staff),23,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+Entirely in-house,Small (10 to 49),19,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+Entirely in-house,Medium (50 to 249),19,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+Entirely in-house,Large (250+),25,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+Entirely by an external developer or platform,All businesses,24,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+Entirely by an external developer or platform,Sole traders,23,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+Entirely by an external developer or platform,Micro (1 to 9 staff),26,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+Entirely by an external developer or platform,Small (10 to 49),26,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+Entirely by an external developer or platform,Medium (50 to 249),20,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+Entirely by an external developer or platform,Large (250+),12,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+In-house using a platform,All businesses,17,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+In-house using a platform,Sole traders,18,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+In-house using a platform,Micro (1 to 9 staff),16,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+In-house using a platform,Small (10 to 49),13,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+In-house using a platform,Medium (50 to 249),14,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02
+In-house using a platform,Large (250+),18,no,DSIT UK Business Data Survey 2026,https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026,2026-06-18,2026-12-02

@@ -1,0 +1,114 @@
+# Research notes and sources
+
+What I found when researching the blueprint in December 2026, in my own words, with a link and a date for every source. The chapters build on these notes. The figures used in charts are also in [`data/`](../data/README.md).
+
+**How to read this**
+
+- **Dates:** "published" is the date the source gives. Where a page shows no date, I say so and give the date I checked it.
+- **Scope:** UK, US or global is stated for every figure. US figures are a useful signal for the UK, not proof.
+- **Vendor research:** surveys by companies that sell the thing being measured (booking software, website builders) are marked as such. They're useful for direction, but I don't lean on their exact numbers.
+- **My take:** the "What this means" lines at the end of each section are my judgement, not the source's.
+
+**Contents:** [Design in 2026](#1-design-in-2026) · [Phones first](#2-phones-first) · [Paying online](#3-paying-online) · [Booking online](#4-booking-online) · [Being found: search, AI and reviews](#5-being-found-search-ai-and-reviews) · [Speed](#6-speed) · [Accessibility](#7-accessibility) · [Platforms](#8-platforms) · [UK businesses and their websites](#9-uk-businesses-and-their-websites) · [UK rules](#10-uk-rules) · [Still to research](#still-to-research)
+
+---
+
+## 1. Design in 2026
+
+- **Colour is back, as whole systems.** Figma's 2026 trends list puts bright, saturated palettes and high-contrast pairings ahead of muted tones. Webflow describes brands using a full, coherent colour system instead of a single accent colour. ([Figma, Top web design trends for 2026](https://www.figma.com/resource-library/web-design-trends/), no date shown, written late 2025, checked 2 Dec 2026; [Webflow, 8 web design trends to watch in 2026](https://webflow.com/blog/web-design-trends-2026), updated 23 Dec 2025)
+- **Type carries the story.** Both lists name big, bold, often animated or variable fonts in headlines and navigation. (Figma; Webflow, as above)
+- **Scan first, then dig in.** Webflow describes a "TL;DR" pattern, where a summary at the top gives the whole picture. It also describes copy cut to essentials and scrolling used as wayfinding, with progress cues. (Webflow, as above)
+- **Dark mode is expected,** often with a light/dark switch. Motion is mostly small and purposeful: micro-interactions and scroll-led stories that don't slow the page. (Figma, as above)
+- **Lean, sustainable pages** (lighter code, optimised images, efficient hosting) appear alongside accessibility and avoiding manipulative "dark patterns". (Figma, as above)
+- **Crafted, ownable details.** Webflow sees brands building their own visual effects so the look can't be copied from a template. It also sees hand-made or vintage art paired with modern interactions. (Webflow, as above)
+- **Evolution, not revolution.** IONOS sums up 2026 as building on earlier trends rather than reshaping the web. ([IONOS Digital Guide, web design trends 2026](https://www.ionos.co.uk/digitalguide/websites/web-design/webdesign-trends/), checked 2 Dec 2026)
+
+**What this means (my take):** use bold colour systems and confident type, a summary-first layout, built-in dark mode and calm, purposeful motion. Skip the "experimental navigation" trend (radial menus, hidden drawers) for small business sites. Visitors need to find opening times and the Book button without thinking.
+
+## 2. Phones first
+
+- **Most UK web traffic is now on phones:** 52.0% mobile, 43.6% desktop and 4.4% tablet in November 2026. ([StatCounter, UK platform share](https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/united-kingdom), November 2026, checked 2 Dec 2026)
+- **Local searches start on phones even more:** BrightLocal reports 73% of local business searches begin on a mobile device (US). ([BrightLocal, Local SEO statistics](https://brightlocal.com/reports/local-seo-statistics/), citing its Consumer Search Behavior 2026 study, checked 2 Dec 2026)
+
+**What this means (my take):** design and test on a phone first, especially booking and checkout. Put the main action within thumb reach.
+
+## 3. Paying online
+
+- **Digital wallets lead UK online spending.** Apple Pay, Google Pay and PayPal took 40% of UK e-commerce value in 2025 and are forecast to reach 50% by 2030. Credit cards took 23%, debit cards 22%, buy now pay later 8% and pay by bank 6%. ([Worldpay / Global Payments, Global Payments Report 2026](https://worldpay.com/en-GB/insights/articles/what-63000-shoppers-just-told-us-about-paying), published 31 Mar 2026, article 20 Apr 2026; method table from [Retail Times](https://retailtimes.co.uk/how-britain-pays-online-in-2026-cards-wallets-and-open-banking-in-one-table/), 19 Oct 2026)
+- **More than half of UK adults use a digital wallet,** and Worldpay expects double-digit growth both online and in store. (Worldpay, as above)
+- **Payment security rules favour hosted payment fields.** Since 31 March 2025, PCI DSS v4.0.1 requires sites that host or control their own payment page to manage and monitor every script on it. Merchants whose card entry is fully handled by the payment provider (the simpler "SAQ A" route) had those two script requirements removed. ([PCI Security Standards Council](https://blog.pcisecuritystandards.org/important-updates-announced-for-merchants-validating-to-self-assessment-questionnaire-a), 2025)
+
+**What this means (my take):** offer Apple Pay and Google Pay at checkout and when paying for bookings. Let the payment provider (such as Stripe) handle card entry, so the site never touches card details. That's safer and keeps the paperwork light.
+
+## 4. Booking online
+
+- **Hard booking loses customers.** In Zenoti's 2025 survey of 1,000 US salon and spa regulars, 71% said they had skipped booking at some point because it was too hard to reach someone or use the online system. *Vendor research, US.* ([Zenoti](https://www.zenoti.com/thecheckin/salon-medspa-booking-flow-revenue), 2025, checked 2 Dec 2026)
+- **People want to book and get reminders on their phones:** about 8 in 10 salon and spa customers said so in Zenoti's 2024 survey. *Vendor research, US.* (Zenoti, as above)
+
+**What this means (my take):** the booking flow is the product for dog care and yoga. Aim for three taps from "Book" to confirmed, wallet payment, instant confirmation and reminders, and easy self-service changes and cancellations.
+
+## 5. Being found: search, AI and reviews
+
+- **AI summaries mean fewer clicks.** In Pew's study of 900 US adults' real browsing (March 2025), people clicked a normal search result on 8% of visits to Google pages with an AI summary, against 15% without one. They clicked a link inside the summary only about 1% of the time, and ended their browsing more often after a summary (26% against 16%). ([Pew Research Center](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/), 22 Jul 2025)
+- **AI Mode is live in the UK.** Google began rolling out AI Mode, a chat-style search tab, to UK users on 28 July 2025. AI Overviews had already been in the UK since 2024. ([Google blog](https://blog.google/around-the-globe/google-europe/united-kingdom/ai-mode-search-uk/), 28 Jul 2025)
+- **People now ask AI for local recommendations.** The share of US consumers using AI tools to find local businesses jumped from 6% in 2025 to 45% in 2026. ([BrightLocal, Local Consumer Review Survey 2026](https://www.brightlocal.com/learn/local-consumer-review-survey/), 11 Feb 2026, 1,002 US adults)
+- **Reviews still decide, and they must be fresh.** 97% read reviews for local businesses, and 74% care about reviews from the last three months. Google was the most used review platform (71%), and Apple Maps nearly doubled to 27%. (BrightLocal, as above)
+- **A good review sends people to the website:** 54% visit the business's website after reading positive reviews, up from 32% in 2019. (BrightLocal, as above)
+- **Businesses are acting on it:** 52% of marketing leaders plan to prioritise optimising for AI-driven search and summaries in 2026. Survey of 1,000 marketing and technology leaders in the US, UK and Canada. ([Webflow, The 2026 State of the Website](https://www.webflow.com/resources/report/2026-state-of-the-website), with Vanson Bourne, released Oct 2025)
+
+**What this means (my take):** being found now means three things working together. First, a complete, active Google Business Profile with recent reviews. Second, clear, structured facts on the site (services, prices, hours, area) that both search engines and AI tools can read. Third, a fast site that turns the visit into a booking or a sale.
+
+## 6. Speed
+
+- **Phones lag behind.** The share of mobile sites with good Core Web Vitals (Google's measures of loading, responsiveness and stability) rose from 36% in 2023 to 44% in 2024 and 48% in 2025. Desktop reached 56%. ([HTTP Archive, Web Almanac 2025: Performance](https://almanac.httparchive.org/de/2025/performance), published 15 Jan 2026, updated 5 May 2026)
+
+**What this means (my take):** a site that passes Core Web Vitals on phones is still in the minority, so it's an easy way to beat competitors. Set a speed budget and check it before every launch.
+
+## 7. Accessibility
+
+- **Most sites still fail the basics.** WebAIM's scan of the top million home pages (February 2026) found detectable WCAG 2 failures on 95.9%, worse than 94.8% in 2025. That was the first rise after years of slow improvement. It found 56.1 errors per page on average, up from 51. ([WebAIM Million 2026](https://webaim.org/projects/million/), updated 30 Mar 2026)
+- **The same six failures every year:** low contrast text (83.9% of pages), missing image alt text (53.1%), missing form labels (51%), empty links (46.3%), empty buttons (30.6%) and missing page language (13.5%). (WebAIM, as above)
+- **The standard to build to is WCAG 2.2 AA.** WCAG 2.2 became a W3C Recommendation in October 2023, and the EU's accessibility standard EN 301 549 was updated in September 2026. ([W3C, WCAG 2.2](https://www.w3.org/TR/WCAG22/); [Level Access, European Accessibility Act](https://www.levelaccess.com/topics/laws-and-standards/european-union/european-accessibility-act), checked 2 Dec 2026)
+
+**What this means (my take):** all six common failures are cheap to avoid when they're built in from the start. That's a selling point: every site I build passes automated checks and a keyboard and screen reader test before launch.
+
+## 8. Platforms
+
+- **Hosted builders keep growing.** On 2 December 2026, WordPress ran 38.2% of all websites (57.2% of sites using a known platform), Shopify 5.5%, Wix 4.1%, Squarespace 2.4% and Webflow 0.8%. A third of sites (33.2%) use no detectable platform, which includes custom builds. ([W3Techs](https://w3techs.com/technologies/overview/content_management), 2 Dec 2026)
+- **Shopify sells well but books poorly.** Shopify relies on third-party apps for bookings, often at extra monthly cost. Squarespace includes scheduling suited to service businesses. ([NerdWallet, Shopify vs Squarespace](https://www.nerdwallet.com/business/software/learn/shopify-vs-squarespace), checked 2 Dec 2026)
+
+**What this means (my take):** platforms are the right answer more often than developers admit, especially for a straightforward shop. The case for a custom build gets strong for hybrids (bookings plus a shop plus memberships), where stacking apps on a platform gets costly, slow and awkward for the owner. Chapter 6 turns this into a decision guide.
+
+## 9. UK businesses and their websites
+
+- **78% of UK businesses have a website,** up from 68% in 2023-24. The figure is 76% for sole traders, 84% for micro businesses, 92% for small, 97% for medium and 99% for large businesses. Fieldwork with 4,450 businesses, October 2025 to January 2026. ([DSIT, UK Business Data Survey 2026](https://www.gov.uk/government/statistics/uk-business-data-survey-2026/uk-business-data-survey-2026), official statistics, 18 Jun 2026)
+- **The smallest businesses are catching up fastest:** micro businesses rose from 74% and sole traders from 65%. (DSIT, as above)
+- **Who looks after the site varies.** 29% use a mix of in-house and external help, 27% do it all in-house, 24% rely entirely on an external developer or platform and 17% do it in-house on a platform. (DSIT, as above)
+- **Few use cookies to collect personal data:** 12% of businesses that handle personal data and have a website, rising to 40% of large businesses. (DSIT, as above)
+
+**What this means (my take):** around a quarter of sole traders still have no website, and that's the market for dog walkers and small studios. Many businesses already split the work between themselves and outside help. That supports my pitch: a dashboard the owner can run, with me there for the bigger jobs.
+
+## 10. UK rules
+
+*Plain-English notes, not legal advice.*
+
+- **Data (Use and Access) Act 2025.** It became law on 19 June 2025 and came in stages. The ICO confirmed on 19 June 2026 that all its data protection provisions are now in force. ([ICO](https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/the-data-use-and-access-act-2025-what-does-it-mean-for-organisations), updated 19 Jun 2026; [GOV.UK](https://www.gov.uk/guidance/data-use-and-access-act-2025-data-protection-and-privacy-changes), 27 Jun 2025)
+- **Some cookies no longer need consent.** Low-risk uses such as first-party statistics (to understand how the site is used) and remembering appearance settings can now be set without asking. The statistics exemption is narrow: it doesn't cover analytics providers that combine your data with other data or use it for their own purposes. Advertising cookies still need consent, and visitors must still be told. ([ICO](https://ico.org.uk/about-the-ico/what-we-do/legislation-we-cover/data-use-and-access-act-2025/the-data-use-and-access-act-2025-what-does-it-mean-for-organisations), as above; [CMS law firm](https://cms.law/en/gbr/legal-updates/uk-data-protection-what-s-changed-what-s-next), checked 2 Dec 2026)
+- **Hidden fees and fake reviews are banned.** Since 6 April 2025, under the Digital Markets, Competition and Consumers Act 2024, prices must include unavoidable fees up front ("drip pricing" is banned). Fake or undisclosed incentivised reviews are banned too, and businesses must take reasonable steps to stop fake reviews appearing. The CMA can now fine directly, up to 10% of global turnover. ([CMS law firm](https://cms.law/en/gbr/legal-updates/the-dmcc-act-consumer-elements-come-into-force-from-6-april-2025), 2025; [Cooley](https://www.cooley.com/news/insight/2025/2025-04-14-new-uk-consumer-law-regime-comes-into-force), 14 Apr 2025; [CMS regulatory hub](https://cms.law/en/gbr/publication/cms-interactive-digital-markets-competition-and-consumer-law-regulatory-hub/cms-articles/consumer-law), checked 2 Dec 2026)
+- **The CMA is checking.** It swept over a hundred businesses to see whether they have a fake reviews policy, and sent advisory letters about pricing practices. ([Gowling WLG podcast](https://gowlingwlg.com/en/insights-resources/podcasts/2026/fake-reviews-and-pricing-under-the-dmcca-spotlight), 2026)
+- **Accessibility in UK law.** The Equality Act 2010 already expects reasonable adjustments for disabled people. The EU's European Accessibility Act has applied since 28 June 2025 to UK businesses selling to EU consumers. Microenterprises providing services (fewer than 10 staff and no more than €2 million turnover or balance sheet) are exempt, but businesses selling products are not. ([Lewis Silkin](https://www.lewissilkin.com/insights/2025/03/05/accessibility-directive-overview-and-compliance-102k2sk), 5 Mar 2025; [CCPC Ireland, microenterprise guidelines](https://www.ccpc.ie/business/enforcement/accessibility/european-accessibility-act-guidelines-for-microenterprises/), checked 2 Dec 2026)
+- **Schools must publish set information.** Maintained schools in England must publish specific information on their websites, for example their behaviour policy, governance details and, for secondary schools, careers information. Academies have their own list. ([DfE, What maintained schools must or should publish online](https://www.gov.uk/guidance/what-maintained-schools-must-publish-online), checked 2 Dec 2026)
+
+**What this means (my take):** the rules suit a well-built site. That means a simple cookie banner (or none, if the site only uses first-party statistics), total prices shown up front in booking and checkout, a published reviews policy and a review flow that can't be gamed, accessibility built in, and for schools, a statutory information section the school can keep up to date itself.
+
+---
+
+## Still to research
+
+These come up in later steps, and I'll research them when I write each chapter:
+
+- **Booking and membership tools** for dog care and yoga (such as Mindbody, Momence and Time To Pet): what they do, and when to connect one instead of building.
+- **School-specific needs:** parent payments, the public sector accessibility rules, and how they apply to maintained schools and academies.
+- **Google Business Profile:** current features for bookings, products and messages.
+- **AI chat and search on small business sites:** what's worth adding and what it costs to run safely.
+- **Modern browser features** that make the build lighter (view transitions, scroll-driven animation, container queries).

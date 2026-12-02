@@ -30,5 +30,5 @@ Three fictional businesses run through every chapter, so each idea is shown work
 ## How it stays honest
 
 - Trends and figures are researched on the web, never from memory, and every source shows a date.
-- Anything that's our own estimate says so.
+- Anything that's my own estimate says so.
 - It's a living document: the [changelog](https://github.com/ShazMoghaddam/website-blueprint/blob/main/CHANGELOG.md) records what changed and when.

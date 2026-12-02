@@ -27,10 +27,10 @@ The tests check the first two automatically.
 
 - **British spelling:** colour, organise, licence (the noun), centre.
 - **No em dashes.** Use a full stop, a comma, a colon or brackets instead.
-- **Plain English, outcome first.** Say what something does for the business before how it works.
-- **Every figure has a source with a date.** Link the source and say when it was published or checked, for example "(Ofcom, 2026)".
-- **Our own estimates are labelled.** If a number is a judgement rather than a sourced fact, say so: "Our estimate:".
-- **Example businesses are fictional.** Any resemblance to a real business is a mistake. Please tell us.
+- **Written as me, in plain English, outcome first.** First person ("I build…", "my estimate"). Say what something does for the business before how it works.
+- **Every figure has a source with a date.** Link the source and say when it was published or checked, for example "(Ofcom, 2026)". Figures used in charts go in `data/` with a source and date on every row; see [data/README.md](data/README.md). The tests check this.
+- **My own estimates are labelled.** If a number is a judgement rather than a sourced fact, say so: "My estimate:".
+- **Example businesses are fictional.** Any resemblance to a real business is a mistake. Please tell me.
 
 ## How a chapter works
 
