@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-root="${root}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${title}</title>
+<meta name="description" content="${description}">
+<meta name="author" content="Shaz Moghaddam">
+<link rel="canonical" href="${canonical}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Website Blueprint">
+<meta property="og:title" content="${title}">
+<meta property="og:description" content="${description}">
+<meta property="og:url" content="${canonical}">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0B1D36">
+<link rel="icon" href="${root}assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="${root}assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="${root}assets/site.css">
+<script src="${root}assets/site.js" defer></script>
+</head>
+<body class="${body_class}">
+<a class="skip" href="#content">Skip to the content</a>
+<div class="topbar">
+<div class="wrap">
+<a class="brand" href="${root}"><span class="mark" aria-hidden="true"></span>Website Blueprint</a>
+<div class="search" role="search" hidden>
+<label class="vh" for="q">Search the blueprint</label>
+<input id="q" type="search" placeholder="Search" autocomplete="off" spellcheck="false" aria-describedby="search-count" aria-controls="search-results">
+<kbd aria-hidden="true">/</kbd>
+<p id="search-count" class="vh" aria-live="polite"></p>
+<ol id="search-results" class="results" hidden></ol>
+</div>
+<a class="gh" href="${repo}">GitHub</a>
+</div>
+</div>
+${hero}
+<div class="layout">
+<details class="menu" open>
+<summary>Chapters</summary>
+<nav aria-label="Chapters">
+${nav}
+</nav>
+</details>
+<main id="content">
+${article}
+</main>
+</div>
+<footer>
+<div class="wrap">
+<p>Created by <strong>Shaz Moghaddam</strong> · London<br>
+<a href="https://shazmoghaddam.github.io/">Website</a> · <a href="https://www.linkedin.com/in/shazmoghaddam/">LinkedIn</a> · <a href="${repo}">Source on GitHub</a></p>
+<p>The example businesses are fictional. Nothing here is legal advice.</p>
+</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,96 @@
+# Website Blueprint
+
+[![Check](https://github.com/ShazMoghaddam/website-blueprint/actions/workflows/ci.yml/badge.svg)](https://github.com/ShazMoghaddam/website-blueprint/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Read online](https://img.shields.io/badge/read-online-B8400B)](https://shazmoghaddam.github.io/website-blueprint/)
+
+A living blueprint for building modern websites for any business, big or small: what visitors see and use, what the owner manages behind the scenes, how the work is sold and delivered, and how it's looked after once it's live.
+
+> I don't just build you a website. I build something your team finds easy to run and your customers find easy to use.
+
+**[Read it online →](https://shazmoghaddam.github.io/website-blueprint/)** 11 chapters, light and dark, with search.
+
+**Contents:** [The chapters](#the-chapters) · [Three example businesses](#three-example-businesses) · [How it's built](#how-its-built) · [Run it](#run-it) · [Layout](#layout) · [Writing rules](#writing-rules)
+
+## The chapters
+
+| # | Chapter | What it covers | Status |
+|---|---|---|---|
+| 01 | [The common base](content/01-the-common-base.md) | The shared foundation: customer site, owner dashboard, back end, database and connected services | Being written |
+| 02 | [Modules by business type](content/02-modules.md) | Shop, bookings, memberships, listings and enquiries, and which businesses need which | Being written |
+| 03 | [Design and user experience](content/03-design-and-ux.md) | Navigation, mobile first, accessibility and 2026 design trends | Being written |
+| 04 | [The owner dashboard](content/04-owner-dashboard.md) | Images, prices, stock, timetables and bookings, plus the booking and checkout flows | Being written |
+| 05 | [Modern features for 2026](content/05-modern-features.md) | One-tap payments, quick booking, smart search and chat, being found | Being written |
+| 06 | [Platform or custom build](content/06-platform-or-custom.md) | When Shopify, Squarespace or a booking tool wins, and when custom does | Being written |
+| 07 | [UK essentials](content/07-uk-essentials.md) | Privacy, cookies, accessibility, consumer rules and payments. Not legal advice | Being written |
+| 08 | [From first call to launch](content/08-client-journey.md) | Discovery, design, build, sign-off, launch, handover and training | Being written |
+| 09 | [Care and maintenance](content/09-care-and-maintenance.md) | Updates, backups, monitoring, support and change requests | Being written |
+| 10 | [How to talk about it](content/10-pitch.md) | The outcome-first pitch, with lines for each type of business | Being written |
+| 11 | [Plain-English glossary](content/11-glossary.md) | Developer and client terms, each with what it actually means | Being written |
+
+## Three example businesses
+
+Three fictional businesses run through every chapter, so each idea is shown working:
+
+- **Dog care:** books walks and day care, and sells food, treats and grooming products.
+- **Yoga studio:** books classes, sells memberships and class packs, and sells mats, bottles and bands.
+- **School:** shares news and term dates, handles admissions enquiries and takes payments for trips and clubs.
+
+## How it's built
+
+- **Chapters are Markdown** in `content/`. The number at the front of each file name sets the order; the rest becomes the page address (`03-design-and-ux.md` is published at `/design-and-ux/`).
+- **One build script** (`python -m blueprint.build`) turns them into a static, multi-page site in `docs/`, which GitHub Pages serves. It adds the chapter menu, previous and next links, a search index, a sitemap and a 404 page. The same input always gives the same output.
+- **Links between chapters are checked.** Write them as links to the file, such as `[hybrids](02-modules.md#hybrids)`. The build turns them into page addresses and stops with a clear message if the chapter or heading doesn't exist.
+- **Fast and private by design.** No trackers, no cookies, no font CDN: the fonts (Inter and JetBrains Mono, SIL Open Font Licence) are served from this repo. The only script is the search box, and it runs entirely in your browser.
+- **Checks on every pull request** ([Check](.github/workflows/ci.yml)): lint, British spelling, no em dashes, chapter details, every internal link and heading, accessibility basics (page language, one main heading per page, alt text, no repeated ids), and that `docs/` matches a fresh build.
+
+### What the chapter header does
+
+Each chapter starts with a short header. All three fields are required.
+
+```yaml
+---
+title: Design and user experience
+summary: One sentence, shown on the home page, under the title and in search results.
+status: draft   # draft or ready
+---
+```
+
+- `status: draft` shows a "Being written" badge on the home page, a hollow dot in the menu and a note at the top of the chapter.
+- Put a value in double quotes if it contains a colon, or the build stops and says so.
+- Use `##` and `###` for headings. The title is the page's only main heading, so a `#` in the text stops the build. `##` headings also appear under the chapter's name in the menu.
+
+## Run it
+
+```bash
+pip install -e ".[dev]"
+python -m blueprint.build        # writes the site to docs/
+python -m http.server -d docs    # open http://localhost:8000
+pytest                           # the same checks CI runs
+```
+
+Commit the updated `docs/` along with any change to `content/` or `blueprint/`. CI fails if they don't match.
+
+## Layout
+
+```text
+content/              the chapters, in Markdown (index.md is the home page)
+blueprint/build.py    turns content/ into the site
+blueprint/templates/  the page template
+blueprint/assets/     CSS, the search script and the fonts
+docs/                 the built site, served by GitHub Pages (don't edit by hand)
+tests/                writing rules, chapter details, links and accessibility
+```
+
+## Writing rules
+
+Plain English, British spelling and no em dashes. Every figure links to its source with a date, and anything that's our own estimate is labelled as one. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full list.
+
+## Licence
+
+[MIT](LICENSE)
+
+---
+
+Created by **Shaz Moghaddam** · London  
+[Website](https://shazmoghaddam.github.io/) · [LinkedIn](https://www.linkedin.com/in/shazmoghaddam/)

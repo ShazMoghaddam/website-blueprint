@@ -1,0 +1,22 @@
+version: 2
+updates:
+  # Python packages (Markdown, PyYAML and the test tools), in one pull request a month.
+  # When Bezel Charts joins in a later step it gets a pull request of its own, like the other repos.
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: monthly
+    labels: ["dependencies"]
+    groups:
+      python:
+        patterns: ["*"]
+
+  # The GitHub Actions in the workflows, in one pull request a month.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    labels: ["dependencies"]
+    groups:
+      github-actions:
+        patterns: ["*"]
