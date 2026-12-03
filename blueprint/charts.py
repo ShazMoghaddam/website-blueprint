@@ -339,14 +339,6 @@ PLATFORM_GROUP = {
 }
 
 
-KIND_COLOUR = {
-    "Open source, hosted anywhere": "blue",
-    "Shop platform": "orange",
-    "Website builder": "purple",
-    "Other platforms": "none",
-}
-
-
 def cms_share(theme: str) -> tuple[bc.Chart, Table]:
     rows = [r for r in read("cms-share.csv") if r["cms_share_pct"]]
     names = [r["platform"] for r in rows]
@@ -356,17 +348,19 @@ def cms_share(theme: str) -> tuple[bc.Chart, Table]:
     names.append("All other platforms")
     values.append(round(100 - sum(values), 1))
     kinds = [PLATFORM_GROUP.get(n, "Other platforms") for n in names]
-    chart = bc.bars(
+    # The values already add up to 100%, so Bezel Charts (1.15.0 and later) shows each tile's
+    # value alone instead of repeating it as a share.
+    chart = bc.treemap(
         values,
         labels=names,
-        horizontal=True,
-        show_values=True,
+        by=kinds,
         suffix="%",
         decimals=1,
-        color=",".join(THEMES[theme][KIND_COLOUR[k]] for k in kinds),
+        color=colours(theme, "blue", "orange", "purple", "none"),
         heading="Sites using a known platform, by platform",
         theme=theme,
         width=720,
+        height=300,
         id=f"cms-share-{theme}",
     )
     table = [[n, k, f"{v:g}%"] for n, k, v in zip(names, kinds, values, strict=True)]
@@ -516,12 +510,9 @@ def wordpress_vulnerabilities(theme: str) -> tuple[bc.Chart, Table]:
     rows = read("wordpress-vulnerabilities.csv")
     years = [r["year"] for r in rows]
     values = [int(r["new_vulnerabilities"]) for r in rows]
-    # Drawn in thousands so the axis reads 0, 5k, 10k, 15k (the table keeps the exact counts).
     chart = bc.area(
-        [v / 1000 for v in values],
+        values,
         labels=years,
-        suffix="k",
-        decimals=0,
         color=colours(theme, "pink"),
         heading="New security flaws found in WordPress and its add-ons, per year",
         theme=theme,
@@ -664,8 +655,9 @@ CHARTS = [
         name="cms-share",
         caption=(
             "WordPress runs more than half of the sites that use a known platform. Shopify, Wix "
-            "and Squarespace follow. Blue is open source, orange is a shop platform, purple is a "
-            "website builder and grey is everything else (my grouping). A third of all sites "
+            "and Squarespace follow. Each tile is sized by its share. Blue is open source, orange "
+            "is a shop platform, purple is a website builder and grey is everything else (my "
+            "grouping). A third of all sites "
             "use no platform that can be detected, which includes custom builds, so they "
             "aren't in this picture."
         ),

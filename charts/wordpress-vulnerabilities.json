@@ -2,7 +2,7 @@
   "name": "wordpress-vulnerabilities",
   "caption": "The number of new security flaws found each year in WordPress sites has more than doubled since 2022. Nine in ten were in plugins, the add-ons owners install. That's why updates can't wait for a quiet month.",
   "source": "Patchstack, via Colorlib, 2026-03-01; Patchstack, 2026-02-25.",
-  "alt": "New security flaws found in WordPress and its add-ons, per year: 1 series filled over 4 points. 2022 5k, 2023 6k, 2024 8k, 2025 11k",
+  "alt": "New security flaws found in WordPress and its add-ons, per year: 1 series filled over 4 points. 2022 4,528, 2023 5,948, 2024 7,966, 2025 11,334",
   "width": 720,
   "height": 242,
   "table": {

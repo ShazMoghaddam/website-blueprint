@@ -1,9 +1,19 @@
 {
   "options": {
-    "color": "#2F7FD8,#E0601B,#7A4FD6,#7A4FD6,#2F7FD8,#7A4FD6,#7A4FD6,#E4E1D8",
+    "color": "#2F7FD8,#E0601B,#7A4FD6,#E4E1D8",
     "decimals": 1,
+    "groups": [
+      "Open source, hosted anywhere",
+      "Shop platform",
+      "Website builder",
+      "Website builder",
+      "Open source, hosted anywhere",
+      "Website builder",
+      "Website builder",
+      "Other platforms"
+    ],
     "heading": "Sites using a known platform, by platform",
-    "horizontal": true,
+    "height": 300,
     "id": "cms-share-light",
     "labels": [
       "WordPress",
@@ -15,23 +25,20 @@
       "Duda",
       "All other platforms"
     ],
-    "showValues": true,
     "suffix": "%",
     "theme": "light",
     "values": [
-      [
-        57.2,
-        8.2,
-        6.2,
-        3.6,
-        1.5,
-        1.2,
-        1.1,
-        21
-      ]
+      57.2,
+      8.2,
+      6.2,
+      3.6,
+      1.5,
+      1.2,
+      1.1,
+      21
     ],
     "width": 720
   },
   "spec": "bezel-charts/1",
-  "type": "bars"
+  "type": "treemap"
 }
