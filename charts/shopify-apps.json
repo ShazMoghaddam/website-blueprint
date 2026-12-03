@@ -1,0 +1,36 @@
+{
+  "name": "shopify-apps",
+  "caption": "Most Shopify stores run a handful of apps, and a long tail run ten or more. The average was nearly six. Only apps that show on the page were counted, so the real numbers are higher. The groups are mine.",
+  "source": "Hyperspeed, 2026-06-11.",
+  "alt": "Shopify stores by number of apps on the page: highest 1 to 2 141. 1 to 2 141, 3 to 5 96, 6 to 10 115, 11 to 15 50, 16 to 25 20",
+  "width": 640,
+  "height": 212,
+  "table": {
+    "columns": [
+      "Apps detected",
+      "Stores"
+    ],
+    "rows": [
+      [
+        "1 to 2",
+        "141"
+      ],
+      [
+        "3 to 5",
+        "96"
+      ],
+      [
+        "6 to 10",
+        "115"
+      ],
+      [
+        "11 to 15",
+        "50"
+      ],
+      [
+        "16 to 25",
+        "20"
+      ]
+    ]
+  }
+}

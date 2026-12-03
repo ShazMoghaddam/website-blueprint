@@ -328,6 +328,94 @@ def abandonment_rate(theme: str) -> tuple[bc.Chart, Table]:
     return chart, Table(["Measure", "Value"], [[row["measure"], f"{value:g}%"]])
 
 
+PLATFORM_GROUP = {
+    "WordPress": "Open source, hosted anywhere",
+    "Joomla": "Open source, hosted anywhere",
+    "Shopify": "Shop platform",
+    "Wix": "Website builder",
+    "Squarespace": "Website builder",
+    "Webflow": "Website builder",
+    "Duda": "Website builder",
+}
+
+
+KIND_COLOUR = {
+    "Open source, hosted anywhere": "blue",
+    "Shop platform": "orange",
+    "Website builder": "purple",
+    "Other platforms": "none",
+}
+
+
+def cms_share(theme: str) -> tuple[bc.Chart, Table]:
+    rows = [r for r in read("cms-share.csv") if r["cms_share_pct"]]
+    names = [r["platform"] for r in rows]
+    values = [float(r["cms_share_pct"]) for r in rows]
+    # The data lists the biggest platforms; the rest of the sites using a known platform are
+    # spread across hundreds of smaller ones.
+    names.append("All other platforms")
+    values.append(round(100 - sum(values), 1))
+    kinds = [PLATFORM_GROUP.get(n, "Other platforms") for n in names]
+    chart = bc.bars(
+        values,
+        labels=names,
+        horizontal=True,
+        show_values=True,
+        suffix="%",
+        decimals=1,
+        color=",".join(THEMES[theme][KIND_COLOUR[k]] for k in kinds),
+        heading="Sites using a known platform, by platform",
+        theme=theme,
+        width=720,
+        id=f"cms-share-{theme}",
+    )
+    table = [[n, k, f"{v:g}%"] for n, k, v in zip(names, kinds, values, strict=True)]
+    return chart, Table(["Platform", "Kind (my grouping)", "Share"], table)
+
+
+def shopify_apps(theme: str) -> tuple[bc.Chart, Table]:
+    rows = read("shopify-apps-per-store.csv")
+    labels = [r["apps_detected"] for r in rows]
+    values = [int(r["stores"]) for r in rows]
+    chart = bc.bars(
+        values,
+        labels=labels,
+        show_values=True,
+        color=colours(theme, "teal", "blue", "purple", "orange", "pink"),
+        heading="Shopify stores by number of apps on the page",
+        theme=theme,
+        width=640,
+        id=f"shopify-apps-{theme}",
+    )
+    return chart, Table(
+        ["Apps detected", "Stores"], [[a, str(v)] for a, v in zip(labels, values, strict=True)]
+    )
+
+
+OPTION_LEVELS = ["Weak", "OK", "Strong"]
+
+
+def build_options(theme: str) -> tuple[bc.Chart, Table]:
+    rows = read("build-options.csv")
+    options = in_order(r["option"] for r in rows)
+    criteria = in_order(r["criterion"] for r in rows)
+    level = {(r["option"], r["criterion"]): r["level"] for r in rows}
+    grid = [[level[(o, c)] for c in criteria] for o in options]
+    c = THEMES[theme]
+    chart = bc.matrix(
+        grid,
+        rows=options,
+        labels=criteria,
+        levels=OPTION_LEVELS,
+        color=f"{c['pink']},{c['blue']},{c['green']}",
+        heading="How the five routes compare · my estimate",
+        theme=theme,
+        width=760,
+        id=f"build-options-{theme}",
+    )
+    return chart, Table(["Route", *criteria], [[o, *g] for o, g in zip(options, grid, strict=True)])
+
+
 CHARTS = [
     ChartDef(
         name="modules-matrix",
@@ -430,8 +518,39 @@ CHARTS = [
         source=cited(read("checkout-abandonment.csv")),
         draw=checkout_reasons,
     ),
+    ChartDef(
+        name="cms-share",
+        caption=(
+            "WordPress runs more than half of the sites that use a known platform. Shopify, Wix "
+            "and Squarespace follow. Blue is open source, orange is a shop platform, purple is a "
+            "website builder and grey is everything else (my grouping). A third of all sites "
+            "use no platform that can be detected, which includes custom builds, so they "
+            "aren't in this picture."
+        ),
+        source=cited(read("cms-share.csv")),
+        draw=cms_share,
+    ),
+    ChartDef(
+        name="shopify-apps",
+        caption=(
+            "Most Shopify stores run a handful of apps, and a long tail run ten or more. The "
+            "average was nearly six. Only apps that show on the page were counted, so the real "
+            "numbers are higher. The groups are mine."
+        ),
+        source=cited(read("shopify-apps-per-store.csv")),
+        draw=shopify_apps,
+    ),
+    ChartDef(
+        name="build-options",
+        caption=(
+            "How each route does on the things owners care about. Green is strong, blue is "
+            "fine and pink is weak. No route is strong everywhere, so the choice comes down to "
+            "what the business needs most."
+        ),
+        source="My estimate, December 2026, from building and planning sites like these.",
+        draw=build_options,
+    ),
 ]
-
 
 # ---------------------------------------------------------------- charts inside mockups
 # These show example figures for fictional businesses, so they live here rather than in data/.

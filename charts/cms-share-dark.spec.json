@@ -1,0 +1,37 @@
+{
+  "options": {
+    "color": "#4DA3FF,#FF8A4C,#A98BFF,#A98BFF,#4DA3FF,#A98BFF,#A98BFF,#262D3D",
+    "decimals": 1,
+    "heading": "Sites using a known platform, by platform",
+    "horizontal": true,
+    "id": "cms-share-dark",
+    "labels": [
+      "WordPress",
+      "Shopify",
+      "Wix",
+      "Squarespace",
+      "Joomla",
+      "Webflow",
+      "Duda",
+      "All other platforms"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": "dark",
+    "values": [
+      [
+        57.2,
+        8.2,
+        6.2,
+        3.6,
+        1.5,
+        1.2,
+        1.1,
+        21
+      ]
+    ],
+    "width": 720
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

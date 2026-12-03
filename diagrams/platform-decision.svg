@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 506" class="dg" role="img" aria-labelledby="pd-title pd-desc">
+  <title id="pd-title">Choosing a platform or a custom build</title>
+  <desc id="pd-desc">Four questions, asked in order. One: is it mostly information, a few pages the owner updates? If yes, use a website builder such as Squarespace, Wix or WordPress, with a theme set up for the owner. If no, two: is it mainly a shop with straightforward products? If yes, use a shop platform such as Shopify, which handles checkout, payments and stock. If no, three: is it one kind of booking, and is the booking tool's own look fine? If yes, use a booking tool such as Mindbody, Momence or Time To Pet, linked from a simple site. If no, four: does a tool the business relies on already hold its data? If yes, take the middle ground: a custom front with that tool behind it, so the design is mine and the data and checkout stay in the tool. If no, a custom build: one site and one dashboard, built around how the business works.</desc>
+  <defs>
+    <marker id="pd-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path class="dg-head" d="M0 0 10 5 0 10z"/>
+    </marker>
+    <marker id="pd-arrow-acc" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path class="dg-head-acc" d="M0 0 10 5 0 10z"/>
+    </marker>
+  </defs>
+
+  <g class="dg-band">
+    <text x="0" y="12">ASK IN THIS ORDER</text>
+    <text x="436" y="12">THE ROUTE</text>
+  </g>
+
+  <!-- Questions -->
+  <g class="dg-box">
+    <rect x="0" y="26" width="330" height="72" rx="16"/>
+    <rect x="0" y="126" width="330" height="72" rx="16"/>
+    <rect x="0" y="226" width="330" height="72" rx="16"/>
+    <rect x="0" y="326" width="330" height="72" rx="16"/>
+  </g>
+  <g class="dg-step">
+    <circle cx="30" cy="62" r="14"/><text x="30" y="67">1</text>
+    <circle cx="30" cy="162" r="14"/><text x="30" y="167">2</text>
+    <circle cx="30" cy="262" r="14"/><text x="30" y="267">3</text>
+    <circle cx="30" cy="362" r="14"/><text x="30" y="367">4</text>
+  </g>
+  <g>
+    <text class="dg-q dg-left" x="58" y="57">Is it mostly information, a few</text>
+    <text class="dg-q dg-left" x="58" y="77">pages the owner updates?</text>
+    <text class="dg-q dg-left" x="58" y="157">Is it mainly a shop with</text>
+    <text class="dg-q dg-left" x="58" y="177">straightforward products?</text>
+    <text class="dg-q dg-left" x="58" y="257">Is it one kind of booking, and is</text>
+    <text class="dg-q dg-left" x="58" y="277">the tool's own look fine?</text>
+    <text class="dg-q dg-left" x="58" y="357">Does a tool the business relies</text>
+    <text class="dg-q dg-left" x="58" y="377">on already hold its data?</text>
+  </g>
+
+  <!-- No: down to the next question -->
+  <g class="dg-link">
+    <path d="M165 98 V122" marker-end="url(#pd-arrow)"/>
+    <path d="M165 198 V222" marker-end="url(#pd-arrow)"/>
+    <path d="M165 298 V322" marker-end="url(#pd-arrow)"/>
+  </g>
+  <g class="dg-key">
+    <text x="174" y="115">No</text>
+    <text x="174" y="215">No</text>
+    <text x="174" y="315">No</text>
+  </g>
+
+  <!-- Yes: across to a route -->
+  <g class="dg-link-acc">
+    <path d="M332 62 H430" marker-end="url(#pd-arrow-acc)"/>
+    <path d="M332 162 H430" marker-end="url(#pd-arrow-acc)"/>
+    <path d="M332 262 H430" marker-end="url(#pd-arrow-acc)"/>
+    <path d="M332 362 H430" marker-end="url(#pd-arrow-acc)"/>
+    <path d="M165 398 V424 H436" marker-end="url(#pd-arrow-acc)"/>
+  </g>
+  <g class="dg-key">
+    <text x="366" y="54">Yes</text>
+    <text x="366" y="154">Yes</text>
+    <text x="366" y="254">Yes</text>
+    <text x="366" y="354">Yes</text>
+    <text x="174" y="416">No</text>
+  </g>
+
+  <!-- Routes -->
+  <g class="dg-note">
+    <rect x="436" y="26" width="324" height="72" rx="16"/>
+    <rect x="436" y="126" width="324" height="72" rx="16"/>
+    <rect x="436" y="226" width="324" height="72" rx="16"/>
+    <rect x="436" y="326" width="324" height="72" rx="16"/>
+  </g>
+  <g class="dg-box">
+    <rect class="dg-acc" x="436" y="410" width="324" height="90" rx="16"/>
+  </g>
+  <g>
+    <text class="dg-k dg-left" x="456" y="48">WEBSITE BUILDER</text>
+    <text class="dg-h dg-left" x="456" y="69">Squarespace, Wix or WordPress</text>
+    <text class="dg-s dg-left" x="456" y="88">with a theme set up for the owner</text>
+
+    <text class="dg-k dg-left" x="456" y="148">SHOP PLATFORM</text>
+    <text class="dg-h dg-left" x="456" y="169">Shopify</text>
+    <text class="dg-s dg-left" x="456" y="188">checkout, payments and stock handled</text>
+
+    <text class="dg-k dg-left" x="456" y="248">BOOKING TOOL</text>
+    <text class="dg-h dg-left" x="456" y="269">Mindbody, Momence or Time To Pet</text>
+    <text class="dg-s dg-left" x="456" y="288">linked from a simple site</text>
+
+    <text class="dg-k dg-left" x="456" y="348">MIDDLE GROUND</text>
+    <text class="dg-h dg-left" x="456" y="369">Custom front, the tool behind</text>
+    <text class="dg-s dg-left" x="456" y="388">my design, their data and checkout</text>
+
+    <text class="dg-k dg-left" x="456" y="436">CUSTOM BUILD</text>
+    <text class="dg-h dg-big dg-left" x="456" y="460">One site, one dashboard</text>
+    <text class="dg-s dg-left" x="456" y="484">built around how the business works</text>
+  </g>
+</svg>
