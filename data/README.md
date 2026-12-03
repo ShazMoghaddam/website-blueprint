@@ -33,6 +33,8 @@ The figures behind the charts. One CSV per chart, one row per value. The finding
 | `build-options.csv` | How five ways of building a site compare: weak, OK or strong. **My estimate** | Dec 2026 |
 | `uk-cyber-breaches.csv` | Share of businesses that identified a cyber breach or attack in the past year, by size | UK, 2025/26 |
 | `uk-cyber-controls.csv` | Share of businesses with each basic security control. `covered_by` is my grouping | UK, 2025/26 |
+| `project-timeline.csv` | Weeks per stage for a typical bookings site. **My estimate** | Dec 2026 |
+| `wordpress-vulnerabilities.csv` | New security vulnerabilities found in WordPress, its plugins and themes, per year | Global, 2022 to 2025 |
 | `search-ai-summaries.csv` | What people did next on Google, with and without an AI summary | US, March 2025 |
 | `passkeys.csv` | Share of sign-ins made with a passkey, across the companies in the FIDO Alliance's index | 12 companies, 2025 and 2026 |
 | `local-discovery.csv` | How people find and check local businesses | US, 2025 and 2026 |

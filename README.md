@@ -23,10 +23,10 @@ A living blueprint for building modern websites for any business, big or small: 
 | 05 | [Modern features for 2026](content/05-modern-features.md) | One-tap payments, three-tap booking, passkeys, being found, AI where it helps, what it takes to run a site, and sites to learn from | ✅ Ready |
 | 06 | [Platform or custom build](content/06-platform-or-custom.md) | When Shopify, Squarespace or a booking tool wins, and when custom does | Ready |
 | 07 | [UK essentials](content/07-uk-essentials.md) | Privacy, cookies, accessibility, consumer rules and payments. Not legal advice | Ready |
-| 08 | [From first call to launch](content/08-client-journey.md) | Discovery, design, build, sign-off, launch, handover and training | Being written |
-| 09 | [Care and maintenance](content/09-care-and-maintenance.md) | Updates, backups, monitoring, support and change requests | Being written |
-| 10 | [How to talk about it](content/10-pitch.md) | The outcome-first pitch, with lines for each type of business | Being written |
-| 11 | [Plain-English glossary](content/11-glossary.md) | Developer and client terms, each with what it actually means | Being written |
+| 08 | [From first call to launch](content/08-client-journey.md) | Discovery, design, build, sign-off, launch, handover and training | Ready |
+| 09 | [Care and maintenance](content/09-care-and-maintenance.md) | Updates, backups, monitoring, support and change requests | Ready |
+| 10 | [How to talk about it](content/10-pitch.md) | The outcome-first pitch, with lines for each type of business | Ready |
+| 11 | [Plain-English glossary](content/11-glossary.md) | Developer and client terms, each with what it actually means | Ready |
 
 Made with my own open-source tools: charts by [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts), live tiles by [Bezel](https://github.com/ShazMoghaddam/bezel), dot animations by [Orbs](https://github.com/ShazMoghaddam/orbs) and digits by [KNOK](https://github.com/ShazMoghaddam/knok-matrix).
 
@@ -74,7 +74,7 @@ in_short:       # needed once the chapter is ready
 ```
 
 - `status: draft` shows a "Being written" badge on the home page, a hollow dot in the menu and a note at the top of the chapter.
-- `status: ready` needs an `in_short:` list in the header (shown as the *In short* box, with Markdown links allowed) and the three closing sections.
+- `status: ready` needs an `in_short:` list in the header (shown as the *In short* box, with Markdown links allowed) and the three closing sections. A reference page (`kind: reference`, such as the glossary) only needs `## Sources` at the end.
 - Put a value in double quotes if it contains a colon, or the build stops and says so.
 - Use `##` and `###` for headings. The title is the page's only main heading, so a `#` in the text stops the build. `##` headings also appear under the chapter's name in the menu.
 

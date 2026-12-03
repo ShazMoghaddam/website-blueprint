@@ -49,6 +49,9 @@ REPO_URL = "https://github.com/ShazMoghaddam/website-blueprint"
 REQUIRED_FIELDS = ("title", "summary", "status")
 # Every finished chapter has the same shape, so readers always know where to look.
 READY_SECTIONS = ("For the three examples", "Questions to ask the client", "Sources")
+# A reference page, such as the glossary, has no examples or client questions: it ends with Sources.
+REFERENCE_SECTIONS = ("Sources",)
+KINDS = ("chapter", "reference")
 FIGURE = re.compile(r"^\{% (diagram|chart|mockups) ([a-z0-9-]+(?: [a-z0-9-]+)*) %\}$", re.M)
 STATUSES = ("draft", "ready")
 CHAPTER_FILE = re.compile(r"^(\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)\.md$")
@@ -119,6 +122,8 @@ def split_front_matter(text: str, file: str) -> tuple[dict, str]:
         raise BuildError(f"{file}: missing {', '.join(missing)} in the header")
     if meta["status"] not in STATUSES:
         raise BuildError(f"{file}: status must be one of {', '.join(STATUSES)}")
+    if meta.get("kind", "chapter") not in KINDS:
+        raise BuildError(f"{file}: kind must be one of {', '.join(KINDS)}")
     return meta, body
 
 
@@ -154,7 +159,15 @@ def load_pages(content: Path = CONTENT) -> list[Page]:
 
 def render_markdown(page: Page) -> None:
     md = markdown.Markdown(
-        extensions=["tables", "toc", "attr_list", "fenced_code", "sane_lists", "md_in_html"],
+        extensions=[
+            "tables",
+            "toc",
+            "attr_list",
+            "def_list",
+            "fenced_code",
+            "sane_lists",
+            "md_in_html",
+        ],
         extension_configs={"toc": {"toc_depth": "2-3"}},
     )
     figures: list[tuple[str, str]] = []
@@ -192,7 +205,7 @@ def render_markdown(page: Page) -> None:
         )
     if page.slug and not page.draft:
         names = {h.text for h in page.headings if h.level == 2}
-        missing = [s for s in READY_SECTIONS if s not in names]
+        missing = [s for s in closing_sections(page) if s not in names]
         if missing:
             raise BuildError(f"{page.file}: a finished chapter needs '## {missing[0]}'")
         if not page.meta.get("in_short"):
@@ -200,6 +213,11 @@ def render_markdown(page: Page) -> None:
 
 
 # ---------------------------------------------------------------- figures
+
+
+def closing_sections(page: Page) -> tuple[str, ...]:
+    """The sections a finished page must end with, by its kind."""
+    return REFERENCE_SECTIONS if page.meta.get("kind") == "reference" else READY_SECTIONS
 
 
 def diagram_html(name: str, file: str) -> str:

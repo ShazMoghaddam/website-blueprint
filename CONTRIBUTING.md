@@ -49,7 +49,7 @@ status: draft        # draft or ready
 ```
 
 - `status: draft` adds a "Being written" badge to the chapter in the menu and on the page.
-- `status: ready` also needs an `in_short:` list in the header, and the chapter must end with `## For the three examples`, `## Questions to ask the client` and `## Sources`, in that order.
+- `status: ready` also needs an `in_short:` list in the header, and the chapter must end with `## For the three examples`, `## Questions to ask the client` and `## Sources`, in that order. A reference page such as the glossary adds `kind: reference` to its header and only needs to end with `## Sources`.
 - To link to another chapter, link to its file: `[the module menu](02-modules.md#hybrids)`. The build turns that into the right page address, and the tests fail if the file or the `#heading` doesn't exist.
 
 ## Adding a diagram

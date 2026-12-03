@@ -1,0 +1,34 @@
+{
+  "options": {
+    "color": "#2F7FD8,#E0601B",
+    "heading": "UK businesses with a website",
+    "id": "business-websites-light",
+    "labels": [
+      "All",
+      "Sole traders",
+      "Micro"
+    ],
+    "series": [
+      "2023-24",
+      "2025-26"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        68,
+        65,
+        74
+      ],
+      [
+        78,
+        76,
+        84
+      ]
+    ],
+    "width": 640
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

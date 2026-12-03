@@ -1,0 +1,40 @@
+{
+  "name": "project-timeline",
+  "caption": "How the weeks usually add up for a small bookings site, such as Still Room Yoga. Content and feedback that arrive on time keep it close to this. Late content is the most common reason a project slips.",
+  "source": "My estimate, December 2026, from building and planning sites like these.",
+  "alt": "A typical bookings site, week by week · my estimate: ends at 8.0 wk after 6 steps. Discovery +1.0 wk, Design +2.0 wk, Build +3.0 wk, Testing +1.5 wk, Launch +0.5 wk, Total total 8.0 wk",
+  "width": 720,
+  "height": 296,
+  "table": {
+    "columns": [
+      "Stage",
+      "Weeks"
+    ],
+    "rows": [
+      [
+        "Discovery",
+        "1"
+      ],
+      [
+        "Design",
+        "2"
+      ],
+      [
+        "Build",
+        "3"
+      ],
+      [
+        "Testing",
+        "1.5"
+      ],
+      [
+        "Launch",
+        "0.5"
+      ],
+      [
+        "Total",
+        "8"
+      ]
+    ]
+  }
+}

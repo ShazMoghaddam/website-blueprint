@@ -1,0 +1,57 @@
+{
+  "name": "website-management",
+  "caption": "Most UK businesses share the work on their website or hand it to someone else. Only about a quarter do it all themselves. Each bar adds up to a little under 100% because some businesses didn't know.",
+  "source": "DSIT UK Business Data Survey 2026, 2026-06-18.",
+  "alt": "Who looks after the website · UK businesses: 4 series stacked across 6 groups",
+  "width": 720,
+  "height": 256,
+  "table": {
+    "columns": [
+      "Who looks after it",
+      "All businesses",
+      "Sole traders",
+      "Micro (1 to 9 staff)",
+      "Small (10 to 49)",
+      "Medium (50 to 249)",
+      "Large (250+)"
+    ],
+    "rows": [
+      [
+        "Mix of in-house and external",
+        "29%",
+        "27%",
+        "32%",
+        "40%",
+        "42%",
+        "36%"
+      ],
+      [
+        "Entirely in-house",
+        "27%",
+        "29%",
+        "23%",
+        "19%",
+        "19%",
+        "25%"
+      ],
+      [
+        "Entirely by an external developer or platform",
+        "24%",
+        "23%",
+        "26%",
+        "26%",
+        "20%",
+        "12%"
+      ],
+      [
+        "In-house using a platform",
+        "17%",
+        "18%",
+        "16%",
+        "13%",
+        "14%",
+        "18%"
+      ]
+    ]
+  }
+}

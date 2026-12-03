@@ -47,11 +47,34 @@ ${nav}
 ${article}
 </main>
 </div>
-<footer>
-<div class="wrap">
-<p>Created by <strong>Shaz Moghaddam</strong> · London<br>
-<a href="https://shazmoghaddam.github.io/">Website</a> · <a href="https://www.linkedin.com/in/shazmoghaddam/">LinkedIn</a> · <a href="${repo}">Source on GitHub</a></p>
-<p>Charts by <a href="https://github.com/ShazMoghaddam/bezel-charts">Bezel Charts</a>. The example businesses are fictional. Nothing here is legal advice.</p>
+<!-- Two-tone footer, as on shazmoghaddam.github.io: the colours split on the diagonal from top
+     right to bottom left. The second layer is a visual copy clipped to the upper-left triangle, so
+     the text takes the right ink on each side of the line. Screen readers and keyboards only use
+     the first layer. -->
+<footer class="footer-split">
+<div class="ft-layer ft-layer--b">
+<div class="footer-inner">
+<div class="footer-rule" aria-hidden="true"></div>
+<p class="footer-sig">Created by <strong>Shaz Moghaddam</strong> · London</p>
+<p class="footer-links"><a href="https://shazmoghaddam.github.io/">Website</a> · <a href="https://www.linkedin.com/in/shazmoghaddam/">LinkedIn</a> · <a href="${repo}">Source on GitHub</a></p>
+<p class="footer-note">Charts by <a href="https://github.com/ShazMoghaddam/bezel-charts">Bezel Charts</a>. The example businesses are fictional. Nothing here is legal advice.</p>
+<div class="footer-legal">
+<p class="footer-copy"><span class="ft-bracket" aria-hidden="true">&lt;&lt;&lt;</span><span class="ft-text">© 2026 Shaz Moghaddam · London</span><span class="ft-bracket" aria-hidden="true">&gt;&gt;&gt;</span></p>
+<p class="footer-rights">Text and code MIT licence · Photos all rights reserved</p>
+</div>
+</div>
+</div>
+<div class="ft-layer ft-layer--a" aria-hidden="true">
+<div class="footer-inner">
+<div class="footer-rule" aria-hidden="true"></div>
+<p class="footer-sig">Created by <strong>Shaz Moghaddam</strong> · London</p>
+<p class="footer-links"><a href="https://shazmoghaddam.github.io/" tabindex="-1">Website</a> · <a href="https://www.linkedin.com/in/shazmoghaddam/" tabindex="-1">LinkedIn</a> · <a href="${repo}" tabindex="-1">Source on GitHub</a></p>
+<p class="footer-note">Charts by <a href="https://github.com/ShazMoghaddam/bezel-charts" tabindex="-1">Bezel Charts</a>. The example businesses are fictional. Nothing here is legal advice.</p>
+<div class="footer-legal">
+<p class="footer-copy"><span class="ft-bracket" aria-hidden="true">&lt;&lt;&lt;</span><span class="ft-text">© 2026 Shaz Moghaddam · London</span><span class="ft-bracket" aria-hidden="true">&gt;&gt;&gt;</span></p>
+<p class="footer-rights">Text and code MIT licence · Photos all rights reserved</p>
+</div>
+</div>
 </div>
 </footer>
 </body>

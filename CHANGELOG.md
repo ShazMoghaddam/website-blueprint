@@ -4,6 +4,20 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Chapters 08 to 11: every chapter is now ready
+- **08 From first call to launch:** the six steps (first call, discovery, design, build, testing and launch), handover and training, and who does what. A client journey diagram, a chart of who looks after UK business websites (stacked columns) and a project timeline (waterfall, my estimate).
+- **09 Care and maintenance:** what a care plan includes, updates and security, backups and recovery, monitoring, fixes versus change requests, check-ins and keeping the site current (including when AI is worth adding). A care calendar diagram and a chart of WordPress vulnerabilities per year (area).
+- **10 How to talk about it:** the core pitch, outcomes instead of features, pitch lines for all eight business types, answers to common questions and words to avoid. A chart of UK businesses with a website (grouped bars).
+- **11 Plain-English glossary:** client, project and developer terms, each in one or two plain sentences, linked to the chapters that cover them.
+- New data: `project-timeline.csv` (my estimate) and `wordpress-vulnerabilities.csv`. New research notes, section 15.
+
+### Site
+- The two-tone footer from my own site: purple and teal in light mode, amber and pink in dark mode, split on the diagonal, with the signature, links and licence line.
+- Glossary terms use definition lists, styled to match the chapters.
+
+### Build
+- `kind: reference` in a page's header marks a reference page, such as the glossary. It needs the *In short* box and must end with `## Sources`, but skips the examples and client questions. Unknown kinds stop the build.
+
 ### Chapter 07: UK essentials
 - Written: business details on the site, privacy and the ICO fee, cookies after the 2025 Act, marketing emails and the soft opt-in, accessibility (including schools and the public sector rules), prices, cancellation rights and reviews, taking payments safely, and a checklist before launch.
 - A launch checklist diagram: six groups of checks, plus what schools need on top.
