@@ -1,0 +1,22 @@
+{
+  "options": {
+    "color": "#FF8A4C,#4DA3FF,#A98BFF",
+    "decimals": 1,
+    "heading": "UK web traffic by device · November 2026",
+    "id": "device-share-dark",
+    "labels": [
+      "Mobile",
+      "Desktop",
+      "Tablet"
+    ],
+    "suffix": "%",
+    "theme": "dark",
+    "values": [
+      51.97,
+      43.6,
+      4.42
+    ]
+  },
+  "spec": "bezel-charts/1",
+  "type": "donut"
+}

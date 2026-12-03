@@ -1,0 +1,33 @@
+{
+  "options": {
+    "color": "#FF6FA8,#FF8A4C,#A98BFF,#4DA3FF,#3CC8DA,#3DD39A",
+    "decimals": 1,
+    "heading": "The six most common failures · share of pages, 2026",
+    "horizontal": true,
+    "id": "accessibility-failures-dark",
+    "labels": [
+      "Low contrast text",
+      "Missing image alt text",
+      "Missing form input labels",
+      "Empty links",
+      "Empty buttons",
+      "Missing page language"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": "dark",
+    "values": [
+      [
+        83.9,
+        53.1,
+        51,
+        46.3,
+        30.6,
+        13.5
+      ]
+    ],
+    "width": 720
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

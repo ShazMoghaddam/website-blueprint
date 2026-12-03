@@ -18,7 +18,7 @@ A living blueprint for building modern websites for any business, big or small: 
 |---|---|---|---|
 | 01 | [The common base](content/01-the-common-base.md) | The shared foundation: customer site, owner dashboard, back end, database and connected services | ✅ Ready |
 | 02 | [Modules by business type](content/02-modules.md) | Shop, bookings, memberships, listings, enquiries and events, and which businesses need which | ✅ Ready |
-| 03 | [Design and user experience](content/03-design-and-ux.md) | Navigation, mobile first, accessibility and 2026 design trends | Being written |
+| 03 | [Design and user experience](content/03-design-and-ux.md) | Navigation, phone and thumb first, accessibility, the 2026 look and speed, with example home screens | ✅ Ready |
 | 04 | [The owner dashboard](content/04-owner-dashboard.md) | Images, prices, stock, timetables and bookings, plus the booking and checkout flows | Being written |
 | 05 | [Modern features for 2026](content/05-modern-features.md) | One-tap payments, quick booking, smart search and chat, being found | Being written |
 | 06 | [Platform or custom build](content/06-platform-or-custom.md) | When Shopify, Squarespace or a booking tool wins, and when custom does | Being written |
@@ -28,7 +28,7 @@ A living blueprint for building modern websites for any business, big or small: 
 | 10 | [How to talk about it](content/10-pitch.md) | The outcome-first pitch, with lines for each type of business | Being written |
 | 11 | [Plain-English glossary](content/11-glossary.md) | Developer and client terms, each with what it actually means | Being written |
 
-Charts by [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts) by Shaz Moghaddam.
+Charts by [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts) and live tiles by [Bezel](https://github.com/ShazMoghaddam/bezel), both by Shaz Moghaddam.
 
 ## Three example businesses
 
@@ -53,7 +53,8 @@ Trends and figures are researched on the web, never written from memory.
 - **Every finished chapter has the same shape:** an *In short* box at the top, then the sections, then *For the three examples*, *Questions to ask the client* and *Sources*. The build won't publish a chapter marked `ready` without them.
 - **Diagrams and charts are placed with one line.** `{% diagram system-map %}` puts `diagrams/system-map.svg` into the page, so it follows light and dark mode. `{% chart modules-matrix %}` puts in a chart drawn with [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts), in both themes, with its caption, source and a *Show the data* table. The build stops if a name doesn't exist.
 - **Charts come from the data.** `python -m blueprint.charts` reads `data/` and draws every chart into `charts/` with Bezel Charts (pinned to an exact version), plus a data snapshot for each. On Dependabot's Bezel Charts pull requests, the shared [Redraw charts](.github/workflows/redraw-charts.yml) workflow redraws them for you.
-- **Fast and private by design.** No trackers, no cookies, no font CDN: the fonts (Inter and JetBrains Mono, SIL Open Font Licence) are served from this repo. The only script is the search box, and it runs entirely in your browser.
+- **Phone mockups are real HTML.** `{% mockups still-room-yoga fernbrook-primary %}` places phones side by side from `mockups/`, each with its own light and dark brand colours. Live [Bezel](https://github.com/ShazMoghaddam/bezel) tiles (a clock and a calendar) run inside some of them. Their script is served from this repo and loaded only on pages that use a tile.
+- **Fast and private by design.** No trackers, no cookies, no font CDN: the fonts (Inter and JetBrains Mono, SIL Open Font Licence) are served from this repo. The only scripts are the search box and, on pages with mockups, the Bezel tiles. Both run entirely in your browser.
 - **Checks on every pull request** ([Check](.github/workflows/ci.yml)): lint, British spelling, no em dashes, chapter details, every internal link and heading, accessibility basics (page language, one main heading per page, alt text, no repeated ids), and that `docs/` matches a fresh build.
 
 ### What the chapter header does
@@ -95,6 +96,7 @@ content/              the chapters, in Markdown (index.md is the home page)
 blueprint/build.py    turns content/ into the site
 blueprint/charts.py   draws the charts from data/ with Bezel Charts
 diagrams/             hand-drawn SVG diagrams
+mockups/              phone mockups of the example sites, in HTML
 charts/               the drawn charts, their data snapshots and captions (don't edit by hand)
 blueprint/templates/  the page template
 blueprint/assets/     CSS, the search script and the fonts

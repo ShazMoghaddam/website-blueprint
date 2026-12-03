@@ -30,7 +30,11 @@ What I found when researching the blueprint in December 2026, in my own words, w
 - **Most UK web traffic is now on phones:** 52.0% mobile, 43.6% desktop and 4.4% tablet in November 2026. ([StatCounter, UK platform share](https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/united-kingdom), November 2026, checked 2 Dec 2026)
 - **Local searches start on phones even more:** BrightLocal reports 73% of local business searches begin on a mobile device (US). ([BrightLocal, Local SEO statistics](https://brightlocal.com/reports/local-seo-statistics/), citing its Consumer Search Behavior 2026 study, checked 2 Dec 2026)
 
-**What this means (my take):** design and test on a phone first, especially booking and checkout. Put the main action within thumb reach.
+- **Most people use a phone one-handed some of the time.** Steven Hoober watched 1,333 people using phones in public: 49% used one hand, 36% cradled the phone and tapped with the other hand, and 15% used two thumbs, switching grips often. ([UXmatters](https://www.uxmatters.com/mt/archives/2013/02/how-do-users-really-hold-mobile-devices.php), 18 Feb 2013. Older, but still the most cited observational study.)
+- **Hidden navigation is found less.** In Nielsen Norman Group's quantitative test with 179 people on six sites, hiding the main navigation behind a menu cut discoverability almost in half, and made tasks slower and feel harder, on desktop more than on phones. ([NN/g](https://www.nngroup.com/articles/hamburger-menus/), 2016, study run December 2015)
+- **Tap targets have a minimum size.** WCAG 2.2 added a minimum target size of 24 by 24 CSS pixels (success criterion 2.5.8, level AA). ([W3C, WCAG 2.2](https://www.w3.org/TR/WCAG22/#target-size-minimum), Oct 2023)
+
+**What this means (my take):** design and test on a phone first, especially booking and checkout. Put the main action within thumb reach, keep the main links visible, and make tap targets generous.
 
 ## 3. Paying online
 
@@ -61,6 +65,8 @@ What I found when researching the blueprint in December 2026, in my own words, w
 ## 6. Speed
 
 - **Phones lag behind.** The share of mobile sites with good Core Web Vitals (Google's measures of loading, responsiveness and stability) rose from 36% in 2023 to 44% in 2024 and 48% in 2025. Desktop reached 56%. ([HTTP Archive, Web Almanac 2025: Performance](https://almanac.httparchive.org/de/2025/performance), published 15 Jan 2026, updated 5 May 2026)
+
+- **The thresholds.** A page passes Core Web Vitals when, for at least 75% of visits, the main content appears within 2.5 seconds (LCP), the page responds to a tap within 200 milliseconds (INP) and the layout shifts by 0.1 or less (CLS). ([web.dev, Web Vitals](https://web.dev/vitals/); [how the thresholds were defined](https://web.dev/defining-core-web-vitals-thresholds/), updated 7 May 2025, checked 3 Dec 2026)
 
 **What this means (my take):** a site that passes Core Web Vitals on phones is still in the minority, so it's an easy way to beat competitors. Set a speed budget and check it before every launch.
 

@@ -1,0 +1,35 @@
+{
+  "options": {
+    "color": "#FF8A4C,#4DA3FF",
+    "heading": "Sites with good Core Web Vitals",
+    "id": "core-web-vitals-dark",
+    "labels": [
+      "2023",
+      "2024",
+      "2025"
+    ],
+    "max": 100,
+    "series": [
+      "Mobile",
+      "Desktop"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": "dark",
+    "values": [
+      [
+        36,
+        44,
+        48
+      ],
+      [
+        48,
+        55,
+        56
+      ]
+    ],
+    "width": 720
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

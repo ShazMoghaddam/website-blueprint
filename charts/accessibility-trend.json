@@ -1,0 +1,48 @@
+{
+  "name": "accessibility-trend",
+  "caption": "The share of the top million home pages with failures that an automatic check can find. It fell slowly for years, then rose again in 2026. The scale starts at 90%.",
+  "source": "WebAIM Million 2026, 2026-03-30; WebAIM Million annual reports (compiled by Matthias Ott), 2026-04-01.",
+  "alt": "Home pages with detectable accessibility failures: 1 series over 8 points. 2019 97.8%, 2020 98.1%, 2021 97.4%, 2022 96.8%, 2023 96.3%, 2024 95.9%, 2025 94.8%, 2026 95.9%",
+  "width": 720,
+  "height": 242,
+  "table": {
+    "columns": [
+      "Year",
+      "Pages with failures"
+    ],
+    "rows": [
+      [
+        "2019",
+        "97.8%"
+      ],
+      [
+        "2020",
+        "98.1%"
+      ],
+      [
+        "2021",
+        "97.4%"
+      ],
+      [
+        "2022",
+        "96.8%"
+      ],
+      [
+        "2023",
+        "96.3%"
+      ],
+      [
+        "2024",
+        "95.9%"
+      ],
+      [
+        "2025",
+        "94.8%"
+      ],
+      [
+        "2026",
+        "95.9%"
+      ]
+    ]
+  }
+}

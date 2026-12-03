@@ -34,6 +34,10 @@ TEMPLATES = HERE / "templates"
 ASSETS = HERE / "assets"
 DIAGRAMS = ROOT / "diagrams"
 CHARTS = ROOT / "charts"
+MOCKUPS = ROOT / "mockups"
+# Bezel tiles (clock and calendar) run live inside some mockups. The script is served from this site
+# and only loaded on pages that use a tile.
+BEZEL_TILES = "assets/vendor/bezel-tiles-2.3.0.min.js"
 
 SITE_NAME = "Website Blueprint"
 SITE_URL = "https://shazmoghaddam.github.io/website-blueprint/"
@@ -43,7 +47,7 @@ REPO_URL = "https://github.com/ShazMoghaddam/website-blueprint"
 REQUIRED_FIELDS = ("title", "summary", "status")
 # Every finished chapter has the same shape, so readers always know where to look.
 READY_SECTIONS = ("For the three examples", "Questions to ask the client", "Sources")
-FIGURE = re.compile(r"^\{% (diagram|chart) ([a-z0-9]+(?:-[a-z0-9]+)*) %\}$", re.M)
+FIGURE = re.compile(r"^\{% (diagram|chart|mockups) ([a-z0-9-]+(?: [a-z0-9-]+)*) %\}$", re.M)
 STATUSES = ("draft", "ready")
 CHAPTER_FILE = re.compile(r"^(\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)\.md$")
 MD_LINK = re.compile(r'href="(?:\./)?((?:\d{2}-[a-z0-9-]+|index)\.md)(#[^"]*)?"')
@@ -159,7 +163,12 @@ def render_markdown(page: Page) -> None:
 
     page.html = md.convert(FIGURE.sub(hold, page.source))
     for i, (kind, name) in enumerate(figures):
-        html_ = diagram_html(name, page.file) if kind == "diagram" else chart_html(name, page.file)
+        if kind == "diagram":
+            html_ = diagram_html(name, page.file)
+        elif kind == "chart":
+            html_ = chart_html(name, page.file)
+        else:
+            html_ = mockups_html(name.split(), page.file)
         page.html = page.html.replace(f"<p>FIGURE{i}END</p>", html_)
         if f"FIGURE{i}END" in page.html:
             raise BuildError(f"{page.file}: put {{% {kind} {name} %}} on a line of its own")
@@ -203,6 +212,26 @@ def diagram_html(name: str, file: str) -> str:
     return (
         f'<figure class="figure diagram" id="figure-{name}"><div class="scroll">{svg}</div>'
         f"<figcaption>{title.group(1)}</figcaption></figure>"
+    )
+
+
+def mockups_html(names: list[str], file: str) -> str:
+    """Phone mockups side by side, numbered, with each one's caption listed underneath."""
+    phones, captions = [], []
+    for name in names:
+        path = MOCKUPS / f"{name}.html"
+        if not path.exists():
+            raise BuildError(f"{file}: no mockup called {name} (looked for mockups/{name}.html)")
+        mock = path.read_text(encoding="utf-8").strip()
+        caption = re.search(r'data-caption="([^"]+)"', mock)
+        if not caption or 'role="img"' not in mock or "aria-label=" not in mock:
+            raise BuildError(f"mockups/{name}.html needs role, aria-label and data-caption")
+        phones.append(f'<div class="phone">{mock}</div>')
+        captions.append(f"<li>{caption.group(1)}</li>")
+    return (
+        f'<figure class="mockups" id="figure-{names[0]}"><div class="row">{"".join(phones)}</div>'
+        f"<figcaption>Example home screens, left to right. The businesses are fictional."
+        f"<ol>{''.join(captions)}</ol></figcaption></figure>"
     )
 
 
@@ -377,6 +406,11 @@ def render_page(page: Page, pages: list[Page], template: Template) -> str:
         article=article,
         repo=REPO_URL,
         body_class="home" if is_home else "chapter",
+        scripts=(
+            f'<script type="module" src="{root}{BEZEL_TILES}"></script>'
+            if "<bezel-" in page.html
+            else ""
+        ),
     )
 
 
@@ -384,8 +418,11 @@ def search_entries(pages: list[Page]) -> list[dict]:
     """One entry per page section, so a result can jump straight to the right heading."""
     entries = []
     for p in pages:
-        # Figures aren't searchable text: drop the drawings and the data tables.
-        figures = r"<svg.*?</svg>|<details class=\"data\">.*?</details>"
+        # Figures aren't searchable text: drop the drawings, data tables and mockups.
+        figures = (
+            r"<svg.*?</svg>|<details class=\"data\">.*?</details>"
+            r"|<figure class=\"mockups\".*?</figure>"
+        )
         text_html = re.sub(figures, " ", p.html, flags=re.S)
         chunks = re.split(r"(<h[23] id=\"[^\"]+\">.*?</h[23]>)", text_html)
         heading, anchor = p.title, ""
@@ -441,6 +478,7 @@ def not_found(pages: list[Page], template: Template) -> str:
         article=article,
         repo=REPO_URL,
         body_class="chapter",
+        scripts="",
     )
 
 
