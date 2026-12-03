@@ -28,7 +28,7 @@ A living blueprint for building modern websites for any business, big or small: 
 | 10 | [How to talk about it](content/10-pitch.md) | The outcome-first pitch, with lines for each type of business | Being written |
 | 11 | [Plain-English glossary](content/11-glossary.md) | Developer and client terms, each with what it actually means | Being written |
 
-Charts by [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts) and live tiles by [Bezel](https://github.com/ShazMoghaddam/bezel), both by Shaz Moghaddam.
+Made with my own open-source tools: charts by [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts), live tiles by [Bezel](https://github.com/ShazMoghaddam/bezel), dot animations by [Orbs](https://github.com/ShazMoghaddam/orbs) and digits by [KNOK](https://github.com/ShazMoghaddam/knok-matrix).
 
 ## Three example businesses
 
@@ -53,8 +53,8 @@ Trends and figures are researched on the web, never written from memory.
 - **Every finished chapter has the same shape:** an *In short* box at the top, then the sections, then *For the three examples*, *Questions to ask the client* and *Sources*. The build won't publish a chapter marked `ready` without them.
 - **Diagrams and charts are placed with one line.** `{% diagram system-map %}` puts `diagrams/system-map.svg` into the page, so it follows light and dark mode. `{% chart modules-matrix %}` puts in a chart drawn with [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts), in both themes, with its caption, source and a *Show the data* table. The build stops if a name doesn't exist.
 - **Charts come from the data.** `python -m blueprint.charts` reads `data/` and draws every chart into `charts/` with Bezel Charts (pinned to an exact version), plus a data snapshot for each. On Dependabot's Bezel Charts pull requests, the shared [Redraw charts](.github/workflows/redraw-charts.yml) workflow redraws them for you.
-- **Phone mockups are real HTML.** `{% mockups still-room-yoga fernbrook-primary %}` places phones side by side from `mockups/`, each with its own light and dark brand colours. Live [Bezel](https://github.com/ShazMoghaddam/bezel) tiles (a clock and a calendar) run inside some of them. Their script is served from this repo and loaded only on pages that use a tile.
-- **Fast and private by design.** No trackers, no cookies, no font CDN: the fonts (Inter and JetBrains Mono, SIL Open Font Licence) are served from this repo. The only scripts are the search box and, on pages with mockups, the Bezel tiles. Both run entirely in your browser.
+- **Phone mockups are real HTML.** `{% mockups still-room-yoga fernbrook-primary %}` places phones side by side from `mockups/`, each in its own design personality (calm, vibrant or experimental) with light and dark colours. Live Bezel tiles and Orbs animations run inside them. Their scripts are served from this repo and loaded only on pages that use them, and Orbs stops moving for anyone whose device asks for less motion.
+- **Fast and private by design.** No trackers, no cookies, no font CDN: the fonts (Inter and JetBrains Mono, SIL Open Font Licence) are served from this repo. The only scripts are the search box and, on pages with mockups, the Bezel tiles and Orbs. All of them run entirely in your browser.
 - **Checks on every pull request** ([Check](.github/workflows/ci.yml)): lint, British spelling, no em dashes, chapter details, every internal link and heading, accessibility basics (page language, one main heading per page, alt text, no repeated ids), and that `docs/` matches a fresh build.
 
 ### What the chapter header does
@@ -96,7 +96,7 @@ content/              the chapters, in Markdown (index.md is the home page)
 blueprint/build.py    turns content/ into the site
 blueprint/charts.py   draws the charts from data/ with Bezel Charts
 diagrams/             hand-drawn SVG diagrams
-mockups/              phone mockups of the example sites, in HTML
+mockups/              phone mockups of the example sites, in HTML, with their photos
 charts/               the drawn charts, their data snapshots and captions (don't edit by hand)
 blueprint/templates/  the page template
 blueprint/assets/     CSS, the search script and the fonts
@@ -112,7 +112,7 @@ Plain English, British spelling and no em dashes. Every figure links to its sour
 
 ## Licence
 
-[MIT](LICENSE)
+[MIT](LICENSE), except the photographs in `mockups/photos/`, which are © Shaz Moghaddam, all rights reserved, and aren't covered by the MIT licence. Please don't reuse them.
 
 ---
 

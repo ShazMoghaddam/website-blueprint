@@ -245,64 +245,93 @@ footer .wrap { padding-top: 28px; padding-bottom: 48px; color: var(--sub); font-
 .mock .m-big { min-height: 54px; font-size: 17px; border-radius: 16px; }
 .mock .m-pay { font-size: 12.5px; color: var(--m-sub); }
 
-/* Still Room Yoga */
-.mock-yoga { --m-bg: #F6F3EC; --m-fg: #1E2A23; --m-sub: #5D6B62; --m-acc: #3F6B57; --m-card: #ECE7DC; --m-line: #E0DACC; }
-.mock-yoga .m-logo { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 24px; letter-spacing: 0; }
-.mock-yoga .m-hero .m-h { display: block; font-size: 30px; font-weight: 760; letter-spacing: -.03em; line-height: 1.05; }
-.mock-yoga .m-hero .m-p { display: block; color: var(--m-sub); margin-top: 6px; }
-.mock-yoga .m-now { display: flex; gap: 14px; align-items: center; }
-.mock-yoga .m-now-text strong { display: block; font-size: 17px; }
-.mock-yoga .m-row { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--m-line); }
-.mock-yoga .m-t { font: 600 15px var(--mono); width: 52px; }
-.mock-yoga .m-c { flex: 1; }
-.mock-yoga .m-pack { font-size: 13.5px; color: var(--m-sub); display: grid; gap: 6px; }
-.mock-yoga .m-bar { height: 8px; border-radius: 9px; background: var(--m-line); overflow: hidden; }
-.mock-yoga .m-bar span { display: block; height: 100%; background: var(--m-acc); border-radius: 9px; }
+/* Three personalities. Each brand has its own light and dark colours. */
 
-/* Fernbrook Primary School */
-.mock-school { --m-bg: #FFFFFF; --m-fg: #14223A; --m-sub: #55627A; --m-acc: #1F3A5F; --m-card: #F1F4F9; --m-line: #E2E7EF; }
-.mock-school .m-crest { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 9px 9px 15px 15px; background: #F2B705; color: #1F3A5F; font-size: 16px; }
-.mock-school .m-logo { font-size: 19px; }
-.mock-school { gap: 12px; }
-.mock-school .m-alert { background: #FFF4CC; color: #4A3A00; border-radius: 14px; padding: 10px 14px; font-size: 14px; }
+/* Calm · Fernbrook Primary School: warm neutrals, quiet type, one tangerine pop */
+.mock-school { --m-bg: #F5F3EF; --m-fg: #1D1D1F; --m-sub: #6E6A64; --m-acc: #FF5B2E; --m-on: #FFFFFF; --m-card: #FFFFFF; --m-line: #E6E2DA; gap: 12px; }
+.mock-school .m-logo { font-size: 18px; letter-spacing: -.01em; gap: 10px; }
+.mock-school .m-logo small { display: block; font-size: 11.5px; font-weight: 500; color: var(--m-sub); letter-spacing: .02em; }
+.mock-school .m-crest { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--m-acc); color: #fff; font-size: 17px; }
+.mock-school .m-nav .on { box-shadow: 0 12px 0 -9px var(--m-fg); }
+.mock-school .m-alert { display: flex; gap: 10px; align-items: flex-start; background: var(--m-card); border: 1px solid var(--m-line); border-radius: 14px; padding: 11px 14px; font-size: 14px; }
+.mock-school .m-dot { flex: none; width: 10px; height: 10px; margin-top: 5px; border-radius: 50%; background: var(--m-acc); box-shadow: 0 0 0 4px color-mix(in srgb, var(--m-acc) 22%, transparent); }
 .mock-school .m-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.mock-school .m-tile { display: flex; flex-direction: column; gap: 6px; padding: 14px; border-radius: 16px; background: var(--m-card); font-weight: 650; font-size: 15px; }
-.mock-school .m-ico { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 9px; background: var(--m-acc); color: #fff; font-size: 15px; }
+.mock-school .m-tile { display: flex; flex-direction: column; gap: 6px; padding: 11px 14px; border-radius: 16px; background: var(--m-card); border: 1px solid var(--m-line); font-weight: 600; font-size: 15px; }
+.mock-school .m-ico { width: 28px; height: 28px; display: grid; place-items: center; border-radius: 8px; border: 1.5px solid var(--m-fg); color: var(--m-fg); font-size: 14px; }
+.mock-school .m-k { color: var(--m-sub); }
+.mock-school .m-card { border: 1px solid var(--m-line); }
 .mock-school .m-cal { display: flex; gap: 12px; align-items: center; padding: 10px; }
 .mock-school .m-cal-text strong { display: block; font-size: 15px; margin-top: 4px; }
 .mock-school .m-news strong { display: block; margin-top: 4px; }
-.mock-school .m-legal { font-size: 13px; color: var(--m-acc); text-decoration: underline; text-underline-offset: 3px; }
+.mock-school .m-legal { font-size: 13px; color: var(--m-fg); text-decoration: underline; text-decoration-color: var(--m-acc); text-underline-offset: 3px; }
 
-/* Larchmere Homes */
-.mock-estate { --m-bg: #FBFAF7; --m-fg: #1B1F1E; --m-sub: #5E6664; --m-acc: #0E5C55; --m-card: #F0EEE8; --m-line: #E4E1D8; }
-.mock-estate .m-logo { font-size: 22px; letter-spacing: .02em; text-transform: uppercase; font-weight: 800; }
-.mock-estate .m-logo em { font-style: normal; font-weight: 400; color: #B08A3E; text-transform: lowercase; letter-spacing: 0; }
-.mock-estate .m-search { display: flex; align-items: center; gap: 10px; min-height: 50px; padding: 0 16px; border-radius: 14px; background: var(--m-card); color: var(--m-sub); box-shadow: inset 0 0 0 1.5px var(--m-line); }
-.mock-estate .m-glass { font-size: 20px; color: var(--m-acc); }
+/* Vibrant · Larchmere Homes: electric violet, lime and coral, with real photos */
+.mock-estate { --m-bg: #FFFFFF; --m-fg: #14102B; --m-sub: #5B5873; --m-acc: #5B2BFF; --m-on: #FFFFFF; --m-card: #F4F1FF; --m-line: #E7E3F7;
+  --lime: #C8F53B; --coral: #FF4D6D; --k1: #2845D6; --k2: #FF6500; --k3: #2FA084; --k6: #FF4B91; padding-top: 0; gap: 12px; }
+.mock-estate .m-top { margin: 0 -20px; padding: 0 20px 16px; background: var(--m-acc); color: #fff; border-radius: 0 0 28px 28px; display: grid; gap: 12px; }
+.mock-estate .m-top .m-acct { color: #DCD3FF; }
+.mock-estate .m-logo { font-size: 23px; font-weight: 850; letter-spacing: -.03em; }
+.mock-estate .m-logo em { font-style: italic; font-weight: 400; color: var(--lime); margin-left: 4px; font-family: Georgia, "Times New Roman", serif; }
+.mock-estate .m-search { display: flex; align-items: center; justify-content: space-between; min-height: 50px; padding: 0 6px 0 16px; border-radius: 16px; background: #fff; color: var(--m-sub); font-size: 14.5px; }
+.mock-estate .m-go { background: var(--lime); color: #14102B; font-weight: 750; font-size: 14px; padding: 9px 14px; border-radius: 12px; }
 .mock-estate .m-chips { display: flex; gap: 8px; overflow: hidden; }
-.mock-estate .m-chips span { padding: 6px 12px; border-radius: 99px; box-shadow: inset 0 0 0 1.5px var(--m-line); font-size: 13.5px; white-space: nowrap; }
-.mock-estate .m-chips .on { background: var(--m-acc); color: #fff; box-shadow: none; }
-.mock-estate .m-listing { display: flex; flex-direction: column; gap: 4px; padding-bottom: 6px; }
-.mock-estate .m-photo { position: relative; display: block; border-radius: 16px; overflow: hidden; margin-bottom: 6px; }
-.mock-estate .m-photo svg { display: block; width: 100%; height: 150px; }
-.mock-estate .m-sky { fill: #CFE3EA; } .mock-estate .m-ground { fill: #9DBF8A; }
-.mock-estate .m-house path { fill: #C9805E; stroke: #8E5236; stroke-width: 2; } .mock-estate .m-win rect { fill: #F6F1E6; }
-.mock-estate .m-badge { position: absolute; top: 10px; left: 10px; background: #B08A3E; color: #fff; font: 700 11px var(--mono); letter-spacing: .1em; text-transform: uppercase; padding: 4px 8px; border-radius: 6px; }
-.mock-estate .m-price { font-size: 24px; font-weight: 800; letter-spacing: -.02em; }
-.mock-estate .m-facts { display: flex; gap: 12px; font-size: 13px; color: var(--m-sub); margin: 4px 0 8px; }
-.mock-estate .m-listing .m-btn { align-self: flex-start; }
-.mock-estate .m-peek { border-top: 1px solid var(--m-line); padding-top: 12px; }
+.mock-estate .m-chips span { padding: 7px 12px; border-radius: 99px; background: var(--m-card); font-size: 13.5px; font-weight: 600; white-space: nowrap; }
+.mock-estate .m-chips .on { background: var(--m-fg); color: var(--lime); }
+.mock-estate .m-new { display: flex; align-items: center; gap: 10px; padding: 8px 14px 8px 8px; border-radius: 18px; background: var(--lime); color: #14102B; }
+.mock-estate .m-new strong { display: block; font-size: 16px; }
+.mock-estate .m-new .m-s { color: #3D4A12; }
+.mock-estate .m-knok { display: flex; height: 56px; }
+.mock-estate .m-knok svg { height: 56px; width: 40px; overflow: visible; }
+.mock-estate .m-knok svg * { mix-blend-mode: multiply; }
+.mock-estate .m-listing { display: flex; flex-direction: column; gap: 3px; }
+.mock-estate .m-photo { position: relative; display: block; border-radius: 20px; overflow: hidden; margin-bottom: 6px; }
+.mock-estate .m-photo img { display: block; width: 100%; height: 160px; object-fit: cover; }
+.mock-estate .m-badge { position: absolute; top: 10px; left: 10px; background: var(--coral); color: #fff; font: 700 11px var(--mono); letter-spacing: .1em; text-transform: uppercase; padding: 5px 9px; border-radius: 8px; }
+.mock-estate .m-heart { position: absolute; top: 8px; right: 8px; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: #fff; color: var(--coral); font-size: 16px; }
+.mock-estate .m-row { display: flex; align-items: center; justify-content: space-between; }
+.mock-estate .m-price { font-size: 26px; font-weight: 850; letter-spacing: -.03em; }
+.mock-estate .m-tag { font-size: 12.5px; font-weight: 700; color: var(--m-acc); background: var(--m-card); padding: 5px 10px; border-radius: 99px; }
+.mock-estate .m-listing .m-btn { align-self: flex-start; margin-top: 8px; background: var(--coral); }
+.mock-estate .m-peek { display: flex; align-items: center; gap: 12px; padding-top: 12px; border-top: 1px solid var(--m-line); }
+.mock-estate .m-peek img { width: 62px; height: 62px; border-radius: 14px; object-fit: cover; }
+.mock-estate .m-peek .m-price { display: block; font-size: 19px; }
+.mock-estate .m-big { border-radius: 18px; }
+
+/* Experimental · Still Room Yoga: dusk gradient, oversized italic type, a breathing orb */
+.mock-yoga { --m-bg: linear-gradient(165deg, #FFD9C2 0%, #F7C6D4 45%, #C9B8FF 100%); --m-fg: #22152E; --m-sub: #5E4A68; --m-acc: #22152E; --m-on: #FFF4EC; --m-line: rgb(34 21 46 / .14);
+  background: var(--m-bg); gap: 14px; }
+.mock-yoga .m-logo { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 23px; letter-spacing: -.01em; }
+.mock-yoga .m-logo i { color: #E2477A; margin: 0 1px; }
+.mock-yoga .m-acct { font-size: 20px; color: var(--m-fg); }
+.mock-yoga .m-hero { position: relative; height: 230px; margin: 0 -20px; display: flex; align-items: flex-end; padding: 0 20px 6px; overflow: hidden; }
+.mock-yoga .m-hero canvas { position: absolute; right: -30px; top: -6px; width: 270px; height: 250px; color: #7B3FE4; }
+.mock-yoga .m-h { position: relative; font-family: Georgia, "Times New Roman", serif; font-style: italic; font-size: 52px; line-height: .92; letter-spacing: -.035em; }
+.mock-yoga .m-h b { font-style: normal; font-family: var(--sans); font-weight: 800; font-size: 44px; letter-spacing: -.05em; color: #E2477A; }
+.mock-yoga .m-now { display: flex; gap: 14px; align-items: center; padding: 10px; border-radius: 22px; background: rgb(255 255 255 / .55); backdrop-filter: blur(8px); }
+.mock-yoga .m-now strong { display: block; font-size: 18px; }
+.mock-yoga .m-k { color: #E2477A; }
+.mock-yoga .m-cards { display: flex; gap: 10px; margin-right: -20px; overflow: hidden; }
+.mock-yoga .m-cards > span { flex: none; width: 128px; padding: 14px; border-radius: 22px; display: flex; flex-direction: column; gap: 2px; }
+.mock-yoga .m-c1 { background: #22152E; color: #FFF4EC; } .mock-yoga .m-c1 .m-s { color: #CDB8D6; }
+.mock-yoga .m-c2 { background: rgb(255 255 255 / .7); }
+.mock-yoga .m-c3 { background: transparent; box-shadow: inset 0 0 0 1.5px var(--m-line); opacity: .75; }
+.mock-yoga .m-t { font: 600 13px var(--mono); opacity: .8; }
+.mock-yoga .m-pack { display: flex; align-items: center; gap: 12px; font-size: 14px; }
+.mock-yoga .m-ring { width: 34px; height: 34px; border-radius: 50%; background: conic-gradient(#E2477A calc(var(--p) * 1%), rgb(34 21 46 / .14) 0); -webkit-mask: radial-gradient(circle 11px, transparent 98%, #000); mask: radial-gradient(circle 11px, transparent 98%, #000); }
+.mock-yoga .m-cta { background: transparent; border-top: 0; }
+.mock-yoga .m-big { border-radius: 99px; }
 
 @media (prefers-color-scheme: dark) {
-  .mock-yoga { --m-bg: #121815; --m-fg: #E8EFEA; --m-sub: #9DB0A4; --m-acc: #8FC7A8; --m-on: #0F1A14; --m-card: #1B2420; --m-line: #26322C; }
-  .mock-school { --m-bg: #0E1626; --m-fg: #E7EDF7; --m-sub: #9AA8C0; --m-acc: #F2B705; --m-on: #1A1400; --m-card: #17223A; --m-line: #22304C; }
-  .mock-school .m-ico { color: #1A1400; }
-  .mock-school { gap: 12px; }
-.mock-school .m-alert { background: #3A3000; color: #FFE9A3; }
-  .mock-estate { --m-bg: #111514; --m-fg: #ECEFEE; --m-sub: #9EA8A5; --m-acc: #5CC4B8; --m-on: #06201D; --m-card: #1A201F; --m-line: #29312F; }
-  .mock-estate .m-sky { fill: #2C4650; } .mock-estate .m-ground { fill: #3E5A37; }
-  .mock-estate .m-house path { fill: #8A5A43; stroke: #5E3A29; } .mock-estate .m-win rect { fill: #F3D98B; }
-  .mock-estate .m-chips .on { color: #06201D; }
+  .mock-school { --m-bg: #141414; --m-fg: #F2F0EC; --m-sub: #A39E96; --m-acc: #FF7A52; --m-on: #1A0B05; --m-card: #1E1E1E; --m-line: #2C2C2C; }
+  .mock-school .m-crest { color: #1A0B05; }
+  .mock-estate { --m-bg: #100D1F; --m-fg: #F3F0FF; --m-sub: #ABA6C8; --m-acc: #6E45FF; --m-card: #1D1838; --m-line: #2A2450; }
+  .mock-estate .m-search { background: #1D1838; color: #ABA6C8; }
+  .mock-estate .m-chips .on { background: var(--lime); color: #14102B; }
+  .mock-yoga { --m-bg: linear-gradient(165deg, #2B1A3A 0%, #3B1C38 50%, #171236 100%); --m-fg: #FCEFF3; --m-sub: #C9B2CF; --m-acc: #FCEFF3; --m-on: #22152E; --m-line: rgb(252 239 243 / .18); }
+  .mock-yoga .m-now { background: rgb(255 255 255 / .08); }
+  .mock-yoga .m-c1 { background: #FCEFF3; color: #22152E; } .mock-yoga .m-c1 .m-s { color: #6E5A78; }
+  .mock-yoga .m-c2 { background: rgb(255 255 255 / .1); }
+  .mock-yoga .m-hero canvas { color: #FFC7DA; }
 }
 
 /* Thumb zone diagram */

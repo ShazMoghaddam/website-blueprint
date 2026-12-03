@@ -38,6 +38,8 @@ MOCKUPS = ROOT / "mockups"
 # Bezel tiles (clock and calendar) run live inside some mockups. The script is served from this site
 # and only loaded on pages that use a tile.
 BEZEL_TILES = "assets/vendor/bezel-tiles-2.3.0.min.js"
+# Orbs (dot animations) also run in some mockups, loaded the same way: only where a page uses one.
+ORBS = "assets/vendor/orbs-1.8.0.min.js"
 
 SITE_NAME = "Website Blueprint"
 SITE_URL = "https://shazmoghaddam.github.io/website-blueprint/"
@@ -168,7 +170,7 @@ def render_markdown(page: Page) -> None:
         elif kind == "chart":
             html_ = chart_html(name, page.file)
         else:
-            html_ = mockups_html(name.split(), page.file)
+            html_ = mockups_html(name.split(), page.file, "../" * page.depth)
         page.html = page.html.replace(f"<p>FIGURE{i}END</p>", html_)
         if f"FIGURE{i}END" in page.html:
             raise BuildError(f"{page.file}: put {{% {kind} {name} %}} on a line of its own")
@@ -215,14 +217,18 @@ def diagram_html(name: str, file: str) -> str:
     )
 
 
-def mockups_html(names: list[str], file: str) -> str:
-    """Phone mockups side by side, numbered, with each one's caption listed underneath."""
+def mockups_html(names: list[str], file: str, root: str) -> str:
+    """Phone mockups side by side, numbered, with each one's caption listed underneath.
+
+    A mockup writes `{{root}}` before site paths (such as its photos), and gets the right
+    relative path for the page it's placed on.
+    """
     phones, captions = [], []
     for name in names:
         path = MOCKUPS / f"{name}.html"
         if not path.exists():
             raise BuildError(f"{file}: no mockup called {name} (looked for mockups/{name}.html)")
-        mock = path.read_text(encoding="utf-8").strip()
+        mock = path.read_text(encoding="utf-8").strip().replace("{{root}}", root)
         caption = re.search(r'data-caption="([^"]+)"', mock)
         if not caption or 'role="img"' not in mock or "aria-label=" not in mock:
             raise BuildError(f"mockups/{name}.html needs role, aria-label and data-caption")
@@ -406,12 +412,18 @@ def render_page(page: Page, pages: list[Page], template: Template) -> str:
         article=article,
         repo=REPO_URL,
         body_class="home" if is_home else "chapter",
-        scripts=(
-            f'<script type="module" src="{root}{BEZEL_TILES}"></script>'
-            if "<bezel-" in page.html
-            else ""
-        ),
+        scripts=page_scripts(page.html, root),
     )
+
+
+def page_scripts(page_html: str, root: str) -> str:
+    """Load the Bezel tiles and Orbs scripts only on pages that use them."""
+    tags = []
+    if "<bezel-" in page_html:
+        tags.append(f'<script type="module" src="{root}{BEZEL_TILES}"></script>')
+    if "data-orb" in page_html:
+        tags.append(f'<script src="{root}{ORBS}" defer></script>')
+    return "\n".join(tags)
 
 
 def search_entries(pages: list[Page]) -> list[dict]:
@@ -512,6 +524,8 @@ def build(out: Path = OUT, content: Path = CONTENT) -> list[Page]:
     # Tells GitHub Pages to serve the files as they are, without running Jekyll over them.
     (out / ".nojekyll").write_text("")
     shutil.copytree(ASSETS, out / "assets")
+    if (MOCKUPS / "photos").exists():
+        shutil.copytree(MOCKUPS / "photos", out / "assets" / "photos")
     return pages
 
 

@@ -4,6 +4,13 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Mockups refresh
+- The three example home screens now show three design personalities: calm (Fernbrook Primary School: warm neutrals with one tangerine pop), vibrant (Larchmere Homes: electric violet, lime and coral) and experimental (Still Room Yoga: a dusk gradient, oversized italic type and a breathing animation).
+- Larchmere Homes uses real photos of a London home in place of the drawing, with all metadata removed, plus a "24 new homes" count in KNOK digits.
+- Still Room Yoga gets a live Orbs animation and the softer Bezel *relief* clock face.
+- The Orbs script (1.8.0) is served from the site and loaded only on pages that use it.
+- New test: photos carry no metadata. The photos are © Shaz Moghaddam and not covered by the MIT licence.
+
 ### Chapter 03: Design and user experience
 - Written: navigation in the customer's words, phone and thumb first, accessibility to WCAG 2.2 AA, the 2026 look, and speed.
 - Four charts from the research, each a different type: UK traffic by device (donut), accessibility failures 2019 to 2026 (line), the six most common failures (bars) and Core Web Vitals on phones and computers (grouped bars).
