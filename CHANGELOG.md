@@ -4,6 +4,16 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-03
+
+The first complete release: all 11 chapters are ready, with 20 charts, 9 diagrams, six phone mockups and three example businesses running through every chapter.
+
+### Launch
+- A README banner and a GitHub social preview, drawn in code (`blueprint/branding.py`, rendered by `python assets/build.py`): blueprint-paper navy, three phones in the calm, vibrant and experimental styles, and my two-tone signature along the bottom.
+- Shared links now show the social preview (Open Graph and large-card tags on every page).
+- README: the banner, a release badge and one consistent *Ready* status for every chapter.
+- Version 1.0.0 in `pyproject.toml`.
+
 ### Chapters 08 to 11: every chapter is now ready
 - **08 From first call to launch:** the six steps (first call, discovery, design, build, testing and launch), handover and training, and who does what. A client journey diagram, a chart of who looks after UK business websites (stacked columns) and a project timeline (waterfall, my estimate).
 - **09 Care and maintenance:** what a care plan includes, updates and security, backups and recovery, monitoring, fixes versus change requests, check-ins and keeping the site current (including when AI is worth adding). A care calendar diagram and a chart of WordPress vulnerabilities per year (area).
@@ -93,3 +103,6 @@ All notable changes to this project are listed here. The format follows [Keep a 
 - Self-hosted Inter and JetBrains Mono fonts (SIL Open Font Licence), so visiting the site sends nothing to a font CDN.
 - A sitemap, a 404 page and canonical links.
 - Checks (CI, with a status badge): lint, British spelling, no em dashes, chapter details, every internal link and anchor, basic accessibility (one main heading per page, alt text, page language) and that `docs/` matches a fresh build.
+
+[Unreleased]: https://github.com/ShazMoghaddam/website-blueprint/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/ShazMoghaddam/website-blueprint/releases/tag/v1.0.0
