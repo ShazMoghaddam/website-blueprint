@@ -82,13 +82,19 @@ Fewer than half of sites pass on phones, so passing them is an easy way to beat 
 
 Here are the home screens, designed at a real phone width. For these mockups I've swapped Wagtail & Co for **Larchmere Homes**, a fictional estate agent. Wagtail & Co's home screen would look a lot like Still Room Yoga's, since both are booking-led, while an estate agent shows the one module the others don't use: listings.
 
+The three also show three design personalities a client might choose from, all built on the same rules (navigation in their words, the main action at the bottom, accessible colours):
+
+- **Calm** (Fernbrook Primary School): warm neutrals and quiet type, with one bright colour saved for what matters.
+- **Vibrant** (Larchmere Homes): bold colour blocks and real photography doing the selling.
+- **Experimental** (Still Room Yoga): a gradient, oversized type and live motion, for a brand that wants to feel different.
+
 {% mockups still-room-yoga fernbrook-primary larchmere-homes %}
 
-The clock and calendar are live [Bezel](https://github.com/ShazMoghaddam/bezel) tiles, showing today's time and month, served from this site and loaded only on this page.
+They're made with my own open-source tools. The breathing dots are [Orbs](https://github.com/ShazMoghaddam/orbs), the clock and calendar are live [Bezel](https://github.com/ShazMoghaddam/bezel) tiles, and the "24" is drawn in [KNOK](https://github.com/ShazMoghaddam/knok-matrix) digits. The scripts are served from this site and load only on this page. The house photos are of a real London home, used with permission, with their location data removed.
 
-- **Still Room Yoga** leads with today, because "Can I get to a class today?" is the first question. Every class shows spaces left, so nobody taps into a full class, and the pack balance sits in view to nudge a renewal. *Book a class* stays in the bottom bar on every page.
+- **Still Room Yoga** leads with today, because "Can I get to a class today?" is the first question. Every class card shows spaces left, so nobody taps into a full class, and the pack balance sits in view to nudge a renewal. The motion is slow and calm, and it stops for anyone whose device asks for less. *Book a class* stays at the bottom on every page.
 - **Fernbrook Primary School** leads with this week's notice, because a closure matters more than a welcome message. The four jobs parents come for are big buttons, and the statutory information the school must publish is one tap away, not buried.
-- **Larchmere Homes** leads with search, because that's what buyers come to do. Filters stay visible, each listing shows the facts that decide a viewing (price, distance to the station, garden, energy rating) and a free valuation, the agent's most valuable lead, is always in reach.
+- **Larchmere Homes** leads with search, because that's what buyers come to do. Filters stay visible, a real photo sells each home better than any words, each listing shows the facts that decide a viewing (price, distance to the station, energy rating) and a free valuation, the agent's most valuable lead, is always in reach.
 - **Wagtail & Co** follows the same pattern as Still Room Yoga: the next walk, spaces in today's day care and *Book a walk* at the bottom, with a strip of treats and food under the bookings.
 
 ## Questions to ask the client

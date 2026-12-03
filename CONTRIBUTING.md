@@ -63,7 +63,8 @@ status: draft        # draft or ready
 
 1. Write it as HTML in `mockups/`, designed at a real phone width (375 pixels), using the `.mock` classes in `blueprint/assets/site.css`. Give the brand its own light and dark colours.
 2. The root element needs `role="img"`, an `aria-label` that describes the whole screen in words, and a short `data-caption`. Use plain `div` and `span` elements only, with no links or buttons, because the mockup is a picture of a screen, not a working one.
-3. Place one or more side by side with `{% mockups first-name second-name %}`. A Bezel tile (`<bezel-clock>`, `<bezel-calendar>`) inside a mockup loads the Bezel script on that page automatically.
+3. Place one or more side by side with `{% mockups first-name second-name %}`. A Bezel tile (`<bezel-clock>`, `<bezel-calendar>`) or an Orbs canvas (`<canvas data-orb>`) inside a mockup loads its script on that page automatically.
+4. Photos go in `mockups/photos/` as WebP, sized for the slot and with **all metadata removed** (it can include where a photo was taken). Write their paths as `{{root}}assets/photos/name.webp`; the build fills in the right path for the page. Give them `alt=""`, since the mockup's own description covers them.
 
 ## Adding a chart
 
