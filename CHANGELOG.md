@@ -4,6 +4,12 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Chapter 06: Platform or custom build
+- Written: the five routes, what platforms do well, where they get in the way (app stacks, speed, design limits, leaving), what a custom build gives and asks of the owner, the middle ground of a custom front with a platform behind, and how I decide.
+- A decision flowchart: four questions, asked in order, leading to one of five routes.
+- Three charts: sites by platform (horizontal bars coloured by kind), Shopify stores by number of apps (a colour per band) and how the five routes compare (matrix, my estimate).
+- New research notes on Shopify app stacks, Mindbody, Momence, Time To Pet, Squarespace scheduling, leaving Squarespace and headless Shopify.
+
 ### Chapter 04: The owner dashboard
 - Written: the three jobs of a dashboard, updating content and prices safely, sales, stock and orders, timetables and bookings, customers and messages, roles and permissions, guard rails, and designing it phone first.
 - Two charts from Baymard Institute: baskets never bought (gauge) and why ready buyers give up (bars, coloured by what a better checkout fixes).

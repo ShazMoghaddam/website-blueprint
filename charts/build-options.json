@@ -1,0 +1,66 @@
+{
+  "name": "build-options",
+  "caption": "How each route does on the things owners care about. Green is strong, blue is fine and pink is weak. No route is strong everywhere, so the choice comes down to what the business needs most.",
+  "source": "My estimate, December 2026, from building and planning sites like these.",
+  "alt": "How the five routes compare · my estimate: 5 rows by 6 columns: Weak 6, OK 12, Strong 12",
+  "width": 760,
+  "height": 409,
+  "table": {
+    "columns": [
+      "Route",
+      "Quick to launch",
+      "Owner edits safely",
+      "Several modules together",
+      "Fast pages",
+      "Own the design and data",
+      "Little to look after"
+    ],
+    "rows": [
+      [
+        "Website builder",
+        "Strong",
+        "OK",
+        "Weak",
+        "OK",
+        "Weak",
+        "Strong"
+      ],
+      [
+        "Shop platform",
+        "Strong",
+        "OK",
+        "Weak",
+        "OK",
+        "OK",
+        "OK"
+      ],
+      [
+        "Booking tool",
+        "Strong",
+        "OK",
+        "OK",
+        "OK",
+        "Weak",
+        "Strong"
+      ],
+      [
+        "Custom front, platform behind",
+        "OK",
+        "Strong",
+        "Strong",
+        "Strong",
+        "OK",
+        "OK"
+      ],
+      [
+        "Custom build",
+        "Weak",
+        "Strong",
+        "Strong",
+        "Strong",
+        "Strong",
+        "Weak"
+      ]
+    ]
+  }
+}

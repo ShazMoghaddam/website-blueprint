@@ -1,0 +1,73 @@
+{
+  "options": {
+    "color": "#D6407A,#2F7FD8,#1E9E6A",
+    "heading": "How the five routes compare · my estimate",
+    "id": "build-options-light",
+    "labels": [
+      "Quick to launch",
+      "Owner edits safely",
+      "Several modules together",
+      "Fast pages",
+      "Own the design and data",
+      "Little to look after"
+    ],
+    "levels": [
+      "Weak",
+      "OK",
+      "Strong"
+    ],
+    "rows": [
+      "Website builder",
+      "Shop platform",
+      "Booking tool",
+      "Custom front, platform behind",
+      "Custom build"
+    ],
+    "theme": "light",
+    "values": [
+      [
+        2,
+        1,
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        2,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        1,
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        2,
+        0
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "matrix"
+}

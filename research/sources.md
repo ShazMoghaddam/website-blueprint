@@ -125,12 +125,23 @@ What I found when researching the blueprint in December 2026, in my own words, w
 
 **What this means (my take):** most reasons are design problems with design fixes: show the full cost early, allow guest checkout, keep to three steps, offer wallets and test the checkout properly. Delivery speed and returns are business decisions, so I raise them with the owner rather than hide them.
 
+## 13. Platforms, booking tools and custom builds (added for chapter 06)
+
+- **App stacks on Shopify.** Across 422 Shopify stores with at least one app, Hyperspeed detected 5.94 apps on average (median 4), and some stores ran up to 25. Only apps visible in the page code were counted, so the author calls this an undercount. Chat and support widgets, session recording, upsell tools and analytics put the most work on the browser, and stores with shipping, popup and support apps had the lowest average mobile speed scores (273 stores, May 2026). ([Hyperspeed](https://hyperspeed.me/blog/how-many-shopify-apps-the-average-store-have/), 11 Jun 2026) Other 2026 estimates put the average at about six apps (Uptek, via [Exploding Topics](https://explodingtopics.com/blog/shopify-stats), 2026) or six to eight, with 87% of merchants relying on apps ([Craftberry, via Branvas](https://branvas.com/blogs/news/shopify-ecosystem-statistics), 7 Apr 2026).
+- **Mindbody** says every plan includes a bookable website, and that its app marketplace reaches more than 3 million monthly active users. It covers drop-ins, memberships, packs, workshops, waitlists and waivers. This is Mindbody's own comparison, so I treat it as a vendor claim. ([Mindbody](https://www.mindbodyonline.com/business/education/comparison/best-yoga-studio-software-2026-10-tools-compared), checked 3 Dec 2026)
+- **Momence** is aimed at boutique studios and mixed wellness businesses, with a marketplace, booking, memberships and customer records. (Mindbody's comparison, as above; [Capterra](https://capterra.com/p/229516/Ribbon/), updated 13 Mar 2026)
+- **Time To Pet** brings scheduling, invoicing, payments, a client portal and app, GPS check-in and check-out, visit report cards and staff permissions together for pet care businesses. ([Capterra](https://www.capterra.com/p/144329/Time-To-Pet/), updated 27 Apr 2026; [Time To Pet](https://www.timetopet.com/dog-walking-software), checked 3 Dec 2026)
+- **Squarespace scheduling (Acuity)** handles one-to-one appointments, classes and group events, and sells packages, gift certificates and subscriptions that clients redeem when they book. It can also be embedded in sites not built on Squarespace. ([Acuity help centre](https://help.acuityscheduling.com/hc/articles/16676930385933), checked 3 Dec 2026; [Acuity features](https://acuityscheduling.com/features), checked 3 Dec 2026)
+- **Leaving Squarespace.** The export is a WordPress-format file of pages and posts, products export to a spreadsheet, and the design doesn't export at all. Images can't be downloaded in bulk. ([Comparedge](https://comparedge.com/tools/squarespace/migration), checked 3 Dec 2026; [Swell](https://www.swell.is/content/migrating-squarespace-swell), 23 Sep 2026)
+- **Headless Shopify.** A custom front can use Shopify as its back end through the Storefront API, with Shopify handling cart, checkout and orders. Shopify itself says a custom front needs developers to build and maintain it, and takes longer to launch. ([Shopify](https://www.shopify.com/ca/enterprise/blog/headless-commerce), checked 3 Dec 2026; [Shopify, headless ecommerce platforms](https://www.shopify.com/enterprise/blog/headless-ecommerce-platform), checked 3 Dec 2026) Owners lose the drag-and-drop theme editor, so small changes need a developer. ([Shopify Community](https://community.shopify.com/t/to-headless-or-not-to-headless-a-shopify-expert-s-guide-to-the-pros-and-cons/588578), checked 3 Dec 2026)
+
+**What this means (my take):** booking tools are very good at the job they were built for, and their marketplaces can bring in customers, so I'd connect one before rebuilding it. Shop platforms are the same for selling. The cost shows up when a business needs several of these together: apps and tools pile up, pages slow down and the owner's day is split across logins. That's where a custom build, or a custom front with the tool behind it, pays its way.
+
 ---
 
 ## Still to research
 
 These come up in later steps, and I'll research them when I write each chapter:
 
-- **Booking and membership tools** for dog care and yoga (such as Mindbody, Momence and Time To Pet): what they do, and when to connect one instead of building.
 - **School-specific needs:** parent payments, the public sector accessibility rules, and how they apply to maintained schools and academies.
 - **Modern browser features** that make the build lighter (view transitions, scroll-driven animation, container queries).
