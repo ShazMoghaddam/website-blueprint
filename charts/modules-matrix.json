@@ -1,0 +1,93 @@
+{
+  "name": "modules-matrix",
+  "caption": "Which modules each type of business needs. Orange is core (the site isn't doing its job without it), blue is optional (worth adding for some) and grey is not needed.",
+  "source": "My estimate, December 2026, from building and planning sites like these.",
+  "alt": "Which modules each business needs · my estimate: 8 rows by 6 columns: Not needed 14, Optional 20, Core 14",
+  "width": 720,
+  "height": 442,
+  "table": {
+    "columns": [
+      "Business",
+      "Shop",
+      "Bookings",
+      "Memberships",
+      "Listings",
+      "Enquiries",
+      "Events"
+    ],
+    "rows": [
+      [
+        "Dog care",
+        "Optional",
+        "Core",
+        "Optional",
+        "Not needed",
+        "Optional",
+        "Optional"
+      ],
+      [
+        "Yoga or Pilates",
+        "Optional",
+        "Core",
+        "Core",
+        "Not needed",
+        "Optional",
+        "Optional"
+      ],
+      [
+        "Gym",
+        "Optional",
+        "Core",
+        "Core",
+        "Not needed",
+        "Optional",
+        "Not needed"
+      ],
+      [
+        "Tennis club",
+        "Optional",
+        "Core",
+        "Core",
+        "Not needed",
+        "Optional",
+        "Core"
+      ],
+      [
+        "School",
+        "Optional",
+        "Optional",
+        "Not needed",
+        "Not needed",
+        "Core",
+        "Core"
+      ],
+      [
+        "Café or restaurant",
+        "Optional",
+        "Core",
+        "Not needed",
+        "Not needed",
+        "Optional",
+        "Optional"
+      ],
+      [
+        "Clothing shop",
+        "Core",
+        "Not needed",
+        "Optional",
+        "Not needed",
+        "Optional",
+        "Optional"
+      ],
+      [
+        "Estate agent",
+        "Not needed",
+        "Optional",
+        "Not needed",
+        "Core",
+        "Core",
+        "Not needed"
+      ]
+    ]
+  }
+}

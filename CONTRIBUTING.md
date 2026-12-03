@@ -6,6 +6,7 @@ Thanks for your interest. Issues and pull requests are welcome, especially corre
 
 ```bash
 pip install -e ".[dev]"
+python -m blueprint.charts     # draws the charts into charts/
 python -m blueprint.build      # writes the site to docs/
 python -m http.server -d docs  # then open http://localhost:8000
 ```
@@ -16,10 +17,11 @@ python -m http.server -d docs  # then open http://localhost:8000
 ruff check .
 ruff format .
 pytest
-python -m blueprint.build      # commit the updated docs/ with your change
+python -m blueprint.charts
+python -m blueprint.build      # commit the updated charts/ and docs/ with your change
 ```
 
-CI runs the same checks, and fails if `docs/` doesn't match a fresh build.
+CI runs the same checks, and fails if `charts/` or `docs/` doesn't match a fresh build.
 
 ## Writing rules
 
@@ -47,7 +49,23 @@ status: draft        # draft or ready
 ```
 
 - `status: draft` adds a "Being written" badge to the chapter in the menu and on the page.
+- `status: ready` also needs an `in_short:` list in the header, and the chapter must end with `## For the three examples`, `## Questions to ask the client` and `## Sources`, in that order.
 - To link to another chapter, link to its file: `[the module menu](02-modules.md#hybrids)`. The build turns that into the right page address, and the tests fail if the file or the `#heading` doesn't exist.
+
+## Adding a diagram
+
+1. Draw it as an SVG in `diagrams/`, named like `booking-flow.svg`. Use the classes in `blueprint/assets/site.css` (`dg-box`, `dg-acc`, `dg-link` and so on) instead of fixed colours, so it follows light and dark mode.
+2. Give it `role="img"`, a `<title>` and a full `<desc>` that says in words what the diagram shows, linked with `aria-labelledby`.
+3. Start every `id` inside it with a short prefix of its own (`sys-`, `fab-`), because several diagrams can share a page.
+4. Place it in a chapter with `{% diagram booking-flow %}` on a line of its own. The `<title>` becomes the caption.
+
+## Adding a chart
+
+1. Put the data in `data/` with a source and date on every row (see [data/README.md](data/README.md)).
+2. Add a drawing function and a `ChartDef` to `CHARTS` in `blueprint/charts.py`, with a caption and a source line. Use the theme colours in `THEMES`, and give each chart a different type and bold colours where it suits the data.
+3. Run `python -m blueprint.charts`, then place it with `{% chart name %}` on a line of its own.
+
+The tests fail if a diagram or chart isn't used anywhere, has no description, or if `charts/` doesn't match the data.
 
 ## Style for code
 

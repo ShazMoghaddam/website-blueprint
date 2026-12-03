@@ -70,3 +70,22 @@ def test_chapter_numbers_have_no_gaps(content, tmp_path):
     (content / "02-shop.md").rename(content / "03-shop.md")
     with pytest.raises(b.BuildError, match="no gaps"):
         b.build(out=tmp_path / "out", content=content)
+
+
+def test_finished_chapters_have_the_full_shape(content, tmp_path):
+    """A chapter marked ready needs the In short box and the three closing sections."""
+    (content / "02-shop.md").write_text(
+        "---\ntitle: Shop\nsummary: One line.\nstatus: ready\n---\n\n## Shop\n",
+        encoding="utf-8",
+    )
+    with pytest.raises(b.BuildError, match="For the three examples"):
+        b.build(out=tmp_path / "out", content=content)
+
+
+def test_finished_chapters_follow_the_shape():
+    for p in b.load_pages()[1:]:
+        if p.draft:
+            continue
+        b.render_markdown(p)
+        h2 = [h.text for h in p.headings if h.level == 2]
+        assert h2[-3:] == list(b.READY_SECTIONS), f"{p.file}: end with {b.READY_SECTIONS}"

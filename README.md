@@ -16,8 +16,8 @@ A living blueprint for building modern websites for any business, big or small: 
 
 | # | Chapter | What it covers | Status |
 |---|---|---|---|
-| 01 | [The common base](content/01-the-common-base.md) | The shared foundation: customer site, owner dashboard, back end, database and connected services | Being written |
-| 02 | [Modules by business type](content/02-modules.md) | Shop, bookings, memberships, listings and enquiries, and which businesses need which | Being written |
+| 01 | [The common base](content/01-the-common-base.md) | The shared foundation: customer site, owner dashboard, back end, database and connected services | ✅ Ready |
+| 02 | [Modules by business type](content/02-modules.md) | Shop, bookings, memberships, listings, enquiries and events, and which businesses need which | ✅ Ready |
 | 03 | [Design and user experience](content/03-design-and-ux.md) | Navigation, mobile first, accessibility and 2026 design trends | Being written |
 | 04 | [The owner dashboard](content/04-owner-dashboard.md) | Images, prices, stock, timetables and bookings, plus the booking and checkout flows | Being written |
 | 05 | [Modern features for 2026](content/05-modern-features.md) | One-tap payments, quick booking, smart search and chat, being found | Being written |
@@ -28,13 +28,15 @@ A living blueprint for building modern websites for any business, big or small: 
 | 10 | [How to talk about it](content/10-pitch.md) | The outcome-first pitch, with lines for each type of business | Being written |
 | 11 | [Plain-English glossary](content/11-glossary.md) | Developer and client terms, each with what it actually means | Being written |
 
+Charts by [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts) by Shaz Moghaddam.
+
 ## Three example businesses
 
-Three fictional businesses run through every chapter, so each idea is shown working:
+Three fictional businesses run through every chapter, so each idea is shown working. Any resemblance to a real business is a mistake.
 
-- **Dog care:** books walks and day care, and sells food, treats and grooming products.
-- **Yoga studio:** books classes, sells memberships and class packs, and sells mats, bottles and bands.
-- **School:** shares news and term dates, handles admissions enquiries and takes payments for trips and clubs.
+- **Wagtail & Co (dog care):** books walks, day care and grooming, and sells food, treats and grooming products.
+- **Still Room Yoga:** books classes, sells class packs and memberships, and sells mats, bottles and bands.
+- **Fernbrook Primary School:** shares news and term dates, keeps its required information up to date, handles admissions enquiries and takes payments for trips and clubs.
 
 ## Research and data
 
@@ -48,22 +50,29 @@ Trends and figures are researched on the web, never written from memory.
 - **Chapters are Markdown** in `content/`. The number at the front of each file name sets the order; the rest becomes the page address (`03-design-and-ux.md` is published at `/design-and-ux/`).
 - **One build script** (`python -m blueprint.build`) turns them into a static, multi-page site in `docs/`, which GitHub Pages serves. It adds the chapter menu, previous and next links, a search index, a sitemap and a 404 page. The same input always gives the same output.
 - **Links between chapters are checked.** Write them as links to the file, such as `[hybrids](02-modules.md#hybrids)`. The build turns them into page addresses and stops with a clear message if the chapter or heading doesn't exist.
+- **Every finished chapter has the same shape:** an *In short* box at the top, then the sections, then *For the three examples*, *Questions to ask the client* and *Sources*. The build won't publish a chapter marked `ready` without them.
+- **Diagrams and charts are placed with one line.** `{% diagram system-map %}` puts `diagrams/system-map.svg` into the page, so it follows light and dark mode. `{% chart modules-matrix %}` puts in a chart drawn with [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts), in both themes, with its caption, source and a *Show the data* table. The build stops if a name doesn't exist.
+- **Charts come from the data.** `python -m blueprint.charts` reads `data/` and draws every chart into `charts/` with Bezel Charts (pinned to an exact version), plus a data snapshot for each. On Dependabot's Bezel Charts pull requests, the shared [Redraw charts](.github/workflows/redraw-charts.yml) workflow redraws them for you.
 - **Fast and private by design.** No trackers, no cookies, no font CDN: the fonts (Inter and JetBrains Mono, SIL Open Font Licence) are served from this repo. The only script is the search box, and it runs entirely in your browser.
 - **Checks on every pull request** ([Check](.github/workflows/ci.yml)): lint, British spelling, no em dashes, chapter details, every internal link and heading, accessibility basics (page language, one main heading per page, alt text, no repeated ids), and that `docs/` matches a fresh build.
 
 ### What the chapter header does
 
-Each chapter starts with a short header. All three fields are required.
+Each chapter starts with a short header. `title`, `summary` and `status` are always required.
 
 ```yaml
 ---
 title: Design and user experience
 summary: One sentence, shown on the home page, under the title and in search results.
 status: draft   # draft or ready
+in_short:       # needed once the chapter is ready
+  - The first key point.
+  - The second key point.
 ---
 ```
 
 - `status: draft` shows a "Being written" badge on the home page, a hollow dot in the menu and a note at the top of the chapter.
+- `status: ready` needs an `in_short:` list in the header (shown as the *In short* box, with Markdown links allowed) and the three closing sections.
 - Put a value in double quotes if it contains a colon, or the build stops and says so.
 - Use `##` and `###` for headings. The title is the page's only main heading, so a `#` in the text stops the build. `##` headings also appear under the chapter's name in the menu.
 
@@ -71,18 +80,22 @@ status: draft   # draft or ready
 
 ```bash
 pip install -e ".[dev]"
+python -m blueprint.charts       # draws the charts from data/ into charts/
 python -m blueprint.build        # writes the site to docs/
 python -m http.server -d docs    # open http://localhost:8000
 pytest                           # the same checks CI runs
 ```
 
-Commit the updated `docs/` along with any change to `content/` or `blueprint/`. CI fails if they don't match.
+Commit the updated `charts/` and `docs/` along with any change to `content/`, `data/`, `diagrams/` or `blueprint/`. CI fails if they don't match.
 
 ## Layout
 
 ```text
 content/              the chapters, in Markdown (index.md is the home page)
 blueprint/build.py    turns content/ into the site
+blueprint/charts.py   draws the charts from data/ with Bezel Charts
+diagrams/             hand-drawn SVG diagrams
+charts/               the drawn charts, their data snapshots and captions (don't edit by hand)
 blueprint/templates/  the page template
 blueprint/assets/     CSS, the search script and the fonts
 docs/                 the built site, served by GitHub Pages (don't edit by hand)

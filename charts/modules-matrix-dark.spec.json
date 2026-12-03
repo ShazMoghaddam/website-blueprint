@@ -1,0 +1,100 @@
+{
+  "options": {
+    "color": "#262D3D,#4DA3FF,#FF8A4C",
+    "heading": "Which modules each business needs · my estimate",
+    "id": "modules-matrix-dark",
+    "labels": [
+      "Shop",
+      "Bookings",
+      "Memberships",
+      "Listings",
+      "Enquiries",
+      "Events"
+    ],
+    "levels": [
+      "Not needed",
+      "Optional",
+      "Core"
+    ],
+    "rows": [
+      "Dog care",
+      "Yoga or Pilates",
+      "Gym",
+      "Tennis club",
+      "School",
+      "Café or restaurant",
+      "Clothing shop",
+      "Estate agent"
+    ],
+    "theme": "dark",
+    "values": [
+      [
+        1,
+        2,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        2,
+        2,
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        2,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        2,
+        2,
+        0
+      ]
+    ],
+    "width": 720
+  },
+  "spec": "bezel-charts/1",
+  "type": "matrix"
+}

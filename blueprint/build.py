@@ -32,6 +32,8 @@ OUT = ROOT / "docs"
 HERE = Path(__file__).resolve().parent
 TEMPLATES = HERE / "templates"
 ASSETS = HERE / "assets"
+DIAGRAMS = ROOT / "diagrams"
+CHARTS = ROOT / "charts"
 
 SITE_NAME = "Website Blueprint"
 SITE_URL = "https://shazmoghaddam.github.io/website-blueprint/"
@@ -39,6 +41,9 @@ SITE_PATH = "/website-blueprint/"  # where GitHub Pages serves the site; used by
 REPO_URL = "https://github.com/ShazMoghaddam/website-blueprint"
 
 REQUIRED_FIELDS = ("title", "summary", "status")
+# Every finished chapter has the same shape, so readers always know where to look.
+READY_SECTIONS = ("For the three examples", "Questions to ask the client", "Sources")
+FIGURE = re.compile(r"^\{% (diagram|chart) ([a-z0-9]+(?:-[a-z0-9]+)*) %\}$", re.M)
 STATUSES = ("draft", "ready")
 CHAPTER_FILE = re.compile(r"^(\d{2})-([a-z0-9]+(?:-[a-z0-9]+)*)\.md$")
 MD_LINK = re.compile(r'href="(?:\./)?((?:\d{2}-[a-z0-9-]+|index)\.md)(#[^"]*)?"')
@@ -63,6 +68,7 @@ class Page:
     meta: dict
     source: str
     html: str = ""
+    box_html: str = ""  # the In short box, if the chapter has one
     headings: list[Heading] = field(default_factory=list)
 
     @property
@@ -145,7 +151,18 @@ def render_markdown(page: Page) -> None:
         extensions=["tables", "toc", "attr_list", "fenced_code", "sane_lists", "md_in_html"],
         extension_configs={"toc": {"toc_depth": "2-3"}},
     )
-    page.html = md.convert(page.source)
+    figures: list[tuple[str, str]] = []
+
+    def hold(m: re.Match) -> str:
+        figures.append((m.group(1), m.group(2)))
+        return f"FIGURE{len(figures) - 1}END"
+
+    page.html = md.convert(FIGURE.sub(hold, page.source))
+    for i, (kind, name) in enumerate(figures):
+        html_ = diagram_html(name, page.file) if kind == "diagram" else chart_html(name, page.file)
+        page.html = page.html.replace(f"<p>FIGURE{i}END</p>", html_)
+        if f"FIGURE{i}END" in page.html:
+            raise BuildError(f"{page.file}: put {{% {kind} {name} %}} on a line of its own")
 
     def walk(tokens):
         for t in tokens:
@@ -155,6 +172,71 @@ def render_markdown(page: Page) -> None:
     page.headings = list(walk(md.toc_tokens))
     if re.search(r"<h1[\s>]", page.html):
         raise BuildError(f"{page.file}: use '##' for headings; the page title is the only '#'")
+    in_short = page.meta.get("in_short") or []
+    if in_short:
+        page.box_html = (
+            '<aside class="in-short" aria-label="In short"><p class="label">In short</p><ul>'
+            + "".join(f"<li>{inline_md(item)}</li>" for item in in_short)
+            + "</ul></aside>"
+        )
+    if page.slug and not page.draft:
+        names = {h.text for h in page.headings if h.level == 2}
+        missing = [s for s in READY_SECTIONS if s not in names]
+        if missing:
+            raise BuildError(f"{page.file}: a finished chapter needs '## {missing[0]}'")
+        if not page.meta.get("in_short"):
+            raise BuildError(f"{page.file}: a finished chapter needs in_short in its header")
+
+
+# ---------------------------------------------------------------- figures
+
+
+def diagram_html(name: str, file: str) -> str:
+    """A hand-drawn diagram, placed in the page so it follows the light or dark theme."""
+    path = DIAGRAMS / f"{name}.svg"
+    if not path.exists():
+        raise BuildError(f"{file}: no diagram called {name} (looked for diagrams/{name}.svg)")
+    svg = path.read_text(encoding="utf-8").strip()
+    title = re.search(r"<title[^>]*>(.*?)</title>", svg, re.S)
+    if not title or "<desc" not in svg:
+        raise BuildError(f"diagrams/{name}.svg needs a <title> and a <desc> for screen readers")
+    return (
+        f'<figure class="figure diagram" id="figure-{name}"><div class="scroll">{svg}</div>'
+        f"<figcaption>{title.group(1)}</figcaption></figure>"
+    )
+
+
+def chart_html(name: str, file: str) -> str:
+    """A Bezel Charts chart in both themes, with its caption, source and data."""
+    meta_path = CHARTS / f"{name}.json"
+    if not meta_path.exists():
+        raise BuildError(
+            f"{file}: no chart called {name} (run `python -m blueprint.charts` first?)"
+        )
+    meta = json.loads(meta_path.read_text(encoding="utf-8"))
+    for key in ("caption", "source", "alt", "table"):
+        if not meta.get(key):
+            raise BuildError(f"charts/{name}.json has no {key}")
+    drawings = "".join(
+        f'<div class="theme-{t}">{(CHARTS / f"{name}-{t}.svg").read_text(encoding="utf-8").strip()}'
+        "</div>"
+        for t in ("light", "dark")
+    )
+    table = meta["table"]
+    head = "".join(f'<th scope="col">{esc(c)}</th>' for c in table["columns"])
+    body = "".join(
+        f'<tr><th scope="row">{esc(r[0])}</th>'
+        + "".join(f"<td>{esc(v)}</td>" for v in r[1:])
+        + "</tr>"
+        for r in table["rows"]
+    )
+    return (
+        f'<figure class="figure chart" id="figure-{name}"><div class="scroll">{drawings}</div>'
+        f'<figcaption>{esc(meta["caption"])} <span class="source">Source: '
+        f"{esc(meta['source'])}</span></figcaption>"
+        f'<details class="data"><summary>Show the data</summary><div class="scroll"><table>'
+        f"<thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div></details></figure>"
+    )
 
 
 def rewrite_links(page: Page, pages: list[Page]) -> None:
@@ -174,10 +256,17 @@ def rewrite_links(page: Page, pages: list[Page]) -> None:
         return f'href="{prefix + target.path or "./"}{anchor}"'
 
     page.html = MD_LINK.sub(swap, page.html)
+    page.box_html = MD_LINK.sub(swap, page.box_html)
 
 
 def esc(text: str) -> str:
     return html.escape(text, quote=True)
+
+
+def inline_md(text: str) -> str:
+    """Markdown for one line of the header, such as an In short point: bold, code and links."""
+    out = markdown.markdown(str(text))
+    return re.sub(r"^<p>(.*)</p>$", r"\1", out, flags=re.S)
 
 
 def nav_html(current: Page, pages: list[Page]) -> str:
@@ -269,10 +358,11 @@ def render_page(page: Page, pages: list[Page], template: Template) -> str:
             if page.draft
             else ""
         )
+        box = page.box_html
         article = (
             f'<p class="kicker">Chapter {page.number:02d}</p>'
             f"<h1>{esc(page.title)}</h1>"
-            f'<p class="summary">{esc(page.summary)}</p>{notice}'
+            f'<p class="summary">{esc(page.summary)}</p>{notice}{box}'
             f'<div class="prose">{page.html}</div>{pager_html(page, pages)}'
         )
         title = f"{page.title} · {SITE_NAME}"
@@ -294,7 +384,10 @@ def search_entries(pages: list[Page]) -> list[dict]:
     """One entry per page section, so a result can jump straight to the right heading."""
     entries = []
     for p in pages:
-        chunks = re.split(r"(<h[23] id=\"[^\"]+\">.*?</h[23]>)", p.html)
+        # Figures aren't searchable text: drop the drawings and the data tables.
+        figures = r"<svg.*?</svg>|<details class=\"data\">.*?</details>"
+        text_html = re.sub(figures, " ", p.html, flags=re.S)
+        chunks = re.split(r"(<h[23] id=\"[^\"]+\">.*?</h[23]>)", text_html)
         heading, anchor = p.title, ""
         for chunk in chunks:
             m = re.match(r"<h[23] id=\"([^\"]+)\">(.*?)</h[23]>", chunk)
