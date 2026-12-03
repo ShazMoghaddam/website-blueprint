@@ -1,0 +1,61 @@
+{
+  "options": {
+    "color": "#E0601B,#2F7FD8,#7A4FD6,#0F8FA0",
+    "heading": "Who looks after the website · UK businesses",
+    "id": "website-management-light",
+    "labels": [
+      "All",
+      "Sole traders",
+      "Micro",
+      "Small",
+      "Medium",
+      "Large"
+    ],
+    "series": [
+      "Mix of in-house and external",
+      "Entirely in-house",
+      "Entirely by an external developer or platform",
+      "In-house using a platform"
+    ],
+    "stacked": true,
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        29,
+        27,
+        32,
+        40,
+        42,
+        36
+      ],
+      [
+        27,
+        29,
+        23,
+        19,
+        19,
+        25
+      ],
+      [
+        24,
+        23,
+        26,
+        26,
+        20,
+        12
+      ],
+      [
+        17,
+        18,
+        16,
+        13,
+        14,
+        18
+      ]
+    ],
+    "width": 720
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

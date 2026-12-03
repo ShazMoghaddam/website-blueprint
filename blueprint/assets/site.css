@@ -192,8 +192,48 @@ main h1 { font-size: clamp(34px, 5vw, 50px); line-height: 1.08; letter-spacing: 
 .pager span { display: block; font: 500 12px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--sub); margin-bottom: 4px; }
 .pager .next { grid-column: 2; text-align: right; }
 
-footer { border-top: 1px solid var(--line); }
-footer .wrap { padding-top: 28px; padding-bottom: 48px; color: var(--sub); font-size: 15px; }
+/* Two-tone footer, my signature across my sites: --ft-a is the upper-left half and --ft-b the
+   lower-right half, each with its own ink so the text stays readable on both. Same colours as
+   shazmoghaddam.github.io: purple and teal in light mode, amber and pink in dark mode. */
+footer {
+  --ft-a: #9929EA; --ft-ink-a: #FFFFFF;
+  --ft-b: #009990; --ft-ink-b: #000000;
+  display: grid;
+  margin-top: 40px;
+  background: linear-gradient(to bottom right, var(--ft-a) 50%, var(--ft-b) 50%);
+}
+@media (prefers-color-scheme: dark) {
+  footer {
+    --ft-a: #FFB200; --ft-ink-a: #141414;
+    --ft-b: #FF7EE2; --ft-ink-b: #141414;
+  }
+}
+.ft-layer { grid-area: 1 / 1; padding: 48px 40px 40px; }
+.ft-layer--b { --ink: var(--ft-ink-b); clip-path: polygon(100% 0, 100% 100%, 0 100%); }
+.ft-layer--a { --ink: var(--ft-ink-a); clip-path: polygon(0 0, 100% 0, 0 100%); }
+.footer-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: flex; flex-direction: column; gap: 10px;
+  color: var(--ink); font-size: 15px; line-height: 1.6;
+}
+.footer-inner p { margin: 0; }
+.footer-inner a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.footer-inner a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
+.footer-rule {
+  height: 1px; margin-bottom: 14px; opacity: .55;
+  background-image: repeating-linear-gradient(to right, var(--ink) 0, var(--ink) 6px, transparent 6px, transparent 12px);
+}
+.footer-legal { display: flex; flex-direction: column; gap: 6px; margin-top: 18px; }
+.footer-copy, .footer-rights {
+  font: 500 11.5px var(--mono); letter-spacing: .14em; text-transform: uppercase;
+}
+.footer-rights { font-weight: 400; }
+.footer-copy .ft-text { margin: 0 .55em; }
+@media (max-width: 480px) {
+  .ft-layer { padding: 40px 22px 32px; }
+  .footer-copy { letter-spacing: .06em; white-space: nowrap; font-size: 10.5px; }
+  .footer-copy .ft-text { margin: 0 .4em; }
+}
 
 /* Phones and small tablets: the chapter menu folds into a "Chapters" button */
 @media (max-width: 900px) {
@@ -414,3 +454,8 @@ footer .wrap { padding-top: 28px; padding-bottom: 48px; color: var(--sub); font-
   .mock-dash .m-btn { color: #0F0F12; }
   .mock-dash .m-ghost { color: var(--m-acc); }
 }
+
+/* Definition lists, used by the glossary: the term in bold, its meaning just below. */
+main dl { margin: 8px 0 28px; }
+main dt { font-weight: 650; margin-top: 20px; }
+main dd { margin: 4px 0 0; }

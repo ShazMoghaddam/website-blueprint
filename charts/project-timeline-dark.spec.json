@@ -1,0 +1,37 @@
+{
+  "options": {
+    "color": [
+      "#3CC8DA",
+      "#FF6FA8",
+      "#FF8A4C"
+    ],
+    "decimals": 1,
+    "heading": "A typical bookings site, week by week · my estimate",
+    "id": "project-timeline-dark",
+    "labels": [
+      "Discovery",
+      "Design",
+      "Build",
+      "Testing",
+      "Launch",
+      "Total"
+    ],
+    "showValues": true,
+    "suffix": " wk",
+    "theme": "dark",
+    "totals": [
+      "Total"
+    ],
+    "values": [
+      1,
+      2,
+      3,
+      1.5,
+      0.5,
+      0
+    ],
+    "width": 720
+  },
+  "spec": "bezel-charts/1",
+  "type": "waterfall"
+}

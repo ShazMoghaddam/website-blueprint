@@ -88,4 +88,31 @@ def test_finished_chapters_follow_the_shape():
             continue
         b.render_markdown(p)
         h2 = [h.text for h in p.headings if h.level == 2]
-        assert h2[-3:] == list(b.READY_SECTIONS), f"{p.file}: end with {b.READY_SECTIONS}"
+        closing = b.closing_sections(p)
+        assert h2[-len(closing) :] == list(closing), f"{p.file}: end with {closing}"
+
+
+def test_reference_pages_only_need_sources(content, tmp_path):
+    """A reference page, such as the glossary, skips the examples and client questions."""
+    (content / "02-shop.md").write_text(
+        "---\ntitle: Words\nsummary: One line.\nstatus: ready\nkind: reference\n"
+        "in_short:\n  - A point.\n---\n\n## Terms\n\nText.\n\n## Sources\n\n- One.\n",
+        encoding="utf-8",
+    )
+    b.build(out=tmp_path / "out", content=content)
+    (content / "02-shop.md").write_text(
+        "---\ntitle: Words\nsummary: One line.\nstatus: ready\nkind: reference\n"
+        "in_short:\n  - A point.\n---\n\n## Terms\n\nText.\n",
+        encoding="utf-8",
+    )
+    with pytest.raises(b.BuildError, match="Sources"):
+        b.build(out=tmp_path / "out", content=content)
+
+
+def test_unknown_kind_is_rejected(content, tmp_path):
+    (content / "02-shop.md").write_text(
+        "---\ntitle: Shop\nsummary: One line.\nstatus: draft\nkind: poem\n---\n\n## Shop\n",
+        encoding="utf-8",
+    )
+    with pytest.raises(b.BuildError, match="kind must be one of"):
+        b.build(out=tmp_path / "out", content=content)

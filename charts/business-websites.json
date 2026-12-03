@@ -1,0 +1,32 @@
+{
+  "name": "business-websites",
+  "caption": "More UK businesses have a website than two years ago, and the smallest are catching up fastest. Even so, about a quarter of sole traders still don't have one.",
+  "source": "DSIT UK Business Data Survey 2026, 2026-06-18.",
+  "alt": "UK businesses with a website: 2 series across 3 groups",
+  "width": 640,
+  "height": 236,
+  "table": {
+    "columns": [
+      "Business size",
+      "2023-24",
+      "2025-26"
+    ],
+    "rows": [
+      [
+        "All businesses",
+        "68%",
+        "78%"
+      ],
+      [
+        "Sole traders",
+        "65%",
+        "76%"
+      ],
+      [
+        "Micro (1 to 9 staff)",
+        "74%",
+        "84%"
+      ]
+    ]
+  }
+}

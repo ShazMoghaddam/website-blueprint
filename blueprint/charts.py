@@ -459,6 +459,105 @@ def cyber_controls(theme: str) -> tuple[bc.Chart, Table]:
     return chart, Table(["Control", "Share of businesses", "Covered by (my grouping)"], table)
 
 
+def project_timeline(theme: str) -> tuple[bc.Chart, Table]:
+    rows = read("project-timeline.csv")
+    steps = {r["stage"]: float(r["weeks"]) for r in rows}
+    steps["Total"] = 0  # a total bar: the running total of weeks
+    c = THEMES[theme]
+    chart = bc.waterfall(
+        steps,
+        totals=["Total"],
+        suffix=" wk",
+        decimals=1,
+        show_values=True,
+        color=[c["teal"], c["pink"], c["orange"]],
+        heading="A typical bookings site, week by week · my estimate",
+        theme=theme,
+        width=720,
+        id=f"project-timeline-{theme}",
+    )
+    total = sum(float(r["weeks"]) for r in rows)
+    table = [[r["stage"], f"{float(r['weeks']):g}"] for r in rows] + [["Total", f"{total:g}"]]
+    return chart, Table(["Stage", "Weeks"], table)
+
+
+SIZE_SHORT = {
+    "All businesses": "All",
+    "Sole traders": "Sole traders",
+    "Micro (1 to 9 staff)": "Micro",
+    "Small (10 to 49)": "Small",
+    "Medium (50 to 249)": "Medium",
+    "Large (250+)": "Large",
+}
+
+
+def website_management(theme: str) -> tuple[bc.Chart, Table]:
+    rows = read("uk-website-management.csv")
+    methods = in_order(r["method"] for r in rows)
+    sizes = in_order(r["size_band"] for r in rows)
+    share = {(r["method"], r["size_band"]): float(r["share_pct"]) for r in rows}
+    chart = bc.bars(
+        [[share[(m, s)] for s in sizes] for m in methods],
+        series=methods,
+        labels=[SIZE_SHORT[s] for s in sizes],
+        stacked=True,
+        suffix="%",
+        color=colours(theme, "orange", "blue", "purple", "teal"),
+        heading="Who looks after the website · UK businesses",
+        theme=theme,
+        width=720,
+        id=f"website-management-{theme}",
+    )
+    table = [[m, *[f"{share[(m, s)]:g}%" for s in sizes]] for m in methods]
+    return chart, Table(["Who looks after it", *sizes], table)
+
+
+def wordpress_vulnerabilities(theme: str) -> tuple[bc.Chart, Table]:
+    rows = read("wordpress-vulnerabilities.csv")
+    years = [r["year"] for r in rows]
+    values = [int(r["new_vulnerabilities"]) for r in rows]
+    # Drawn in thousands so the axis reads 0, 5k, 10k, 15k (the table keeps the exact counts).
+    chart = bc.area(
+        [v / 1000 for v in values],
+        labels=years,
+        suffix="k",
+        decimals=0,
+        color=colours(theme, "pink"),
+        heading="New security flaws found in WordPress and its add-ons, per year",
+        theme=theme,
+        width=720,
+        id=f"wordpress-vulnerabilities-{theme}",
+    )
+    return chart, Table(
+        ["Year", "New vulnerabilities"],
+        [[y, f"{v:,}"] for y, v in zip(years, values, strict=True)],
+    )
+
+
+def business_websites(theme: str) -> tuple[bc.Chart, Table]:
+    rows = read("uk-business-websites.csv")
+    periods = sorted(in_order(r["period"] for r in rows))
+    share = {(r["size_band"], r["period"]): float(r["share_pct"]) for r in rows}
+    # Only sizes reported in both surveys, so the bars compare like with like.
+    sizes = [
+        s for s in in_order(r["size_band"] for r in rows) if all((s, p) in share for p in periods)
+    ]
+    chart = bc.bars(
+        [[share[(s, p)] for s in sizes] for p in periods],
+        series=periods,
+        labels=[SIZE_SHORT[s] for s in sizes],
+        show_values=True,
+        suffix="%",
+        color=colours(theme, "blue", "orange"),
+        heading="UK businesses with a website",
+        theme=theme,
+        width=640,
+        id=f"business-websites-{theme}",
+    )
+    table = [[s, *[f"{share[(s, p)]:g}%" for p in periods]] for s in sizes]
+    return chart, Table(["Business size", *periods], table)
+
+
 CHARTS = [
     ChartDef(
         name="modules-matrix",
@@ -613,6 +712,45 @@ CHARTS = [
         ),
         source=cited(read("uk-cyber-controls.csv")),
         draw=cyber_controls,
+    ),
+    ChartDef(
+        name="project-timeline",
+        caption=(
+            "How the weeks usually add up for a small bookings site, such as Still Room Yoga. "
+            "Content and feedback that arrive on time keep it close to this. Late content is "
+            "the most common reason a project slips."
+        ),
+        source="My estimate, December 2026, from building and planning sites like these.",
+        draw=project_timeline,
+    ),
+    ChartDef(
+        name="website-management",
+        caption=(
+            "Most UK businesses share the work on their website or hand it to someone else. "
+            "Only about a quarter do it all themselves. Each bar adds up to a little under 100% "
+            "because some businesses didn't know."
+        ),
+        source=cited(read("uk-website-management.csv")),
+        draw=website_management,
+    ),
+    ChartDef(
+        name="wordpress-vulnerabilities",
+        caption=(
+            "The number of new security flaws found each year in WordPress sites has more than "
+            "doubled since 2022. Nine in ten were in plugins, the add-ons owners install. That's "
+            "why updates can't wait for a quiet month."
+        ),
+        source=cited(read("wordpress-vulnerabilities.csv")),
+        draw=wordpress_vulnerabilities,
+    ),
+    ChartDef(
+        name="business-websites",
+        caption=(
+            "More UK businesses have a website than two years ago, and the smallest are catching "
+            "up fastest. Even so, about a quarter of sole traders still don't have one."
+        ),
+        source=cited(read("uk-business-websites.csv")),
+        draw=business_websites,
     ),
 ]
 

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" class="dg" role="img" aria-labelledby="cj-title cj-desc">
+  <title id="cj-title">The client journey, from first call to launch</title>
+  <desc id="cj-desc">Six steps, each with what I do and what the client does. Step 1, first call. What I do: Listen, and ask about goals, customers and the tools you use today. What you do: Tell me about the business and what isn't working. Step 2, discovery. What I do: Map the pages and modules, and choose the route: platform or custom. What you do: Share your content, logins and booking or delivery rules. Step 3, design. What I do: Wireframes, then mockups in your colours, designed on a phone first. What you do: React, pick a direction and approve the design. Step 4, build. What I do: Build on a private preview link, with a short update every week. What you do: Add words and photos through the new dashboard. Step 5, testing. What I do: Speed, accessibility, payments and the UK checklist, on real phones. What you do: Try every journey yourself, then sign off. Step 6, launch. What I do: Go live, move old links, train you and start the care plan. What you do: Run the site day to day, with me there for the bigger jobs.</desc>
+  <g class="dg-band">
+    <text x="0" y="12">STEP</text>
+    <text x="184" y="12">WHAT I DO</text>
+    <text x="478" y="12">WHAT YOU DO</text>
+  </g>
+  <g class="dg-link-acc"><path d="M24 54 V384"/></g>
+  <g class="dg-box"><rect class="dg-acc" x="0" y="26" width="170" height="56" rx="14"/></g>
+  <g class="dg-step"><circle cx="24" cy="54" r="13"/><text x="24" y="59">1</text></g>
+  <text class="dg-h dg-left" x="46" y="59">First call</text>
+  <g class="dg-note"><rect x="184" y="26" width="282" height="56" rx="14"/></g>
+  <text class="dg-s dg-left" x="198" y="50">Listen, and ask about goals, customers</text>
+  <text class="dg-s dg-left" x="198" y="68">and the tools you use today</text>
+  <g class="dg-pill"><rect x="478" y="26" width="282" height="56" rx="14"/></g>
+  <text class="dg-s dg-left" x="492" y="50">Tell me about the business</text>
+  <text class="dg-s dg-left" x="492" y="68">and what isn't working</text>
+  <g class="dg-box"><rect class="dg-acc" x="0" y="92" width="170" height="56" rx="14"/></g>
+  <g class="dg-step"><circle cx="24" cy="120" r="13"/><text x="24" y="125">2</text></g>
+  <text class="dg-h dg-left" x="46" y="125">Discovery</text>
+  <g class="dg-note"><rect x="184" y="92" width="282" height="56" rx="14"/></g>
+  <text class="dg-s dg-left" x="198" y="116">Map the pages and modules, and</text>
+  <text class="dg-s dg-left" x="198" y="134">choose the route: platform or custom</text>
+  <g class="dg-pill"><rect x="478" y="92" width="282" height="56" rx="14"/></g>
+  <text class="dg-s dg-left" x="492" y="116">Share your content, logins</text>
+  <text class="dg-s dg-left" x="492" y="134">and booking or delivery rules</text>
+  <g class="dg-box"><rect class="dg-acc" x="0" y="158" width="170" height="56" rx="14"/></g>
+  <g class="dg-step"><circle cx="24" cy="186" r="13"/><text x="24" y="191">3</text></g>
+  <text class="dg-h dg-left" x="46" y="191">Design</text>
+  <g class="dg-note"><rect x="184" y="158" width="282" height="56" rx="14"/></g>
+  <text class="dg-s dg-left" x="198" y="182">Wireframes, then mockups in your</text>
+  <text class="dg-s dg-left" x="198" y="200">colours, designed on a phone first</text>
+  <g class="dg-pill"><rect x="478" y="158" width="282" height="56" rx="14"/></g>
+  <text class="dg-s dg-left" x="492" y="182">React, pick a direction</text>
+  <text class="dg-s dg-left" x="492" y="200">and approve the design</text>
+  <g class="dg-box"><rect class="dg-acc" x="0" y="224" width="170" height="56" rx="14"/></g>
+  <g class="dg-step"><circle cx="24" cy="252" r="13"/><text x="24" y="257">4</text></g>
+  <text class="dg-h dg-left" x="46" y="257">Build</text>
+  <g class="dg-note"><rect x="184" y="224" width="282" height="56" rx="14"/></g>
+  <text class="dg-s dg-left" x="198" y="248">Build on a private preview link,</text>
+  <text class="dg-s dg-left" x="198" y="266">with a short update every week</text>
+  <g class="dg-pill"><rect x="478" y="224" width="282" height="56" rx="14"/></g>
+  <text class="dg-s dg-left" x="492" y="248">Add words and photos</text>
+  <text class="dg-s dg-left" x="492" y="266">through the new dashboard</text>
+  <g class="dg-box"><rect class="dg-acc" x="0" y="290" width="170" height="56" rx="14"/></g>
+  <g class="dg-step"><circle cx="24" cy="318" r="13"/><text x="24" y="323">5</text></g>
+  <text class="dg-h dg-left" x="46" y="323">Testing</text>
+  <g class="dg-note"><rect x="184" y="290" width="282" height="56" rx="14"/></g>
+  <text class="dg-s dg-left" x="198" y="314">Speed, accessibility, payments and</text>
+  <text class="dg-s dg-left" x="198" y="332">the UK checklist, on real phones</text>
+  <g class="dg-pill"><rect x="478" y="290" width="282" height="56" rx="14"/></g>
+  <text class="dg-s dg-left" x="492" y="314">Try every journey yourself,</text>
+  <text class="dg-s dg-left" x="492" y="332">then sign off</text>
+  <g class="dg-box"><rect class="dg-acc" x="0" y="356" width="170" height="56" rx="14"/></g>
+  <g class="dg-step"><circle cx="24" cy="384" r="13"/><text x="24" y="389">6</text></g>
+  <text class="dg-h dg-left" x="46" y="389">Launch</text>
+  <g class="dg-note"><rect x="184" y="356" width="282" height="56" rx="14"/></g>
+  <text class="dg-s dg-left" x="198" y="380">Go live, move old links, train you</text>
+  <text class="dg-s dg-left" x="198" y="398">and start the care plan</text>
+  <g class="dg-pill"><rect x="478" y="356" width="282" height="56" rx="14"/></g>
+  <text class="dg-s dg-left" x="492" y="380">Run the site day to day, with</text>
+  <text class="dg-s dg-left" x="492" y="398">me there for the bigger jobs</text>
+</svg>
