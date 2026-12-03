@@ -9,7 +9,7 @@ What I found when researching the blueprint in December 2026, in my own words, w
 - **Vendor research:** surveys by companies that sell the thing being measured (booking software, website builders) are marked as such. They're useful for direction, but I don't lean on their exact numbers.
 - **My take:** the "What this means" lines at the end of each section are my judgement, not the source's.
 
-**Contents:** [Design in 2026](#1-design-in-2026) · [Phones first](#2-phones-first) · [Paying online](#3-paying-online) · [Booking online](#4-booking-online) · [Being found: search, AI and reviews](#5-being-found-search-ai-and-reviews) · [Speed](#6-speed) · [Accessibility](#7-accessibility) · [Platforms](#8-platforms) · [UK businesses and their websites](#9-uk-businesses-and-their-websites) · [UK rules](#10-uk-rules) · [Still to research](#still-to-research)
+**Contents:** [Design in 2026](#1-design-in-2026) · [Phones first](#2-phones-first) · [Paying online](#3-paying-online) · [Booking online](#4-booking-online) · [Being found: search, AI and reviews](#5-being-found-search-ai-and-reviews) · [Speed](#6-speed) · [Accessibility](#7-accessibility) · [Platforms](#8-platforms) · [UK businesses and their websites](#9-uk-businesses-and-their-websites) · [UK rules](#10-uk-rules) · [Modern features](#11-modern-features-added-for-chapter-05) · [Still to research](#still-to-research)
 
 ---
 
@@ -107,6 +107,17 @@ What I found when researching the blueprint in December 2026, in my own words, w
 
 **What this means (my take):** the rules suit a well-built site. That means a simple cookie banner (or none, if the site only uses first-party statistics), total prices shown up front in booking and checkout, a published reviews policy and a review flow that can't be gamed, accessibility built in, and for schools, a statutory information section the school can keep up to date itself.
 
+## 11. Modern features (added for chapter 05)
+
+- **Google Business Profile chat has gone.** Google switched off chat and call history in Business Profiles on 31 July 2024. Customers still find and contact businesses through Search and Maps by other routes. ([Google Business Profile Help](https://support.google.com/business/answer/14919056), checked 3 Dec 2026)
+- **Booking from Google.** Booking tools that partner with Google (Reserve with Google) can add a *Book* button to a Business Profile, usually within a week of linking. ([Google Business Profile Help](https://support.google.com/business/answer/7475773), checked 3 Dec 2026) Some businesses have seen Google add booking links to profiles automatically, sometimes broken. ([Search Engine Roundtable](https://www.seroundtable.com/google-business-profiles-adding-booking-links-42477.html), 9 Nov 2026)
+- **Google's own AI search guide.** Google published guidance in May 2026 saying its AI features use the same index and ranking systems as normal search. It names Business Profile, reviews and consistent business details as signals that matter, and says `llms.txt` files, content "chunking" and special AI markup aren't needed. Structured data still matters for rich results. ([WordStream](https://wordstream.com/blog/google-ai-search-guidelines), 2026; [Search Engine Roundtable](https://www.seroundtable.com/google-llms-txt-files-hurt-help-41512.html), 2026)
+- **People want a person behind the AI.** In Gartner's survey of 3,566 B2B and B2C customers (February to March 2026), 87% said companies using generative AI for customer service must provide access to a human agent. ([Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-08-04-gartner-survey-finds-87-percent-of-customers-say-companies-using-genai-for-customer-service-must-provide-access-to-a-human-agent0), 4 Aug 2026)
+- **Passkeys are mainstream.** The FIDO Alliance estimates 5 billion passkeys in use, and found 90% of consumers aware of them and nearly half having abandoned a purchase over a forgotten password. Its survey covered 11,000 consumers in ten countries, including the UK, in April 2026. ([FIDO Alliance](https://fidoalliance.org/fido-alliance-reports-accelerating-global-passkey-adoption-on-world-passkey-day-2026/), 7 May 2026) Across the 12 companies in its Passkey Index, 36% of sign-ins used a passkey in 2026, against 26% in 2025, described as directional. ([Passkey Index](https://fidoalliance.org/wp-content/uploads/2026/10/Passkey-Index-October-2026.pdf), Oct 2026)
+- **Studios to learn from.** Mantis is a New York experience studio working across experiential, digital and brand ([Awwwards](https://www.awwwards.com/mantisnyc), checked 3 Dec 2026). Locomotive, a small, digital-first design agency in Montreal, was named Awwwards Agency of the Year for the seventh year running in February 2025 and won a second Webby. ([Newswire](https://www.newswire.ca/news-releases/locomotive-crowned-awwwards-agency-of-the-year-for-the-7th-year-in-a-row-and-wins-a-second-webby-award-832281317.html), 18 Sep 2025)
+
+**What this means (my take):** the modern features that matter are the ones that remove effort: wallet payments, short booking flows, passkeys and answers without a phone call. AI belongs where it saves a real job, with a person always reachable. For being found, the basics (profile, reviews, clear facts, speed) beat any new file or trick.
+
 ---
 
 ## Still to research
@@ -115,6 +126,4 @@ These come up in later steps, and I'll research them when I write each chapter:
 
 - **Booking and membership tools** for dog care and yoga (such as Mindbody, Momence and Time To Pet): what they do, and when to connect one instead of building.
 - **School-specific needs:** parent payments, the public sector accessibility rules, and how they apply to maintained schools and academies.
-- **Google Business Profile:** current features for bookings, products and messages.
-- **AI chat and search on small business sites:** what's worth adding and what it costs to run safely.
 - **Modern browser features** that make the build lighter (view transitions, scroll-driven animation, container queries).

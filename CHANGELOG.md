@@ -4,6 +4,12 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Chapter 05: Modern features for 2026
+- Written: paying in one tap, booking in three taps, passkeys, being found in search and AI answers, adding AI when it helps (always with a route to a person), phone-friendly dashboards, what it takes to keep a site running, sites to learn from (Mantis, Locomotive and my own site) and a hype-or-worth-it table.
+- Four charts, each a different type: how the UK pays online (stacked bars), clicks with and without an AI summary (grouped bars), how people find local businesses (lines) and sign-ins with a passkey (rings).
+- A booking flow diagram: three taps, and what the back end does at each step.
+- New research notes on Google Business Profile, Google's AI search guide, customers' expectations of AI, passkeys and the studios.
+
 ### Mockups refresh
 - The three example home screens now show three design personalities: calm (Fernbrook Primary School: warm neutrals with one tangerine pop), vibrant (Larchmere Homes: electric violet, lime and coral) and experimental (Still Room Yoga: a dusk gradient, oversized italic type and a breathing animation).
 - Larchmere Homes uses real photos of a London home in place of the drawing, with all metadata removed, plus a "24 new homes" count in KNOK digits.

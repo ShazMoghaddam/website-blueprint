@@ -1,0 +1,32 @@
+{
+  "name": "local-discovery",
+  "caption": "Asking AI for a local recommendation went from rare to common in a year, while Google stayed the main place to check reviews. US adults.",
+  "source": "BrightLocal Local Consumer Review Survey 2026, 2026-02-11.",
+  "alt": "How people find and check local businesses: 2 series across 3 groups",
+  "width": 720,
+  "height": 201,
+  "table": {
+    "columns": [
+      "Measure",
+      "2025",
+      "2026"
+    ],
+    "rows": [
+      [
+        "Use AI tools for local recommendations",
+        "6%",
+        "45%"
+      ],
+      [
+        "Use Google for reviews",
+        "83%",
+        "71%"
+      ],
+      [
+        "Use Apple Maps for reviews",
+        "14%",
+        "27%"
+      ]
+    ]
+  }
+}

@@ -202,6 +202,94 @@ def core_web_vitals(theme: str) -> tuple[bc.Chart, Table]:
     return chart, Table(["Year", *devices], table)
 
 
+def payment_mix(theme: str) -> tuple[bc.Chart, Table]:
+    rows = read("uk-online-payment-mix.csv")
+    years = in_order(r["year"] for r in rows)
+    methods = in_order(r["method"] for r in rows)
+    share = {(r["method"], r["year"]): float(r["share_pct"]) for r in rows}
+    labels = [
+        f"{y} forecast" if any(r["kind"] == "forecast" and r["year"] == y for r in rows) else y
+        for y in years
+    ]
+    chart = bc.bars(
+        [[share[(m, y)] for y in years] for m in methods],
+        series=methods,
+        labels=labels,
+        stacked=True,
+        horizontal=True,
+        suffix="%",
+        color=colours(theme, "orange", "blue", "teal", "purple", "green", "none"),
+        heading="How the UK pays online · share of spending",
+        theme=theme,
+        width=720,
+        id=f"payment-mix-{theme}",
+    )
+    table = [[m, *[f"{share[(m, y)]:g}%" for y in years]] for m in methods]
+    return chart, Table(["Method", *labels], table)
+
+
+def ai_summaries(theme: str) -> tuple[bc.Chart, Table]:
+    rows = read("search-ai-summaries.csv")
+    actions = [r["next_action"] for r in rows]
+    with_ = [float(r["with_ai_summary_pct"]) for r in rows]
+    without = [float(r["without_ai_summary_pct"]) for r in rows]
+    chart = bc.bars(
+        [without, with_],
+        series=["No AI summary", "With an AI summary"],
+        labels=actions,
+        show_values=True,
+        suffix="%",
+        color=colours(theme, "blue", "pink"),
+        heading="What people did next on Google · share of visits",
+        theme=theme,
+        width=720,
+        id=f"ai-summaries-{theme}",
+    )
+    table = [[a, f"{w:g}%", f"{v:g}%"] for a, w, v in zip(actions, without, with_, strict=True)]
+    return chart, Table(["Next action", "No AI summary", "With an AI summary"], table)
+
+
+def local_discovery(theme: str) -> tuple[bc.Chart, Table]:
+    rows = read("local-discovery.csv")
+    years = in_order(r["year"] for r in rows)
+    measures = in_order(r["measure"] for r in rows)
+    share = {(r["measure"], r["year"]): float(r["share_pct"]) for r in rows}
+    chart = bc.bars(
+        [[share[(m, y)] for m in measures] for y in years],
+        series=years,
+        labels=measures,
+        horizontal=True,
+        show_values=True,
+        suffix="%",
+        max=100,
+        color=colours(theme, "none", "purple"),
+        heading="How people find and check local businesses",
+        theme=theme,
+        width=720,
+        id=f"local-discovery-{theme}",
+    )
+    table = [[m, *[f"{share[(m, y)]:g}%" for y in years]] for m in measures]
+    return chart, Table(["Measure", *years], table)
+
+
+def passkeys(theme: str) -> tuple[bc.Chart, Table]:
+    rows = read("passkeys.csv")[::-1]  # newest ring outside
+    years = [r["year"] for r in rows]
+    values = [float(r["signins_with_passkey_pct"]) for r in rows]
+    chart = bc.ring(
+        values,
+        labels=years,
+        color=colours(theme, "green", "teal"),
+        heading="Sign-ins using a passkey",
+        theme=theme,
+        id=f"passkeys-{theme}",
+    )
+    return chart, Table(
+        ["Year", "Sign-ins using a passkey"],
+        [[y, f"{v:g}%"] for y, v in zip(years, values, strict=True)],
+    )
+
+
 CHARTS = [
     ChartDef(
         name="modules-matrix",
@@ -247,6 +335,43 @@ CHARTS = [
         ),
         source=cited(read("core-web-vitals.csv")),
         draw=core_web_vitals,
+    ),
+    ChartDef(
+        name="payment-mix",
+        caption=(
+            "Digital wallets such as Apple Pay and Google Pay already take the biggest share of UK "
+            "online spending, and are forecast to reach half of it by 2030. The shares are "
+            "rounded, so each bar adds up to 101%."
+        ),
+        source=cited(read("uk-online-payment-mix.csv")),
+        draw=payment_mix,
+    ),
+    ChartDef(
+        name="ai-summaries",
+        caption=(
+            "When Google showed an AI summary, people clicked a normal result about half as often, "
+            "and ended their search more often. US adults, March 2025."
+        ),
+        source=cited(read("search-ai-summaries.csv")),
+        draw=ai_summaries,
+    ),
+    ChartDef(
+        name="local-discovery",
+        caption=(
+            "Asking AI for a local recommendation went from rare to common in a year, while "
+            "Google stayed the main place to check reviews. US adults."
+        ),
+        source=cited(read("local-discovery.csv")),
+        draw=local_discovery,
+    ),
+    ChartDef(
+        name="passkeys",
+        caption=(
+            "Across the 12 companies in the FIDO Alliance's index, the share of sign-ins made with "
+            "a passkey rose by ten points in a year. A useful direction, not a survey of everyone."
+        ),
+        source=cited(read("passkeys.csv")),
+        draw=passkeys,
     ),
 ]
 
