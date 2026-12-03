@@ -4,6 +4,13 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Design
+- More colour and punch: every chapter has its own colour, shown on its number, its *In short* box, its section headings, its menu entry and its card on the home page. A strip of all eleven colours runs under the home page header.
+- A mismatched type pairing: each title now ends in Playfair Display italic, against Inter for everything else. The font is served from the repo, like the others.
+- Chapter numbers drawn in my KNOK digits, on chapter pages and the home page cards (`blueprint/knok.py`).
+- The home page header gains colour glows and the three example phones from the banner.
+- The footer keeps the two-tone diagonal but in its own colours (electric violet and tangerine in light mode, lime and hot pink in dark), with a tidier layout: three columns over one quiet row along the bottom, and no arrows around the copyright line.
+
 ## [1.0.0] - 2026-12-03
 
 The first complete release: all 11 chapters are ready, with 20 charts, 9 diagrams, six phone mockups and three example businesses running through every chapter.

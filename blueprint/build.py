@@ -26,6 +26,9 @@ from string import Template
 import markdown
 import yaml
 
+from blueprint import branding
+from blueprint.knok import knok
+
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 OUT = ROOT / "docs"
@@ -334,6 +337,19 @@ def esc(text: str) -> str:
     return html.escape(text, quote=True)
 
 
+def flair(title: str) -> str:
+    """The title with its last word set in the italic display serif, for a bit of contrast."""
+    words = esc(title).split(" ")
+    if len(words) < 2:
+        return f'<em class="flair">{words[0]}</em>'
+    return " ".join(words[:-1]) + f' <em class="flair">{words[-1]}</em>'
+
+
+def hue(page: Page) -> str:
+    """Each chapter has its own colour, hue-1 to hue-11 in site.css."""
+    return f"hue-{page.number}"
+
+
 def inline_md(text: str) -> str:
     """Markdown for one line of the header, such as an In short point: bold, code and links."""
     out = markdown.markdown(str(text))
@@ -362,7 +378,7 @@ def nav_html(current: Page, pages: list[Page]) -> str:
                     + "".join(f'<li><a href="#{h.id}">{esc(h.text)}</a></li>' for h in subs)
                     + "</ol>"
                 )
-        li = '<li class="here">' if here else "<li>"
+        li = f'<li class="{hue(p)} here">' if here else f'<li class="{hue(p)}">'
         items.append(f"{li}{link}{sub}</li>")
     return "<ol>" + "".join(items) + "</ol>"
 
@@ -392,7 +408,9 @@ def cards_html(pages: list[Page]) -> str:
     for p in pages[1:]:
         badge = '<span class="pill">Being written</span>' if p.draft else ""
         cards.append(
-            f'<li><a href="{p.path}"><span class="n">{p.number:02d}</span>'
+            f'<li class="{hue(p)}"><a href="{p.path}">'
+            f'<span class="art">{knok(f"{p.number:02d}")}'
+            f'<span class="vh">Chapter {p.number}</span></span>'
             f'<strong>{esc(p.title)}</strong><span class="s">{esc(p.summary)}</span>'
             f"{badge}</a></li>"
         )
@@ -404,6 +422,14 @@ def cards_html(pages: list[Page]) -> str:
     )
 
 
+def hero_phones() -> str:
+    """The three example phones from the banner, one per design personality."""
+    phones = branding.phone(0, 30, 150, "calm")
+    phones += branding.phone(170, 0, 150, "experimental")
+    phones += branding.phone(340, 30, 150, "vibrant")
+    return f'<svg viewBox="0 0 490 340" focusable="false">{phones}</svg>'
+
+
 def render_page(page: Page, pages: list[Page], template: Template) -> str:
     root = "../" * page.depth
     is_home = page.slug == ""
@@ -411,11 +437,15 @@ def render_page(page: Page, pages: list[Page], template: Template) -> str:
         hero = (
             '<header class="hero"><div class="wrap">'
             f'<p class="eyebrow">{esc(page.meta.get("eyebrow", ""))}</p>'
-            f"<h1>{esc(page.title)}</h1>"
+            f"<h1>{flair(page.title)}</h1>"
             f'<p class="lede">{esc(page.meta.get("lede", page.summary))}</p>'
             f'<p class="cta"><a class="button" href="{pages[1].path}">Start reading</a>'
             '<a class="button ghost" href="#chapters-title">See all chapters</a></p>'
-            "</div></header>"
+            f'<div class="hero-art" aria-hidden="true">{hero_phones()}</div>'
+            "</div>"
+            '<ol class="spectrum" aria-hidden="true">'
+            + "".join(f'<li class="{hue(p)}"></li>' for p in pages[1:])
+            + "</ol></header>"
         )
         article = (
             f'<div class="prose">{page.html}</div>{cards_html(pages)}{pager_html(page, pages)}'
@@ -431,8 +461,9 @@ def render_page(page: Page, pages: list[Page], template: Template) -> str:
         )
         box = page.box_html
         article = (
-            f'<p class="kicker">Chapter {page.number:02d}</p>'
-            f"<h1>{esc(page.title)}</h1>"
+            f'<p class="kicker"><span>Chapter</span>{knok(f"{page.number:02d}")}'
+            f'<span class="vh">{page.number}</span></p>'
+            f"<h1>{flair(page.title)}</h1>"
             f'<p class="summary">{esc(page.summary)}</p>{notice}{box}'
             f'<div class="prose">{page.html}</div>{pager_html(page, pages)}'
         )
@@ -447,7 +478,7 @@ def render_page(page: Page, pages: list[Page], template: Template) -> str:
         nav=nav_html(page, pages),
         article=article,
         repo=REPO_URL,
-        body_class="home" if is_home else "chapter",
+        body_class="home" if is_home else f"chapter {hue(page)}",
         scripts=page_scripts(page.html, root),
     )
 
