@@ -1,8 +1,15 @@
+<p align="center">
+  <a href="https://shazmoghaddam.github.io/website-blueprint/">
+    <img src="assets/banner.png" alt="Website Blueprint: modern websites for any business, big or small. 11 chapters, 20 charts, 9 diagrams and 3 example businesses, with phone screens in calm, vibrant and experimental styles." width="100%">
+  </a>
+</p>
+
 # Website Blueprint
 
 [![Check](https://github.com/ShazMoghaddam/website-blueprint/actions/workflows/ci.yml/badge.svg)](https://github.com/ShazMoghaddam/website-blueprint/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Read online](https://img.shields.io/badge/read-online-B8400B)](https://shazmoghaddam.github.io/website-blueprint/)
+[![Release](https://img.shields.io/github/v/release/ShazMoghaddam/website-blueprint?color=5B5DE0)](https://github.com/ShazMoghaddam/website-blueprint/releases)
 
 A living blueprint for building modern websites for any business, big or small: what visitors see and use, what the owner manages behind the scenes, how the work is sold and delivered, and how it's looked after once it's live.
 
@@ -21,12 +28,12 @@ A living blueprint for building modern websites for any business, big or small: 
 | 03 | [Design and user experience](content/03-design-and-ux.md) | Navigation, phone and thumb first, accessibility, the 2026 look and speed, with example home screens | ✅ Ready |
 | 04 | [The owner dashboard](content/04-owner-dashboard.md) | Content, prices, stock, orders, timetables, customers and roles, a checkout that keeps buyers, and dashboards designed for a phone | ✅ Ready |
 | 05 | [Modern features for 2026](content/05-modern-features.md) | One-tap payments, three-tap booking, passkeys, being found, AI where it helps, what it takes to run a site, and sites to learn from | ✅ Ready |
-| 06 | [Platform or custom build](content/06-platform-or-custom.md) | When Shopify, Squarespace or a booking tool wins, and when custom does | Ready |
-| 07 | [UK essentials](content/07-uk-essentials.md) | Privacy, cookies, accessibility, consumer rules and payments. Not legal advice | Ready |
-| 08 | [From first call to launch](content/08-client-journey.md) | Discovery, design, build, sign-off, launch, handover and training | Ready |
-| 09 | [Care and maintenance](content/09-care-and-maintenance.md) | Updates, backups, monitoring, support and change requests | Ready |
-| 10 | [How to talk about it](content/10-pitch.md) | The outcome-first pitch, with lines for each type of business | Ready |
-| 11 | [Plain-English glossary](content/11-glossary.md) | Developer and client terms, each with what it actually means | Ready |
+| 06 | [Platform or custom build](content/06-platform-or-custom.md) | When Shopify, Squarespace or a booking tool wins, and when custom does | ✅ Ready |
+| 07 | [UK essentials](content/07-uk-essentials.md) | Privacy, cookies, accessibility, consumer rules and payments. Not legal advice | ✅ Ready |
+| 08 | [From first call to launch](content/08-client-journey.md) | Discovery, design, build, sign-off, launch, handover and training | ✅ Ready |
+| 09 | [Care and maintenance](content/09-care-and-maintenance.md) | Updates, backups, monitoring, support and change requests | ✅ Ready |
+| 10 | [How to talk about it](content/10-pitch.md) | The outcome-first pitch, with lines for each type of business | ✅ Ready |
+| 11 | [Plain-English glossary](content/11-glossary.md) | Developer and client terms, each with what it actually means | ✅ Ready |
 
 Made with my own open-source tools: charts by [Bezel Charts](https://github.com/ShazMoghaddam/bezel-charts), live tiles by [Bezel](https://github.com/ShazMoghaddam/bezel), dot animations by [Orbs](https://github.com/ShazMoghaddam/orbs) and digits by [KNOK](https://github.com/ShazMoghaddam/knok-matrix).
 
@@ -86,6 +93,7 @@ python -m blueprint.charts       # draws the charts from data/ into charts/
 python -m blueprint.build        # writes the site to docs/
 python -m http.server -d docs    # open http://localhost:8000
 pytest                           # the same checks CI runs
+python assets/build.py           # redraws the banner and social preview (needs rsvg-convert)
 ```
 
 Commit the updated `charts/` and `docs/` along with any change to `content/`, `data/`, `diagrams/` or `blueprint/`. CI fails if they don't match.
@@ -96,6 +104,8 @@ Commit the updated `charts/` and `docs/` along with any change to `content/`, `d
 content/              the chapters, in Markdown (index.md is the home page)
 blueprint/build.py    turns content/ into the site
 blueprint/charts.py   draws the charts from data/ with Bezel Charts
+blueprint/branding.py draws the README banner and the social preview
+assets/               the banner and social preview (python assets/build.py)
 diagrams/             hand-drawn SVG diagrams
 mockups/              phone mockups of the example sites, in HTML, with their photos
 charts/               the drawn charts, their data snapshots and captions (don't edit by hand)
