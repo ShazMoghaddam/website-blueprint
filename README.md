@@ -94,7 +94,7 @@ python -m blueprint.charts       # draws the charts from data/ into charts/
 python -m blueprint.build        # writes the site to docs/
 python -m http.server -d docs    # open http://localhost:8000
 pytest                           # the same checks CI runs
-python assets/build.py           # redraws the banner and social preview (needs rsvg-convert)
+python assets/build.py           # redraws the banner and social preview (needs rsvg-convert, Inter and Playfair Display)
 ```
 
 Commit the updated `charts/` and `docs/` along with any change to `content/`, `data/`, `diagrams/` or `blueprint/`. CI fails if they don't match.

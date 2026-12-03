@@ -99,6 +99,18 @@ Three sites I learn from, each modern in its own way, in both design and technol
 
 None of these is a template, and every one is fast. That's the standard I hold client sites to, whatever their budget.
 
+## Where I find ideas
+
+Good ideas come from anywhere: studios, other designers, open-source projects, and even tools written for AI coding assistants. Trends and technology move quickly, so I keep a short list and look through it whenever I start a new design.
+
+- **Hallmark** ([Nutlope/hallmark](https://github.com/Nutlope/hallmark), MIT licence, from Together AI). A set of design rules for AI coding assistants, written so the interfaces they make don't look AI-generated. Its audit mode scores a page against a list of generic patterns and returns a punch list without changing anything. I use the same idea as a checklist on my own designs.
+- **Unslop** ([heydamir/unslop](https://github.com/heydamir/unslop), CC BY 4.0, by Damir Sokolovsky). The same goal from another angle. It names the usual tells of an AI-made screen, such as purple gradients, glows, gradient text and emoji labels, and replaces them with a design that has its own character. Its licence asks for credit on any copy.
+- **Astryx** ([facebook/astryx](https://github.com/facebook/astryx), MIT licence). Meta's open-source design system, built on React and StyleX from years of internal tools. I don't build client sites in React, but it's a good model for naming components, spacing and states consistently, and for writing a design system that AI tools can follow.
+- **21st** ([21st.dev](https://21st.dev/)). A marketplace of interface components published by many designers. It's the quickest way I know to see what's current: buttons, menus, cards, loaders and the small details that make a site feel new.
+- **Hairline** ([on 21st](https://21st.dev/@lucasmarkes/library/hairline), by Lucas Markes). A library of 27 interactive line drawings that react to the pointer. It's a good reminder that one small, well-made moment can lift a whole page.
+
+**How I use them.** I borrow ideas, not artwork. Before I copy any code, I check its licence and keep the credit it asks for. Then I rebuild the idea in the site's own style, so it fits the business and not the library. And I never add a heavy library for one effect: if it slows the site on a phone or gets in the way of a screen reader, it doesn't go in.
+
 ## What's hype and what's worth it
 
 | Feature | Worth it? | My view |
@@ -148,4 +160,5 @@ None of these is a template, and every one is fast. That's the standard I hold c
 - Gartner, [87% of customers say companies using GenAI must provide access to a human agent](https://www.gartner.com/en/newsroom/press-releases/2026-08-04-gartner-survey-finds-87-percent-of-customers-say-companies-using-genai-for-customer-service-must-provide-access-to-a-human-agent0), 4 August 2026.
 - Awwwards, [Mantis](https://www.awwwards.com/mantisnyc), and Motion Design Awards, [Mantis launch reel](https://www.motiondesignawards.com/project/2324/mantis-launch-reel), checked 3 December 2026.
 - Newswire, [Locomotive crowned Awwwards Agency of the Year for the 7th year in a row](https://www.newswire.ca/news-releases/locomotive-crowned-awwwards-agency-of-the-year-for-the-7th-year-in-a-row-and-wins-a-second-webby-award-832281317.html), 18 September 2025.
+- GitHub: [Hallmark](https://github.com/Nutlope/hallmark), [Unslop](https://github.com/heydamir/unslop) and [Astryx](https://github.com/facebook/astryx); [21st](https://21st.dev/) and [Hairline on 21st](https://21st.dev/@lucasmarkes/library/hairline). All checked 3 December 2026.
 - More detail is in the [research notes](https://github.com/ShazMoghaddam/website-blueprint/blob/main/research/sources.md).
