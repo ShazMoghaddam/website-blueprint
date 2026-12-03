@@ -213,3 +213,107 @@ footer .wrap { padding-top: 28px; padding-bottom: 48px; color: var(--sub); font-
   .brand { font-size: 0; gap: 0; }
   .hero .wrap { padding-top: 52px; padding-bottom: 44px; }
 }
+
+/* Phone mockups of the example sites. Each is designed at a real phone width (375px) and shown
+   smaller with zoom, so text and buttons keep true proportions. Each brand has its own light and
+   dark colours, to show that dark mode is designed, not just inverted. */
+.mockups { margin: 32px 0; }
+.mockups .row { display: flex; gap: 16px; overflow-x: auto; padding: 6px 4px 14px; scroll-snap-type: x mandatory; }
+.mockups .phone { flex: none; zoom: .58; scroll-snap-align: start; border-radius: 52px; padding: 12px; background: #0b0b0f;
+  box-shadow: 0 24px 50px rgb(0 0 0 / .22), inset 0 0 0 2px #2a2a33; }
+.mockups figcaption { font-size: 14.5px; color: var(--sub); margin-top: 8px; line-height: 1.55; }
+.mockups figcaption ol { margin: 6px 0 0; padding-left: 20px; }
+.mock { --m-bg: #fff; --m-fg: #111; --m-sub: #666; --m-acc: #333; --m-on: #fff; --m-card: #f4f4f4; --m-line: #e5e5e5;
+  position: relative; width: 375px; height: 790px; overflow: hidden; border-radius: 40px; background: var(--m-bg); color: var(--m-fg);
+  font: 15px/1.4 var(--sans); display: flex; flex-direction: column; gap: 14px; padding: 0 20px 112px; }
+.mock strong { font-weight: 650; }
+.mock .m-status { display: flex; justify-content: space-between; padding: 16px 12px 0; font-size: 14px; font-weight: 600; }
+.mock .m-icons { letter-spacing: 1px; font-size: 10px; }
+.mock .m-head { display: flex; justify-content: space-between; align-items: center; }
+.mock .m-logo { font-weight: 750; font-size: 21px; letter-spacing: -.02em; display: flex; align-items: center; gap: 8px; }
+.mock .m-acct { font-size: 14px; color: var(--m-sub); }
+.mock .m-nav { display: flex; gap: 18px; font-size: 14.5px; color: var(--m-sub); border-bottom: 1px solid var(--m-line); padding-bottom: 10px; }
+.mock .m-nav .on { color: var(--m-fg); font-weight: 650; box-shadow: 0 12px 0 -9px var(--m-acc); }
+.mock .m-k { display: block; font: 600 11px var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--m-acc); }
+.mock .m-s { display: block; font-size: 13.5px; color: var(--m-sub); }
+.mock .m-card { background: var(--m-card); border-radius: 18px; padding: 14px; }
+.mock .m-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 0 16px; border-radius: 12px;
+  background: var(--m-acc); color: var(--m-on); font-weight: 650; font-size: 14.5px; white-space: nowrap; }
+.mock .m-ghost { background: transparent; color: var(--m-acc); box-shadow: inset 0 0 0 1.5px var(--m-acc); }
+.mock .m-cta { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 20px 26px; background: var(--m-bg);
+  border-top: 1px solid var(--m-line); display: flex; flex-direction: column; gap: 6px; align-items: stretch; text-align: center; }
+.mock .m-big { min-height: 54px; font-size: 17px; border-radius: 16px; }
+.mock .m-pay { font-size: 12.5px; color: var(--m-sub); }
+
+/* Still Room Yoga */
+.mock-yoga { --m-bg: #F6F3EC; --m-fg: #1E2A23; --m-sub: #5D6B62; --m-acc: #3F6B57; --m-card: #ECE7DC; --m-line: #E0DACC; }
+.mock-yoga .m-logo { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 24px; letter-spacing: 0; }
+.mock-yoga .m-hero .m-h { display: block; font-size: 30px; font-weight: 760; letter-spacing: -.03em; line-height: 1.05; }
+.mock-yoga .m-hero .m-p { display: block; color: var(--m-sub); margin-top: 6px; }
+.mock-yoga .m-now { display: flex; gap: 14px; align-items: center; }
+.mock-yoga .m-now-text strong { display: block; font-size: 17px; }
+.mock-yoga .m-row { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--m-line); }
+.mock-yoga .m-t { font: 600 15px var(--mono); width: 52px; }
+.mock-yoga .m-c { flex: 1; }
+.mock-yoga .m-pack { font-size: 13.5px; color: var(--m-sub); display: grid; gap: 6px; }
+.mock-yoga .m-bar { height: 8px; border-radius: 9px; background: var(--m-line); overflow: hidden; }
+.mock-yoga .m-bar span { display: block; height: 100%; background: var(--m-acc); border-radius: 9px; }
+
+/* Fernbrook Primary School */
+.mock-school { --m-bg: #FFFFFF; --m-fg: #14223A; --m-sub: #55627A; --m-acc: #1F3A5F; --m-card: #F1F4F9; --m-line: #E2E7EF; }
+.mock-school .m-crest { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 9px 9px 15px 15px; background: #F2B705; color: #1F3A5F; font-size: 16px; }
+.mock-school .m-logo { font-size: 19px; }
+.mock-school { gap: 12px; }
+.mock-school .m-alert { background: #FFF4CC; color: #4A3A00; border-radius: 14px; padding: 10px 14px; font-size: 14px; }
+.mock-school .m-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.mock-school .m-tile { display: flex; flex-direction: column; gap: 6px; padding: 14px; border-radius: 16px; background: var(--m-card); font-weight: 650; font-size: 15px; }
+.mock-school .m-ico { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 9px; background: var(--m-acc); color: #fff; font-size: 15px; }
+.mock-school .m-cal { display: flex; gap: 12px; align-items: center; padding: 10px; }
+.mock-school .m-cal-text strong { display: block; font-size: 15px; margin-top: 4px; }
+.mock-school .m-news strong { display: block; margin-top: 4px; }
+.mock-school .m-legal { font-size: 13px; color: var(--m-acc); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Larchmere Homes */
+.mock-estate { --m-bg: #FBFAF7; --m-fg: #1B1F1E; --m-sub: #5E6664; --m-acc: #0E5C55; --m-card: #F0EEE8; --m-line: #E4E1D8; }
+.mock-estate .m-logo { font-size: 22px; letter-spacing: .02em; text-transform: uppercase; font-weight: 800; }
+.mock-estate .m-logo em { font-style: normal; font-weight: 400; color: #B08A3E; text-transform: lowercase; letter-spacing: 0; }
+.mock-estate .m-search { display: flex; align-items: center; gap: 10px; min-height: 50px; padding: 0 16px; border-radius: 14px; background: var(--m-card); color: var(--m-sub); box-shadow: inset 0 0 0 1.5px var(--m-line); }
+.mock-estate .m-glass { font-size: 20px; color: var(--m-acc); }
+.mock-estate .m-chips { display: flex; gap: 8px; overflow: hidden; }
+.mock-estate .m-chips span { padding: 6px 12px; border-radius: 99px; box-shadow: inset 0 0 0 1.5px var(--m-line); font-size: 13.5px; white-space: nowrap; }
+.mock-estate .m-chips .on { background: var(--m-acc); color: #fff; box-shadow: none; }
+.mock-estate .m-listing { display: flex; flex-direction: column; gap: 4px; padding-bottom: 6px; }
+.mock-estate .m-photo { position: relative; display: block; border-radius: 16px; overflow: hidden; margin-bottom: 6px; }
+.mock-estate .m-photo svg { display: block; width: 100%; height: 150px; }
+.mock-estate .m-sky { fill: #CFE3EA; } .mock-estate .m-ground { fill: #9DBF8A; }
+.mock-estate .m-house path { fill: #C9805E; stroke: #8E5236; stroke-width: 2; } .mock-estate .m-win rect { fill: #F6F1E6; }
+.mock-estate .m-badge { position: absolute; top: 10px; left: 10px; background: #B08A3E; color: #fff; font: 700 11px var(--mono); letter-spacing: .1em; text-transform: uppercase; padding: 4px 8px; border-radius: 6px; }
+.mock-estate .m-price { font-size: 24px; font-weight: 800; letter-spacing: -.02em; }
+.mock-estate .m-facts { display: flex; gap: 12px; font-size: 13px; color: var(--m-sub); margin: 4px 0 8px; }
+.mock-estate .m-listing .m-btn { align-self: flex-start; }
+.mock-estate .m-peek { border-top: 1px solid var(--m-line); padding-top: 12px; }
+
+@media (prefers-color-scheme: dark) {
+  .mock-yoga { --m-bg: #121815; --m-fg: #E8EFEA; --m-sub: #9DB0A4; --m-acc: #8FC7A8; --m-on: #0F1A14; --m-card: #1B2420; --m-line: #26322C; }
+  .mock-school { --m-bg: #0E1626; --m-fg: #E7EDF7; --m-sub: #9AA8C0; --m-acc: #F2B705; --m-on: #1A1400; --m-card: #17223A; --m-line: #22304C; }
+  .mock-school .m-ico { color: #1A1400; }
+  .mock-school { gap: 12px; }
+.mock-school .m-alert { background: #3A3000; color: #FFE9A3; }
+  .mock-estate { --m-bg: #111514; --m-fg: #ECEFEE; --m-sub: #9EA8A5; --m-acc: #5CC4B8; --m-on: #06201D; --m-card: #1A201F; --m-line: #29312F; }
+  .mock-estate .m-sky { fill: #2C4650; } .mock-estate .m-ground { fill: #3E5A37; }
+  .mock-estate .m-house path { fill: #8A5A43; stroke: #5E3A29; } .mock-estate .m-win rect { fill: #F3D98B; }
+  .mock-estate .m-chips .on { color: #06201D; }
+}
+
+/* Thumb zone diagram */
+.dg .dg-left { text-anchor: start; }
+.dg .dg-phone { fill: #0b0b0f; }
+.dg .dg-cam { fill: #2a2a33; }
+.dg .dg-zone-hard { fill: color-mix(in srgb, #D6407A 22%, var(--panel)); }
+.dg .dg-zone-ok { fill: color-mix(in srgb, #E8A21B 28%, var(--panel)); }
+.dg .dg-zone-easy { fill: color-mix(in srgb, #1E9E6A 34%, var(--panel)); }
+.dg .dg-ui { fill: var(--sub); opacity: .55; }
+.dg .dg-ui-soft { fill: var(--panel); opacity: .8; }
+.dg .dg-ui-main { fill: var(--accent); }
+.dg .dg-ui-label { fill: #fff; font-weight: 650; font-size: 14px; }
+@media (prefers-color-scheme: dark) { .dg .dg-ui-label { fill: #1A0D05; } }

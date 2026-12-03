@@ -1,0 +1,38 @@
+{
+  "options": {
+    "color": "#D6407A",
+    "decimals": 1,
+    "heading": "Home pages with detectable accessibility failures",
+    "id": "accessibility-trend-light",
+    "labels": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+    ],
+    "max": 100,
+    "min": 90,
+    "notes": "2025:Best year so far",
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        97.8,
+        98.1,
+        97.4,
+        96.8,
+        96.3,
+        95.9,
+        94.8,
+        95.9
+      ]
+    ],
+    "width": 720
+  },
+  "spec": "bezel-charts/1",
+  "type": "line"
+}

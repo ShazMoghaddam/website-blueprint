@@ -1,0 +1,40 @@
+{
+  "name": "accessibility-failures",
+  "caption": "The same six failures top the list every year, and every one is cheap to avoid when it's built in.",
+  "source": "WebAIM Million 2026, 2026-03-30.",
+  "alt": "The six most common failures · share of pages, 2026: highest Low contrast text 83.9%. Low contrast text 83.9%, Missing image alt text 53.1%, Missing form input labels 51.0%, Empty links 46.3%, Empty buttons 30.6%, Missing page language 13.5%",
+  "width": 720,
+  "height": 246,
+  "table": {
+    "columns": [
+      "Failure",
+      "Share of pages"
+    ],
+    "rows": [
+      [
+        "Low contrast text",
+        "83.9%"
+      ],
+      [
+        "Missing image alt text",
+        "53.1%"
+      ],
+      [
+        "Missing form input labels",
+        "51.0%"
+      ],
+      [
+        "Empty links",
+        "46.3%"
+      ],
+      [
+        "Empty buttons",
+        "30.6%"
+      ],
+      [
+        "Missing page language",
+        "13.5%"
+      ]
+    ]
+  }
+}

@@ -30,7 +30,7 @@ Documentation = "https://shazmoghaddam.github.io/website-blueprint/"
 packages = ["blueprint"]
 
 [tool.setuptools.package-data]
-blueprint = ["templates/*.html", "assets/*", "assets/fonts/*"]
+blueprint = ["templates/*.html", "assets/*", "assets/fonts/*", "assets/vendor/*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

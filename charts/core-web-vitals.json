@@ -1,0 +1,32 @@
+{
+  "name": "core-web-vitals",
+  "caption": "Core Web Vitals are Google's measures of loading, responsiveness and stability. Fewer than half of sites pass them on phones.",
+  "source": "HTTP Archive Web Almanac 2025 (Performance), 2026-01-15.",
+  "alt": "Sites with good Core Web Vitals: 2 series across 3 groups",
+  "width": 720,
+  "height": 236,
+  "table": {
+    "columns": [
+      "Year",
+      "Mobile",
+      "Desktop"
+    ],
+    "rows": [
+      [
+        "2023",
+        "36%",
+        "48%"
+      ],
+      [
+        "2024",
+        "44%",
+        "55%"
+      ],
+      [
+        "2025",
+        "48%",
+        "56%"
+      ]
+    ]
+  }
+}

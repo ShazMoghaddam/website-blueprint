@@ -4,6 +4,17 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Chapter 03: Design and user experience
+- Written: navigation in the customer's words, phone and thumb first, accessibility to WCAG 2.2 AA, the 2026 look, and speed.
+- Four charts from the research, each a different type: UK traffic by device (donut), accessibility failures 2019 to 2026 (line), the six most common failures (bars) and Core Web Vitals on phones and computers (grouped bars).
+- A diagram of where a thumb reaches on a phone.
+- Phone mockups of three example home screens, in light and dark: Still Room Yoga, Fernbrook Primary School and Larchmere Homes, a fictional estate agent used here to show listings. A live Bezel clock and calendar run inside them.
+- New research notes: how people hold phones, hidden navigation, tap target size and the Core Web Vitals thresholds.
+
+### Build
+- `{% mockups … %}` places phone mockups side by side. The Bezel tiles script (2.3.0) is served from the site and loaded only on pages that use a tile.
+- The writing checks now cover the mockups, and skip the vendored script.
+
 ### Chapters
 - **01 The common base** and **02 Modules by business type** are written: the base every site shares, who looks after what, the services it plugs into, the six modules (shop, bookings, memberships, listings, enquiries, events), how they combine for hybrids, and how to choose them.
 - The three fictional example businesses now have names: Wagtail & Co (dog care), Still Room Yoga and Fernbrook Primary School.

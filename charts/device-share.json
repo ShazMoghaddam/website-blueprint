@@ -1,0 +1,28 @@
+{
+  "name": "device-share",
+  "caption": "More than half of UK web traffic is on phones, so every page is designed for a phone first.",
+  "source": "StatCounter Global Stats, 2026-11.",
+  "alt": "UK web traffic by device · November 2026: total 100.0% across 3 parts. Mobile 52.0%, Desktop 43.6%, Tablet 4.4%",
+  "width": 360,
+  "height": 222,
+  "table": {
+    "columns": [
+      "Device",
+      "Share of page views"
+    ],
+    "rows": [
+      [
+        "Mobile",
+        "51.97%"
+      ],
+      [
+        "Desktop",
+        "43.6%"
+      ],
+      [
+        "Tablet",
+        "4.42%"
+      ]
+    ]
+  }
+}

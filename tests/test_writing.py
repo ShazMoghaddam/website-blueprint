@@ -12,6 +12,9 @@ import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
 
+# Built output, caches and other people's code (the vendored Bezel tiles script) aren't checked.
+SKIP = {".git", "docs", "vendor", ".pytest_cache", ".ruff_cache"}
+
 # Everything a reader sees, plus the code (em dashes count everywhere).
 PROSE = sorted(
     [
@@ -20,6 +23,7 @@ PROSE = sorted(
         *ROOT.glob("research/*.md"),
         *ROOT.glob("data/*.md"),
         *ROOT.glob("blueprint/templates/*.html"),
+        *ROOT.glob("mockups/*.html"),
     ]
 )
 ALL_TEXT = sorted(
@@ -27,7 +31,7 @@ ALL_TEXT = sorted(
     for p in ROOT.rglob("*")
     if p.is_file()
     and p.suffix in {".md", ".py", ".html", ".css", ".js", ".yml", ".toml", ".json", ".txt"}
-    and not {".git", "docs", ".pytest_cache", ".ruff_cache"} & set(p.relative_to(ROOT).parts)
+    and not SKIP & set(p.relative_to(ROOT).parts)
 )
 
 EM_DASH = "\u2014"  # written as a code so this file passes its own check

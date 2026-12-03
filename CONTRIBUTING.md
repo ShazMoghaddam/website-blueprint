@@ -59,6 +59,12 @@ status: draft        # draft or ready
 3. Start every `id` inside it with a short prefix of its own (`sys-`, `fab-`), because several diagrams can share a page.
 4. Place it in a chapter with `{% diagram booking-flow %}` on a line of its own. The `<title>` becomes the caption.
 
+## Adding a phone mockup
+
+1. Write it as HTML in `mockups/`, designed at a real phone width (375 pixels), using the `.mock` classes in `blueprint/assets/site.css`. Give the brand its own light and dark colours.
+2. The root element needs `role="img"`, an `aria-label` that describes the whole screen in words, and a short `data-caption`. Use plain `div` and `span` elements only, with no links or buttons, because the mockup is a picture of a screen, not a working one.
+3. Place one or more side by side with `{% mockups first-name second-name %}`. A Bezel tile (`<bezel-clock>`, `<bezel-calendar>`) inside a mockup loads the Bezel script on that page automatically.
+
 ## Adding a chart
 
 1. Put the data in `data/` with a source and date on every row (see [data/README.md](data/README.md)).
