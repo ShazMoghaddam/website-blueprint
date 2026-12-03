@@ -290,6 +290,44 @@ def passkeys(theme: str) -> tuple[bc.Chart, Table]:
     )
 
 
+def checkout_reasons(theme: str) -> tuple[bc.Chart, Table]:
+    rows = read("checkout-abandonment.csv")
+    labels = [r["reason"] for r in rows]
+    values = [float(r["share_pct"]) for r in rows]
+    # Orange for what a better checkout fixes, blue for what's down to the business itself.
+    pick = {"The business": "blue"}
+    chart = bc.bars(
+        values,
+        labels=labels,
+        horizontal=True,
+        show_values=True,
+        suffix="%",
+        color=",".join(THEMES[theme][pick.get(r["fixed_by"], "orange")] for r in rows),
+        heading="Why people give up at checkout · US shoppers",
+        theme=theme,
+        width=720,
+        id=f"checkout-reasons-{theme}",
+    )
+    table = [[r["reason"], f"{float(r['share_pct']):g}%", r["fixed_by"]] for r in rows]
+    return chart, Table(["Reason", "Share of shoppers", "Fixed by (my grouping)"], table)
+
+
+def abandonment_rate(theme: str) -> tuple[bc.Chart, Table]:
+    row = read("cart-abandonment-rate.csv")[0]
+    value = float(row["value_pct"])
+    c = THEMES[theme]
+    chart = bc.gauge(
+        value,
+        suffix="%",
+        decimals=0,
+        color=c["pink"],
+        heading="Baskets that are never bought",
+        theme=theme,
+        id=f"abandonment-rate-{theme}",
+    )
+    return chart, Table(["Measure", "Value"], [[row["measure"], f"{value:g}%"]])
+
+
 CHARTS = [
     ChartDef(
         name="modules-matrix",
@@ -373,7 +411,73 @@ CHARTS = [
         source=cited(read("passkeys.csv")),
         draw=passkeys,
     ),
+    ChartDef(
+        name="abandonment-rate",
+        caption=(
+            "Seven in ten online baskets are never bought. Some of that is people just browsing, "
+            "but much of the rest is the checkout's fault."
+        ),
+        source=cited(read("cart-abandonment-rate.csv")),
+        draw=abandonment_rate,
+    ),
+    ChartDef(
+        name="checkout-reasons",
+        caption=(
+            "Why people who were ready to buy gave up. Orange is what a better checkout fixes, "
+            "and blue is down to the business itself (my grouping). People could give more than "
+            "one reason."
+        ),
+        source=cited(read("checkout-abandonment.csv")),
+        draw=checkout_reasons,
+    ),
 ]
+
+
+# ---------------------------------------------------------------- charts inside mockups
+# These show example figures for fictional businesses, so they live here rather than in data/.
+# A mockup places one with {{chart:name}}.
+
+MOCK_FIGURES = {
+    "wagtail-bookings": ("Bookings this week", [18, 22, 21, 25, 24, 29, 31]),
+    "stillroom-revenue": ("Takings · last 8 weeks", [2.1, 2.4, 2.2, 2.6, 2.9, 2.7, 3.1, 3.4]),
+}
+
+
+def mock_spark(name: str, theme: str) -> bc.Chart:
+    heading, values = MOCK_FIGURES[name]
+    c = THEMES[theme]
+    return bc.spark(
+        values,
+        heading=heading,
+        frame="none",
+        stat="last",
+        color=c["green"] if name.startswith("wagtail") else c["purple"],
+        prefix="£" if "revenue" in name else "",
+        suffix="k" if "revenue" in name else "",
+        decimals=1 if "revenue" in name else 0,
+        theme=theme,
+        id=f"mock-{name}-{theme}",
+    )
+
+
+def mock_capacity(theme: str) -> bc.Chart:
+    c = THEMES[theme]
+    return bc.progress(
+        [14, 4],
+        labels=["Booked", "Free"],
+        heading="18:00 Vinyasa · spaces",
+        frame="none",
+        color=f"{c['purple']},{c['none']}",
+        theme=theme,
+        id=f"mock-capacity-{theme}",
+    )
+
+
+MOCK_CHARTS: dict[str, Callable[[str], bc.Chart]] = {
+    "wagtail-bookings": lambda t: mock_spark("wagtail-bookings", t),
+    "stillroom-revenue": lambda t: mock_spark("stillroom-revenue", t),
+    "stillroom-capacity": mock_capacity,
+}
 
 
 # ---------------------------------------------------------------- saving
@@ -395,6 +499,10 @@ def draw_all(out: Path = OUT) -> list[str]:
             json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
         )
         written.append(chart.name)
+    for name, draw in MOCK_CHARTS.items():
+        for theme in THEMES:
+            draw(theme).save(str(out / f"mock-{name}-{theme}.svg"), spec=True)
+        written.append(f"mock-{name}")
     return written
 
 

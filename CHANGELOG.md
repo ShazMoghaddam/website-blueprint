@@ -4,6 +4,15 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Chapter 04: The owner dashboard
+- Written: the three jobs of a dashboard, updating content and prices safely, sales, stock and orders, timetables and bookings, customers and messages, roles and permissions, guard rails, and designing it phone first.
+- Two charts from Baymard Institute: baskets never bought (gauge) and why ready buyers give up (bars, coloured by what a better checkout fixes).
+- A checkout flow diagram, in the same style as the booking flow.
+- Three owner dashboard mockups (Wagtail & Co, Still Room Yoga, Fernbrook Primary School) on one shared design system, with Bezel Charts sparklines and a progress bar inside.
+
+### Build
+- `{{chart:name}}` places a Bezel Charts chart inside a mockup, in both themes.
+
 ### Chapter 05: Modern features for 2026
 - Written: paying in one tap, booking in three taps, passkeys, being found in search and AI answers, adding AI when it helps (always with a route to a person), phone-friendly dashboards, what it takes to keep a site running, sites to learn from (Mantis, Locomotive and my own site) and a hype-or-worth-it table.
 - Four charts, each a different type: how the UK pays online (stacked bars), clicks with and without an AI summary (grouped bars), how people find local businesses (lines) and sign-ins with a passkey (rings).

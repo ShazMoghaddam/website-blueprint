@@ -1,0 +1,20 @@
+{
+  "name": "abandonment-rate",
+  "caption": "Seven in ten online baskets are never bought. Some of that is people just browsing, but much of the rest is the checkout's fault.",
+  "source": "Baymard Institute, 2026-10-28.",
+  "alt": "Baskets that are never bought: 70% on a scale of 0% to 100%",
+  "width": 360,
+  "height": 202,
+  "table": {
+    "columns": [
+      "Measure",
+      "Value"
+    ],
+    "rows": [
+      [
+        "Average cart abandonment rate (50 studies)",
+        "70.22%"
+      ]
+    ]
+  }
+}

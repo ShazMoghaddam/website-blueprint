@@ -1,0 +1,15 @@
+{
+  "options": {
+    "color": "#D6407A",
+    "decimals": 0,
+    "heading": "Baskets that are never bought",
+    "id": "abandonment-rate-light",
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      70.22
+    ]
+  },
+  "spec": "bezel-charts/1",
+  "type": "gauge"
+}

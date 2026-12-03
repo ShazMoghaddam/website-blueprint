@@ -67,3 +67,11 @@ def test_unknown_figures_stop_the_build(tmp_path):
     )
     with pytest.raises(b.BuildError, match="no diagram called no-such-thing"):
         b.build(out=tmp_path / "out", content=content)
+
+
+MOCKUPS = "\n".join(p.read_text(encoding="utf-8") for p in (ROOT / "mockups").glob("*.html"))
+
+
+@pytest.mark.parametrize("name", list(c.MOCK_CHARTS), ids=str)
+def test_every_mockup_chart_is_used(name):
+    assert f"{{{{chart:{name}}}}}" in MOCKUPS, f"mockup chart {name} isn't placed in any mockup"

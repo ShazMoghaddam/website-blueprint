@@ -217,6 +217,22 @@ def diagram_html(name: str, file: str) -> str:
     )
 
 
+MOCK_CHART = re.compile(r"\{\{chart:([a-z0-9-]+)\}\}")
+
+
+def mock_chart_html(name: str, file: str) -> str:
+    """A Bezel Charts chart inside a mockup, in both themes. The mockup describes it in words."""
+    drawings = []
+    for theme in ("light", "dark"):
+        path = CHARTS / f"mock-{name}-{theme}.svg"
+        if not path.exists():
+            raise BuildError(f"{file}: no mockup chart called {name} (in MOCK_CHARTS?)")
+        drawings.append(
+            f'<span class="theme-{theme}">{path.read_text(encoding="utf-8").strip()}</span>'
+        )
+    return f'<span class="m-chart">{"".join(drawings)}</span>'
+
+
 def mockups_html(names: list[str], file: str, root: str) -> str:
     """Phone mockups side by side, numbered, with each one's caption listed underneath.
 
@@ -229,6 +245,7 @@ def mockups_html(names: list[str], file: str, root: str) -> str:
         if not path.exists():
             raise BuildError(f"{file}: no mockup called {name} (looked for mockups/{name}.html)")
         mock = path.read_text(encoding="utf-8").strip().replace("{{root}}", root)
+        mock = MOCK_CHART.sub(lambda m: mock_chart_html(m.group(1), file), mock)
         caption = re.search(r'data-caption="([^"]+)"', mock)
         if not caption or 'role="img"' not in mock or "aria-label=" not in mock:
             raise BuildError(f"mockups/{name}.html needs role, aria-label and data-caption")
@@ -236,7 +253,7 @@ def mockups_html(names: list[str], file: str, root: str) -> str:
         captions.append(f"<li>{caption.group(1)}</li>")
     return (
         f'<figure class="mockups" id="figure-{names[0]}"><div class="row">{"".join(phones)}</div>'
-        f"<figcaption>Example home screens, left to right. The businesses are fictional."
+        f"<figcaption>Example screens, left to right. The businesses are fictional."
         f"<ol>{''.join(captions)}</ol></figcaption></figure>"
     )
 

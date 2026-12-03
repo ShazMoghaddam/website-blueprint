@@ -1,0 +1,40 @@
+{
+  "options": {
+    "color": "#E0601B,#2F7FD8,#E0601B,#E0601B,#E0601B,#E0601B,#2F7FD8,#E0601B,#2F7FD8,#E0601B",
+    "heading": "Why people give up at checkout · US shoppers",
+    "horizontal": true,
+    "id": "checkout-reasons-light",
+    "labels": [
+      "Extra costs (delivery, tax, fees)",
+      "Delivery was too slow",
+      "Didn't trust the site with card details",
+      "The site wanted an account",
+      "Checkout too long or complicated",
+      "The site had errors or crashed",
+      "Returns policy wasn't good enough",
+      "Couldn't see the total cost up front",
+      "Card was declined",
+      "Not enough ways to pay"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        40,
+        20,
+        19,
+        18,
+        17,
+        17,
+        13,
+        12,
+        10,
+        9
+      ]
+    ],
+    "width": 720
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}
