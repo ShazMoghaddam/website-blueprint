@@ -1,0 +1,18 @@
+{
+  "options": {
+    "color": "#1E9E6A,#0F8FA0",
+    "heading": "Sign-ins using a passkey",
+    "id": "passkeys-light",
+    "labels": [
+      "2026",
+      "2025"
+    ],
+    "theme": "light",
+    "values": [
+      36,
+      26
+    ]
+  },
+  "spec": "bezel-charts/1",
+  "type": "ring"
+}

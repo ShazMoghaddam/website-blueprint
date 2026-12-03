@@ -20,7 +20,7 @@ A living blueprint for building modern websites for any business, big or small: 
 | 02 | [Modules by business type](content/02-modules.md) | Shop, bookings, memberships, listings, enquiries and events, and which businesses need which | ✅ Ready |
 | 03 | [Design and user experience](content/03-design-and-ux.md) | Navigation, phone and thumb first, accessibility, the 2026 look and speed, with example home screens | ✅ Ready |
 | 04 | [The owner dashboard](content/04-owner-dashboard.md) | Images, prices, stock, timetables and bookings, plus the booking and checkout flows | Being written |
-| 05 | [Modern features for 2026](content/05-modern-features.md) | One-tap payments, quick booking, smart search and chat, being found | Being written |
+| 05 | [Modern features for 2026](content/05-modern-features.md) | One-tap payments, three-tap booking, passkeys, being found, AI where it helps, what it takes to run a site, and sites to learn from | ✅ Ready |
 | 06 | [Platform or custom build](content/06-platform-or-custom.md) | When Shopify, Squarespace or a booking tool wins, and when custom does | Being written |
 | 07 | [UK essentials](content/07-uk-essentials.md) | Privacy, cookies, accessibility, consumer rules and payments. Not legal advice | Being written |
 | 08 | [From first call to launch](content/08-client-journey.md) | Discovery, design, build, sign-off, launch, handover and training | Being written |

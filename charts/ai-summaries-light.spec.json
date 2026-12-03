@@ -1,0 +1,31 @@
+{
+  "options": {
+    "color": "#2F7FD8,#D6407A",
+    "heading": "What people did next on Google · share of visits",
+    "id": "ai-summaries-light",
+    "labels": [
+      "Clicked a normal search result",
+      "Ended the browsing session"
+    ],
+    "series": [
+      "No AI summary",
+      "With an AI summary"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        15,
+        16
+      ],
+      [
+        8,
+        26
+      ]
+    ],
+    "width": 720
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

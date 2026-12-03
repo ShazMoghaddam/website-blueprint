@@ -1,0 +1,36 @@
+{
+  "options": {
+    "color": "#262D3D,#A98BFF",
+    "heading": "How people find and check local businesses",
+    "horizontal": true,
+    "id": "local-discovery-dark",
+    "labels": [
+      "Use AI tools for local recommendations",
+      "Use Google for reviews",
+      "Use Apple Maps for reviews"
+    ],
+    "max": 100,
+    "series": [
+      "2025",
+      "2026"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": "dark",
+    "values": [
+      [
+        6,
+        83,
+        14
+      ],
+      [
+        45,
+        71,
+        27
+      ]
+    ],
+    "width": 720
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

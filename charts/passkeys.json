@@ -1,0 +1,24 @@
+{
+  "name": "passkeys",
+  "caption": "Across the 12 companies in the FIDO Alliance's index, the share of sign-ins made with a passkey rose by ten points in a year. A useful direction, not a survey of everyone.",
+  "source": "FIDO Alliance Passkey Index 2026, 2026-10.",
+  "alt": "Sign-ins using a passkey: 2026 36%, 2025 26%",
+  "width": 360,
+  "height": 212,
+  "table": {
+    "columns": [
+      "Year",
+      "Sign-ins using a passkey"
+    ],
+    "rows": [
+      [
+        "2026",
+        "36%"
+      ],
+      [
+        "2025",
+        "26%"
+      ]
+    ]
+  }
+}

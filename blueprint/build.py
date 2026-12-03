@@ -112,7 +112,7 @@ def split_front_matter(text: str, file: str) -> tuple[dict, str]:
     try:
         meta = yaml.safe_load(head) or {}
     except yaml.YAMLError as e:
-        hint = "put a value in double quotes if it contains a colon"
+        hint = "put a value in double quotes if it contains a colon or starts with ** or a quote"
         raise BuildError(f"{file}: the header isn't valid ({hint})\n{e}") from None
     missing = [k for k in REQUIRED_FIELDS if not meta.get(k)]
     if missing:
@@ -266,7 +266,8 @@ def chart_html(name: str, file: str) -> str:
         for r in table["rows"]
     )
     return (
-        f'<figure class="figure chart" id="figure-{name}"><div class="scroll">{drawings}</div>'
+        f'<figure class="figure chart" id="figure-{name}">'
+        f'<div class="scroll" style="--w: {meta["width"]}px">{drawings}</div>'
         f'<figcaption>{esc(meta["caption"])} <span class="source">Source: '
         f"{esc(meta['source'])}</span></figcaption>"
         f'<details class="data"><summary>Show the data</summary><div class="scroll"><table>'

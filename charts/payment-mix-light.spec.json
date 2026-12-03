@@ -1,0 +1,52 @@
+{
+  "options": {
+    "color": "#E0601B,#2F7FD8,#0F8FA0,#7A4FD6,#1E9E6A,#E4E1D8",
+    "heading": "How the UK pays online · share of spending",
+    "horizontal": true,
+    "id": "payment-mix-light",
+    "labels": [
+      "2025",
+      "2030 forecast"
+    ],
+    "series": [
+      "Digital wallets",
+      "Credit cards",
+      "Debit cards",
+      "Buy now pay later",
+      "Pay by bank",
+      "Other"
+    ],
+    "stacked": true,
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        40,
+        50
+      ],
+      [
+        23,
+        18
+      ],
+      [
+        22,
+        17
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "width": 720
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

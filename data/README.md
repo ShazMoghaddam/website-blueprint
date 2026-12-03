@@ -28,6 +28,7 @@ The figures behind the charts. One CSV per chart, one row per value. The finding
 | `core-web-vitals.csv` | Share of sites with good Core Web Vitals | Global, 2023 to 2025 |
 | `cms-share.csv` | Share of websites by platform | Global, Dec 2026 |
 | `search-ai-summaries.csv` | What people did next on Google, with and without an AI summary | US, March 2025 |
+| `passkeys.csv` | Share of sign-ins made with a passkey, across the companies in the FIDO Alliance's index | 12 companies, 2025 and 2026 |
 | `local-discovery.csv` | How people find and check local businesses | US, 2025 and 2026 |
 
 ## Notes

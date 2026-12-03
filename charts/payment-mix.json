@@ -1,0 +1,47 @@
+{
+  "name": "payment-mix",
+  "caption": "Digital wallets such as Apple Pay and Google Pay already take the biggest share of UK online spending, and are forecast to reach half of it by 2030. The shares are rounded, so each bar adds up to 101%.",
+  "source": "Worldpay Global Payments Report 2026 (via Retail Times), 2026-10-19.",
+  "alt": "How the UK pays online · share of spending: 6 series stacked across 2 groups",
+  "width": 720,
+  "height": 150,
+  "table": {
+    "columns": [
+      "Method",
+      "2025",
+      "2030 forecast"
+    ],
+    "rows": [
+      [
+        "Digital wallets",
+        "40%",
+        "50%"
+      ],
+      [
+        "Credit cards",
+        "23%",
+        "18%"
+      ],
+      [
+        "Debit cards",
+        "22%",
+        "17%"
+      ],
+      [
+        "Buy now pay later",
+        "8%",
+        "9%"
+      ],
+      [
+        "Pay by bank",
+        "6%",
+        "5%"
+      ],
+      [
+        "Other",
+        "2%",
+        "2%"
+      ]
+    ]
+  }
+}

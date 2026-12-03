@@ -1,0 +1,27 @@
+{
+  "name": "ai-summaries",
+  "caption": "When Google showed an AI summary, people clicked a normal result about half as often, and ended their search more often. US adults, March 2025.",
+  "source": "Pew Research Center, 2025-07-22.",
+  "alt": "What people did next on Google · share of visits: 2 series across 2 groups",
+  "width": 720,
+  "height": 236,
+  "table": {
+    "columns": [
+      "Next action",
+      "No AI summary",
+      "With an AI summary"
+    ],
+    "rows": [
+      [
+        "Clicked a normal search result",
+        "15%",
+        "8%"
+      ],
+      [
+        "Ended the browsing session",
+        "16%",
+        "26%"
+      ]
+    ]
+  }
+}
