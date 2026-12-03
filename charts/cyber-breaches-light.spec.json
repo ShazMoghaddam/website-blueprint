@@ -1,0 +1,29 @@
+{
+  "options": {
+    "color": "#E0601B,#0F8FA0,#2F7FD8,#7A4FD6,#D6407A",
+    "heading": "UK businesses hit by a breach or attack in a year",
+    "id": "cyber-breaches-light",
+    "labels": [
+      "All",
+      "Micro",
+      "Small",
+      "Medium",
+      "Large"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        43,
+        42,
+        46,
+        65,
+        69
+      ]
+    ],
+    "width": 720
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

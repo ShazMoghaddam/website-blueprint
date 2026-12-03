@@ -416,6 +416,49 @@ def build_options(theme: str) -> tuple[bc.Chart, Table]:
     return chart, Table(["Route", *criteria], [[o, *g] for o, g in zip(options, grid, strict=True)])
 
 
+def cyber_breaches(theme: str) -> tuple[bc.Chart, Table]:
+    rows = read("uk-cyber-breaches.csv")
+    labels = [r["business_size"] for r in rows]
+    values = [float(r["share_pct"]) for r in rows]
+    chart = bc.bars(
+        values,
+        labels=labels,
+        show_values=True,
+        suffix="%",
+        color=colours(theme, "orange", "teal", "blue", "purple", "pink"),
+        heading="UK businesses hit by a breach or attack in a year",
+        theme=theme,
+        width=720,
+        id=f"cyber-breaches-{theme}",
+    )
+    return chart, Table(
+        ["Business size", "Share with a breach or attack"],
+        [[n, f"{v:g}%"] for n, v in zip(labels, values, strict=True)],
+    )
+
+
+def cyber_controls(theme: str) -> tuple[bc.Chart, Table]:
+    rows = read("uk-cyber-controls.csv")
+    labels = [r["control"] for r in rows]
+    values = [float(r["share_pct"]) for r in rows]
+    # Green for what a well-built site and dashboard cover, blue for the business's own habits.
+    pick = {"The website": "green", "The business": "blue"}
+    chart = bc.bars(
+        values,
+        labels=labels,
+        horizontal=True,
+        show_values=True,
+        suffix="%",
+        color=",".join(THEMES[theme][pick[r["covered_by"]]] for r in rows),
+        heading="UK businesses with each basic security control",
+        theme=theme,
+        width=720,
+        id=f"cyber-controls-{theme}",
+    )
+    table = [[r["control"], f"{float(r['share_pct']):g}%", r["covered_by"]] for r in rows]
+    return chart, Table(["Control", "Share of businesses", "Covered by (my grouping)"], table)
+
+
 CHARTS = [
     ChartDef(
         name="modules-matrix",
@@ -549,6 +592,27 @@ CHARTS = [
         ),
         source="My estimate, December 2026, from building and planning sites like these.",
         draw=build_options,
+    ),
+    ChartDef(
+        name="cyber-breaches",
+        caption=(
+            "Four in ten UK businesses found a cyber breach or attack in the past year, most "
+            "often a phishing email. Micro is under 10 staff, small 10 to 49, medium 50 to 249 "
+            "and large 250 or more. Bigger businesses find more, partly because they look "
+            "harder. Only breaches that businesses spotted and reported are counted."
+        ),
+        source=cited(read("uk-cyber-breaches.csv")),
+        draw=cyber_breaches,
+    ),
+    ChartDef(
+        name="cyber-controls",
+        caption=(
+            "Most businesses have the basics, but fewer than half use two-factor sign-in. Green "
+            "is what a well-built site and dashboard take care of, and blue is down to the "
+            "business itself (my grouping)."
+        ),
+        source=cited(read("uk-cyber-controls.csv")),
+        draw=cyber_controls,
     ),
 ]
 

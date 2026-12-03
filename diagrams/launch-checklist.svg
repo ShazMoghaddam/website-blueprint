@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 452" class="dg" role="img" aria-labelledby="lc-title lc-desc">
+  <title id="lc-title">The UK checklist before a site goes live</title>
+  <desc id="lc-desc">Six groups of checks before launch. Who you are: the business name, and for a company its registered number and registered office, plus a way to get in touch including an email address. Privacy: a plain privacy notice, the ICO data protection fee paid unless exempt, only the data that's needed, and a way to handle requests to see or delete data. Cookies and email: no consent banner unless the site uses cookies that need it, and marketing emails only with consent or to existing customers who were offered an opt-out. Selling: the full price up front, clear terms, cancellation rights and delivery and returns, and a reviews policy. Accessibility: built and checked to WCAG 2.2 AA, with keyboard, screen reader and phone tests. Security: HTTPS everywhere, card details taken only by the payment provider, two-factor sign-in or passkeys for the dashboard, and backups and updates running. Schools also need the information they must publish by law and an accessibility statement covering their online services, such as forms.</desc>
+
+  <g class="dg-box">
+    <rect x="0" y="0" width="244" height="190" rx="16"/>
+    <rect x="258" y="0" width="244" height="190" rx="16"/>
+    <rect x="516" y="0" width="244" height="190" rx="16"/>
+    <rect x="0" y="204" width="244" height="190" rx="16"/>
+    <rect x="258" y="204" width="244" height="190" rx="16"/>
+    <rect x="516" y="204" width="244" height="190" rx="16"/>
+  </g>
+
+  <g>
+    <text class="dg-k dg-left" x="18" y="30">01 · WHO YOU ARE</text>
+    <text class="dg-s dg-left" x="18" y="62">✓ Business name</text>
+    <text class="dg-s dg-left" x="18" y="88">✓ Company number and</text>
+    <text class="dg-s dg-left" x="36" y="106">registered office</text>
+    <text class="dg-s dg-left" x="18" y="132">✓ Contact details,</text>
+    <text class="dg-s dg-left" x="36" y="150">including an email</text>
+
+    <text class="dg-k dg-left" x="276" y="30">02 · PRIVACY</text>
+    <text class="dg-s dg-left" x="276" y="62">✓ A plain privacy notice</text>
+    <text class="dg-s dg-left" x="276" y="88">✓ ICO fee paid, unless exempt</text>
+    <text class="dg-s dg-left" x="276" y="114">✓ Only the data that's needed</text>
+    <text class="dg-s dg-left" x="276" y="140">✓ Data requests handled</text>
+    <text class="dg-s dg-left" x="294" y="158">in the dashboard</text>
+
+    <text class="dg-k dg-left" x="534" y="30">03 · COOKIES AND EMAIL</text>
+    <text class="dg-s dg-left" x="534" y="62">✓ No banner unless a cookie</text>
+    <text class="dg-s dg-left" x="552" y="80">really needs consent</text>
+    <text class="dg-s dg-left" x="534" y="106">✓ Marketing emails only with</text>
+    <text class="dg-s dg-left" x="552" y="124">consent, or to customers</text>
+    <text class="dg-s dg-left" x="552" y="142">offered an opt-out</text>
+
+    <text class="dg-k dg-left" x="18" y="234">04 · SELLING</text>
+    <text class="dg-s dg-left" x="18" y="266">✓ The full price up front</text>
+    <text class="dg-s dg-left" x="18" y="292">✓ Terms, cancellation rights,</text>
+    <text class="dg-s dg-left" x="36" y="310">delivery and returns</text>
+    <text class="dg-s dg-left" x="18" y="336">✓ A reviews policy</text>
+
+    <text class="dg-k dg-left" x="276" y="234">05 · ACCESSIBILITY</text>
+    <text class="dg-s dg-left" x="276" y="266">✓ Built to WCAG 2.2 AA</text>
+    <text class="dg-s dg-left" x="276" y="292">✓ Tested with a keyboard,</text>
+    <text class="dg-s dg-left" x="294" y="310">a screen reader and a phone</text>
+    <text class="dg-s dg-left" x="276" y="336">✓ Every image described</text>
+
+    <text class="dg-k dg-left" x="534" y="234">06 · SECURITY</text>
+    <text class="dg-s dg-left" x="534" y="266">✓ HTTPS everywhere</text>
+    <text class="dg-s dg-left" x="534" y="292">✓ Cards taken only by the</text>
+    <text class="dg-s dg-left" x="552" y="310">payment provider</text>
+    <text class="dg-s dg-left" x="534" y="336">✓ Passkeys or two-factor</text>
+    <text class="dg-s dg-left" x="552" y="354">sign-in for the dashboard</text>
+    <text class="dg-s dg-left" x="534" y="380">✓ Backups and updates running</text>
+  </g>
+
+  <g class="dg-note">
+    <rect x="0" y="408" width="760" height="44" rx="14"/>
+    <text class="dg-left" x="18" y="435"><tspan font-weight="650">Schools also:</tspan> the information they must publish, and an accessibility statement for their online services.</text>
+  </g>
+</svg>

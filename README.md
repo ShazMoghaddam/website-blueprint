@@ -22,7 +22,7 @@ A living blueprint for building modern websites for any business, big or small: 
 | 04 | [The owner dashboard](content/04-owner-dashboard.md) | Content, prices, stock, orders, timetables, customers and roles, a checkout that keeps buyers, and dashboards designed for a phone | ✅ Ready |
 | 05 | [Modern features for 2026](content/05-modern-features.md) | One-tap payments, three-tap booking, passkeys, being found, AI where it helps, what it takes to run a site, and sites to learn from | ✅ Ready |
 | 06 | [Platform or custom build](content/06-platform-or-custom.md) | When Shopify, Squarespace or a booking tool wins, and when custom does | Ready |
-| 07 | [UK essentials](content/07-uk-essentials.md) | Privacy, cookies, accessibility, consumer rules and payments. Not legal advice | Being written |
+| 07 | [UK essentials](content/07-uk-essentials.md) | Privacy, cookies, accessibility, consumer rules and payments. Not legal advice | Ready |
 | 08 | [From first call to launch](content/08-client-journey.md) | Discovery, design, build, sign-off, launch, handover and training | Being written |
 | 09 | [Care and maintenance](content/09-care-and-maintenance.md) | Updates, backups, monitoring, support and change requests | Being written |
 | 10 | [How to talk about it](content/10-pitch.md) | The outcome-first pitch, with lines for each type of business | Being written |
