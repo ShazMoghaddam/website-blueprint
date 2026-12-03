@@ -9,7 +9,7 @@ What I found when researching the blueprint in December 2026, in my own words, w
 - **Vendor research:** surveys by companies that sell the thing being measured (booking software, website builders) are marked as such. They're useful for direction, but I don't lean on their exact numbers.
 - **My take:** the "What this means" lines at the end of each section are my judgement, not the source's.
 
-**Contents:** [Design in 2026](#1-design-in-2026) · [Phones first](#2-phones-first) · [Paying online](#3-paying-online) · [Booking online](#4-booking-online) · [Being found: search, AI and reviews](#5-being-found-search-ai-and-reviews) · [Speed](#6-speed) · [Accessibility](#7-accessibility) · [Platforms](#8-platforms) · [UK businesses and their websites](#9-uk-businesses-and-their-websites) · [UK rules](#10-uk-rules) · [Modern features](#11-modern-features-added-for-chapter-05) · [Still to research](#still-to-research)
+**Contents:** [Design in 2026](#1-design-in-2026) · [Phones first](#2-phones-first) · [Paying online](#3-paying-online) · [Booking online](#4-booking-online) · [Being found: search, AI and reviews](#5-being-found-search-ai-and-reviews) · [Speed](#6-speed) · [Accessibility](#7-accessibility) · [Platforms](#8-platforms) · [UK businesses and their websites](#9-uk-businesses-and-their-websites) · [UK rules](#10-uk-rules) · [Modern features](#11-modern-features-added-for-chapter-05) · [Checkout](#12-checkout-added-for-chapter-04) · [Still to research](#still-to-research)
 
 ---
 
@@ -117,6 +117,13 @@ What I found when researching the blueprint in December 2026, in my own words, w
 - **Studios to learn from.** Mantis is a New York experience studio working across experiential, digital and brand ([Awwwards](https://www.awwwards.com/mantisnyc), checked 3 Dec 2026). Locomotive, a small, digital-first design agency in Montreal, was named Awwwards Agency of the Year for the seventh year running in February 2025 and won a second Webby. ([Newswire](https://www.newswire.ca/news-releases/locomotive-crowned-awwwards-agency-of-the-year-for-the-7th-year-in-a-row-and-wins-a-second-webby-award-832281317.html), 18 Sep 2025)
 
 **What this means (my take):** the modern features that matter are the ones that remove effort: wallet payments, short booking flows, passkeys and answers without a phone call. AI belongs where it saves a real job, with a person always reachable. For being found, the basics (profile, reviews, clear facts, speed) beat any new file or trick.
+
+## 12. Checkout (added for chapter 04)
+
+- **Seven in ten baskets are abandoned.** Baymard Institute's average across 50 studies published from 2006 to 2025 is 70.22%. ([Baymard Institute](https://baymard.com/blog/cart-abandonment-rate), updated 28 Oct 2026)
+- **Why ready buyers give up.** Leaving aside people who were just browsing, US shoppers in Baymard's survey most often gave up because extra costs were too high (40%), delivery was too slow (20%), they didn't trust the site with their card (19%), the site wanted an account (18%), checkout was too long (17%) or the site had errors (17%). Smaller reasons included not seeing the total up front (12%) and too few ways to pay (9%). (Baymard Institute, as above)
+
+**What this means (my take):** most reasons are design problems with design fixes: show the full cost early, allow guest checkout, keep to three steps, offer wallets and test the checkout properly. Delivery speed and returns are business decisions, so I raise them with the owner rather than hide them.
 
 ---
 

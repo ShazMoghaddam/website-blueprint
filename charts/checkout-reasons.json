@@ -1,0 +1,67 @@
+{
+  "name": "checkout-reasons",
+  "caption": "Why people who were ready to buy gave up. Orange is what a better checkout fixes, and blue is down to the business itself (my grouping). People could give more than one reason.",
+  "source": "Baymard Institute, 2026-10-28.",
+  "alt": "Why people give up at checkout · US shoppers: highest Extra costs (delivery, tax, fees) 40%. Extra costs (delivery, tax, fees) 40%, Delivery was too slow 20%, Didn't trust the site with card details 19%, The site wanted an account 18%, Checkout too long or complicated 17%, The site had errors or crashed 17%, Returns policy wasn't good enough 13%, Couldn't see the total cost up front 12%, Card was declined 10%, Not enough ways to pay 9%",
+  "width": 720,
+  "height": 366,
+  "table": {
+    "columns": [
+      "Reason",
+      "Share of shoppers",
+      "Fixed by (my grouping)"
+    ],
+    "rows": [
+      [
+        "Extra costs (delivery, tax, fees)",
+        "40%",
+        "Showing costs early"
+      ],
+      [
+        "Delivery was too slow",
+        "20%",
+        "The business"
+      ],
+      [
+        "Didn't trust the site with card details",
+        "19%",
+        "A better checkout"
+      ],
+      [
+        "The site wanted an account",
+        "18%",
+        "A better checkout"
+      ],
+      [
+        "Checkout too long or complicated",
+        "17%",
+        "A better checkout"
+      ],
+      [
+        "The site had errors or crashed",
+        "17%",
+        "A better checkout"
+      ],
+      [
+        "Returns policy wasn't good enough",
+        "13%",
+        "The business"
+      ],
+      [
+        "Couldn't see the total cost up front",
+        "12%",
+        "A better checkout"
+      ],
+      [
+        "Card was declined",
+        "10%",
+        "The business"
+      ],
+      [
+        "Not enough ways to pay",
+        "9%",
+        "A better checkout"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "options": {
+    "color": "#1E9E6A",
+    "decimals": 0,
+    "frame": "none",
+    "heading": "Bookings this week",
+    "id": "mock-wagtail-bookings-light",
+    "prefix": "",
+    "stat": "last",
+    "suffix": "",
+    "theme": "light",
+    "values": [
+      18,
+      22,
+      21,
+      25,
+      24,
+      29,
+      31
+    ]
+  },
+  "spec": "bezel-charts/1",
+  "type": "spark"
+}

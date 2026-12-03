@@ -19,6 +19,8 @@ The figures behind the charts. One CSV per chart, one row per value. The finding
 | File | What it shows | Scope |
 |---|---|---|
 | `business-modules.csv` | Which modules each business type needs: core, optional or not needed. **My estimate** | 8 business types, Dec 2026 |
+| `cart-abandonment-rate.csv` | Average share of online baskets never bought | 50 studies, 2006 to 2025 |
+| `checkout-abandonment.csv` | Why shoppers who were ready to buy gave up at checkout. `fixed_by` is my grouping | US, Baymard 2026 |
 | `uk-device-share.csv` | Share of web page views by device | UK, Nov 2026 |
 | `uk-online-payment-mix.csv` | Share of online spending by payment method, 2025 and 2030 forecast | UK |
 | `uk-business-websites.csv` | Share of businesses with a website, by size | UK, 2023-24 and 2025-26 |

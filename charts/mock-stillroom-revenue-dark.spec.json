@@ -1,0 +1,25 @@
+{
+  "options": {
+    "color": "#A98BFF",
+    "decimals": 1,
+    "frame": "none",
+    "heading": "Takings · last 8 weeks",
+    "id": "mock-stillroom-revenue-dark",
+    "prefix": "£",
+    "stat": "last",
+    "suffix": "k",
+    "theme": "dark",
+    "values": [
+      2.1,
+      2.4,
+      2.2,
+      2.6,
+      2.9,
+      2.7,
+      3.1,
+      3.4
+    ]
+  },
+  "spec": "bezel-charts/1",
+  "type": "spark"
+}

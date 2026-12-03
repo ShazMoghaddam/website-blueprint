@@ -1,0 +1,19 @@
+{
+  "options": {
+    "color": "#A98BFF,#262D3D",
+    "frame": "none",
+    "heading": "18:00 Vinyasa · spaces",
+    "id": "mock-capacity-dark",
+    "labels": [
+      "Booked",
+      "Free"
+    ],
+    "theme": "dark",
+    "values": [
+      14,
+      4
+    ]
+  },
+  "spec": "bezel-charts/1",
+  "type": "progress"
+}
