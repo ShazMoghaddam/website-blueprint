@@ -4,7 +4,11 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Chapter 05
+- New section, *Where I find ideas*: Hallmark, Unslop, Astryx, 21st and Hairline, with one line on what each is good for and how to borrow ideas responsibly (licences, credit, rebuilding in the site's own style, no heavy libraries for one effect). Research notes section 16.
+
 ### Design
+- The README banner and social preview now match the site: "Blueprint" in the italic display serif, and the two-tone stripe in the footer's violet and tangerine.
 - More colour and punch: every chapter has its own colour, shown on its number, its *In short* box, its section headings, its menu entry and its card on the home page. A strip of all eleven colours runs under the home page header.
 - A mismatched type pairing: each title now ends in Playfair Display italic, against Inter for everything else. The font is served from the repo, like the others.
 - Chapter numbers drawn in my KNOK digits, on chapter pages and the home page cards (`blueprint/knok.py`).

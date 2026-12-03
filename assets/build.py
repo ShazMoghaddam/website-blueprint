@@ -1,6 +1,7 @@
 """Build the README banner and the GitHub social preview.
 
-Usage (from the repo root, needs rsvg-convert, e.g. `brew install librsvg`, and the Inter font):
+Usage (from the repo root, needs rsvg-convert, e.g. `brew install librsvg`, and the
+Inter and Playfair Display fonts installed):
 
     python assets/build.py
 

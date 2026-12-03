@@ -13,15 +13,15 @@ FINE = "#102846"
 WHITE = "#F4F6FA"
 SUB = "#A9B6CC"
 ACCENT = "#FF9A62"
-# The two-tone signature, as on shazmoghaddam.github.io in light mode.
-SIG_A, SIG_B = "#9929EA", "#009990"
+# The two-tone signature, in this site's footer colours (light mode): violet and tangerine.
+SIG_A, SIG_B = "#5B2BFF", "#FF6B35"
 
 SANS = "Inter, system-ui, sans-serif"
 MONO = "JetBrains Mono, DejaVu Sans Mono, ui-monospace, monospace"
 SERIF = "Georgia, Times New Roman, serif"
+DISPLAY = "Playfair Display, Georgia, serif"  # the site's italic display serif
 
 KICKER = "DESIGN · BUILD · SELL · LOOK AFTER"
-TITLE = "Website Blueprint"
 TAGLINE = "Modern websites for any business, big or small"
 FACTS = "11 CHAPTERS · 20 CHARTS · 9 DIAGRAMS · 3 EXAMPLE BUSINESSES"
 
@@ -115,7 +115,7 @@ def phone(x: float, y: float, w: float, style: str) -> str:
         )
         s.append(
             f'<text x="{9 * u:.1f}" y="{78 * u:.1f}" font-family="{SERIF}" font-style="italic" '
-            f'font-size="{28 * u:.1f}" fill="#22152E">Breathe.</text>'
+            f'font-size="{23 * u:.1f}" fill="#22152E">Breathe.</text>'
         )
         for rad, op in ((30, 0.18), (22, 0.3), (14, 0.55)):
             s.append(
@@ -138,6 +138,14 @@ def text(x, y, value, size, fill, family=SANS, weight=400, spacing=0.0) -> str:
     )
 
 
+def flair(word: str) -> str:
+    """A word in the italic display serif and the accent colour, as on the site's titles."""
+    return (
+        f'<tspan font-family="{DISPLAY}" font-style="italic" font-weight="700" '
+        f'letter-spacing="0" fill="{ACCENT}">{word}</tspan>'
+    )
+
+
 def svg(w: int, h: int, label: str, body: str) -> str:
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" '
@@ -156,7 +164,7 @@ def banner() -> str:
     w, h = 1280, 400
     body = [grid(w, h)]
     body.append(text(64, 92, KICKER, 14, ACCENT, MONO, 500, 3))
-    body.append(text(60, 178, TITLE, 76, WHITE, SANS, 800, -1.5))
+    body.append(text(60, 178, f"Website {flair('Blueprint')}", 76, WHITE, SANS, 800, -1.5))
     body.append(text(64, 226, TAGLINE, 24, SUB))
     body.append(text(64, 300, FACTS, 13, SUB, MONO, 400, 2.2))
     body.append(phone(800, 70, 140, "calm"))
@@ -172,7 +180,7 @@ def social_preview() -> str:
     body = [grid(w, h)]
     body.append(text(72, 210, KICKER, 16, ACCENT, MONO, 500, 3.2))
     body.append(text(66, 300, "Website", 92, WHITE, SANS, 800, -2))
-    body.append(text(66, 396, "Blueprint", 92, WHITE, SANS, 800, -2))
+    body.append(text(66, 396, flair("Blueprint"), 96, WHITE, SANS, 800, -2))
     body.append(text(72, 452, TAGLINE, 26, SUB))
     body.append(text(72, 520, "by Shaz Moghaddam · London", 15, SUB, MONO, 400, 2))
     body.append(phone(720, 150, 160, "calm"))
