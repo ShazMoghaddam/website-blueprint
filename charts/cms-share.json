@@ -1,10 +1,10 @@
 {
   "name": "cms-share",
-  "caption": "WordPress runs more than half of the sites that use a known platform. Shopify, Wix and Squarespace follow. Blue is open source, orange is a shop platform, purple is a website builder and grey is everything else (my grouping). A third of all sites use no platform that can be detected, which includes custom builds, so they aren't in this picture.",
+  "caption": "WordPress runs more than half of the sites that use a known platform. Shopify, Wix and Squarespace follow. Each tile is sized by its share. Blue is open source, orange is a shop platform, purple is a website builder and grey is everything else (my grouping). A third of all sites use no platform that can be detected, which includes custom builds, so they aren't in this picture.",
   "source": "W3Techs, 2026-12-02.",
-  "alt": "Sites using a known platform, by platform: highest WordPress 57.2%. WordPress 57.2%, Shopify 8.2%, Wix 6.2%, Squarespace 3.6%, Joomla 1.5%, Webflow 1.2%, Duda 1.1%, All other platforms 21.0%",
+  "alt": "Sites using a known platform, by platform: total 100.0% across 8 items in 4 groups, largest WordPress (57.2%)",
   "width": 720,
-  "height": 306,
+  "height": 396,
   "table": {
     "columns": [
       "Platform",

@@ -1,7 +1,6 @@
 {
   "options": {
     "color": "#D6407A",
-    "decimals": 0,
     "heading": "New security flaws found in WordPress and its add-ons, per year",
     "id": "wordpress-vulnerabilities-light",
     "labels": [
@@ -10,14 +9,13 @@
       "2024",
       "2025"
     ],
-    "suffix": "k",
     "theme": "light",
     "values": [
       [
-        4.528,
-        5.948,
-        7.966,
-        11.334
+        4528,
+        5948,
+        7966,
+        11334
       ]
     ],
     "width": 720

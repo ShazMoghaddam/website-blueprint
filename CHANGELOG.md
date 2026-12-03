@@ -4,6 +4,11 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Charts
+- Bezel Charts 1.15.0, up from 1.14.0, with the Redraw charts workflow pinned to match. Every chart is redrawn.
+- Chapter 06's platform chart is a treemap again: tiles sized by share and coloured by kind. 1.15.0 shows each tile's value once, where 1.14.0 repeated it as a share.
+- Chapter 09's WordPress chart is drawn from the real counts again. 1.15.0 writes the whole axis as 0, 5k, 10k, 15k, so the workaround of drawing it in thousands is gone.
+
 ### Chapter 05
 - New section, *Where I find ideas*: Hallmark, Unslop, Astryx, 21st and Hairline, with one line on what each is good for and how to borrow ideas responsibly (licences, credit, rebuilding in the site's own style, no heavy libraries for one effect). Research notes section 16.
 
