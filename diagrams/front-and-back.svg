@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" class="dg" role="img" aria-labelledby="fab-title fab-desc">
+  <title id="fab-title">Front end and back end, side by side</title>
+  <desc id="fab-desc">The front end is what people see and touch. It runs in the visitor's browser, on their phone or computer, and is made of pages and layout, the look and feel, and interactions. Examples are the menu, a product page, a booking calendar and the checkout. The back end is what happens behind the scenes. It runs on a server or cloud service and holds the business rules, the database and the files. Examples are checking a slot is free, taking a payment, sending a confirmation and updating stock. They talk in requests and answers: the front end asks whether Tuesday at 10:00 is free, and the back end answers yes, held for 10 minutes. The owner dashboard is a second front end on the same back end.</desc>
+  <defs>
+    <marker id="fab-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path class="dg-head-acc" d="M0 0 10 5 0 10z"/>
+    </marker>
+  </defs>
+
+  <!-- Front end -->
+  <g class="dg-box">
+    <rect class="dg-acc" x="0" y="0" width="300" height="400" rx="18"/>
+    <text class="dg-k" x="150" y="34">FRONT END</text>
+    <text class="dg-h dg-big" x="150" y="62">What people see and touch</text>
+    <text class="dg-s" x="150" y="86">runs in the visitor's browser</text>
+  </g>
+  <g class="dg-pill">
+    <rect x="22" y="108" width="256" height="48" rx="12"/>
+    <text class="dg-h" x="150" y="129">Pages and layout</text>
+    <text class="dg-s" x="150" y="147">HTML: the structure</text>
+    <rect x="22" y="166" width="256" height="48" rx="12"/>
+    <text class="dg-h" x="150" y="187">Look and feel</text>
+    <text class="dg-s" x="150" y="205">CSS: colour, type, spacing</text>
+    <rect x="22" y="224" width="256" height="48" rx="12"/>
+    <text class="dg-h" x="150" y="245">Interactions</text>
+    <text class="dg-s" x="150" y="263">JavaScript: menus, calendars, forms</text>
+  </g>
+  <g class="dg-eg">
+    <text x="150" y="304">FOR EXAMPLE</text>
+    <text class="dg-s" x="150" y="328">the menu · a product page</text>
+    <text class="dg-s" x="150" y="350">a booking calendar · the checkout</text>
+    <text class="dg-s" x="150" y="372">all of it designed phone first</text>
+  </g>
+
+  <!-- Back end -->
+  <g class="dg-box">
+    <rect x="460" y="0" width="300" height="400" rx="18"/>
+    <text class="dg-k" x="610" y="34">BACK END</text>
+    <text class="dg-h dg-big" x="610" y="62">What happens behind the scenes</text>
+    <text class="dg-s" x="610" y="86">runs on a server or cloud service</text>
+  </g>
+  <g class="dg-pill">
+    <rect x="482" y="108" width="256" height="48" rx="12"/>
+    <text class="dg-h" x="610" y="129">Business rules and logins</text>
+    <text class="dg-s" x="610" y="147">the API: who can do what, and when</text>
+    <rect x="482" y="166" width="256" height="48" rx="12"/>
+    <text class="dg-h" x="610" y="187">Database</text>
+    <text class="dg-s" x="610" y="205">bookings, orders, customers, stock</text>
+    <rect x="482" y="224" width="256" height="48" rx="12"/>
+    <text class="dg-h" x="610" y="245">Files and services</text>
+    <text class="dg-s" x="610" y="263">photos, payments, email and SMS</text>
+  </g>
+  <g class="dg-eg">
+    <text x="610" y="304">FOR EXAMPLE</text>
+    <text class="dg-s" x="610" y="328">is 10:00 still free? · take the payment</text>
+    <text class="dg-s" x="610" y="350">send the confirmation · update stock</text>
+    <text class="dg-s" x="610" y="372">never shown, always checked</text>
+  </g>
+
+  <!-- The conversation -->
+  <g class="dg-talk">
+    <path class="dg-link-acc" d="M304 150 H456" marker-end="url(#fab-arrow)"/>
+    <text class="dg-s" x="380" y="128">asks</text>
+    <text class="dg-q" x="380" y="174">“Is Tue 10:00 free?”</text>
+    <path class="dg-link-acc" d="M456 250 H304" marker-end="url(#fab-arrow)"/>
+    <text class="dg-s" x="380" y="228">answers</text>
+    <text class="dg-q" x="380" y="274">“Yes, held 10 min”</text>
+  </g>
+
+  <!-- Dashboard note -->
+  <g class="dg-note">
+    <rect x="0" y="418" width="760" height="52" rx="14"/>
+    <text x="380" y="449">The owner dashboard is a second front end on the same back end: one set of data, two views.</text>
+  </g>
+</svg>

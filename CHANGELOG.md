@@ -4,6 +4,20 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Chapters
+- **01 The common base** and **02 Modules by business type** are written: the base every site shares, who looks after what, the services it plugs into, the six modules (shop, bookings, memberships, listings, enquiries, events), how they combine for hybrids, and how to choose them.
+- The three fictional example businesses now have names: Wagtail & Co (dog care), Still Room Yoga and Fernbrook Primary School.
+- Every finished chapter has the same shape: an *In short* box, then the sections, then *For the three examples*, *Questions to ask the client* and *Sources*. The build enforces it.
+
+### Visuals
+- Two hand-drawn diagrams that follow light and dark mode: how a business website fits together, and front end and back end side by side.
+- The first chart, drawn with Bezel Charts' matrix: which modules each of eight business types needs (my estimate), with a *Show the data* table.
+- `{% diagram name %}` and `{% chart name %}` place a figure with one line. `python -m blueprint.charts` draws the charts from `data/`, in both themes, with data snapshots.
+
+### Build and checks
+- Bezel Charts pinned to 1.14.0, with its own Dependabot pull request and the shared Redraw charts workflow.
+- New checks: diagrams have a title and description and unique ids, every figure is used, charts match their data, and finished chapters follow the shape.
+
 ### Research
 - `research/sources.md`: dated, sourced notes on 2026 design trends, phones, payments, booking, search and AI, reviews, speed, accessibility, platforms, UK business websites and UK rules (data protection and cookies, consumer law, accessibility, school publishing duties), each with my take on what it means for the blueprint.
 - `data/`: ten chart-ready CSVs (for example UK device share, UK online payment mix, UK business websites by size, accessibility failures 2019 to 2026, Core Web Vitals and platform share). Every row carries its source, link, published date, checked date and an estimate flag.

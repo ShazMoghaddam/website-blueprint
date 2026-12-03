@@ -1,0 +1,49 @@
+business_type,module,level,estimate,source,source_url,published,checked
+Dog care,Shop,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Dog care,Bookings,Core,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Dog care,Memberships,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Dog care,Listings,Not needed,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Dog care,Enquiries,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Dog care,Events,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Yoga or Pilates,Shop,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Yoga or Pilates,Bookings,Core,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Yoga or Pilates,Memberships,Core,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Yoga or Pilates,Listings,Not needed,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Yoga or Pilates,Enquiries,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Yoga or Pilates,Events,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Gym,Shop,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Gym,Bookings,Core,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Gym,Memberships,Core,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Gym,Listings,Not needed,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Gym,Enquiries,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Gym,Events,Not needed,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Tennis club,Shop,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Tennis club,Bookings,Core,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Tennis club,Memberships,Core,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Tennis club,Listings,Not needed,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Tennis club,Enquiries,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Tennis club,Events,Core,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+School,Shop,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+School,Bookings,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+School,Memberships,Not needed,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+School,Listings,Not needed,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+School,Enquiries,Core,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+School,Events,Core,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Café or restaurant,Shop,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Café or restaurant,Bookings,Core,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Café or restaurant,Memberships,Not needed,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Café or restaurant,Listings,Not needed,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Café or restaurant,Enquiries,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Café or restaurant,Events,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Clothing shop,Shop,Core,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Clothing shop,Bookings,Not needed,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Clothing shop,Memberships,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Clothing shop,Listings,Not needed,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Clothing shop,Enquiries,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Clothing shop,Events,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Estate agent,Shop,Not needed,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Estate agent,Bookings,Optional,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Estate agent,Memberships,Not needed,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Estate agent,Listings,Core,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Estate agent,Enquiries,Core,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03
+Estate agent,Events,Not needed,yes,Shaz Moghaddam (my estimate),https://github.com/ShazMoghaddam/website-blueprint/blob/main/content/02-modules.md,2026-12-03,2026-12-03

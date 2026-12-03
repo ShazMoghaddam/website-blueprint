@@ -39,19 +39,360 @@
 <details class="menu" open>
 <summary>Chapters</summary>
 <nav aria-label="Chapters">
-<ol><li class="here"><a href="../the-common-base/" aria-current="page"><span class="n">01</span><span class="t">The common base</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a><ol class="sub"><li><a href="#what-this-chapter-will-cover">What this chapter will cover</a></li></ol></li><li><a href="../modules/"><span class="n">02</span><span class="t">Modules by business type</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a></li><li><a href="../design-and-ux/"><span class="n">03</span><span class="t">Design and user experience</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a></li><li><a href="../owner-dashboard/"><span class="n">04</span><span class="t">The owner dashboard</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a></li><li><a href="../modern-features/"><span class="n">05</span><span class="t">Modern features for 2026</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a></li><li><a href="../platform-or-custom/"><span class="n">06</span><span class="t">Platform or custom build</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a></li><li><a href="../uk-essentials/"><span class="n">07</span><span class="t">UK essentials</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a></li><li><a href="../client-journey/"><span class="n">08</span><span class="t">From first call to launch</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a></li><li><a href="../care-and-maintenance/"><span class="n">09</span><span class="t">Care and maintenance</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a></li><li><a href="../pitch/"><span class="n">10</span><span class="t">How to talk about it</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a></li><li><a href="../glossary/"><span class="n">11</span><span class="t">Plain-English glossary</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a></li></ol>
+<ol><li class="here"><a href="../the-common-base/" aria-current="page"><span class="n">01</span><span class="t">The common base</span></a><ol class="sub"><li><a href="#one-base-many-businesses">One base, many businesses</a></li><li><a href="#what-visitors-see-the-customer-website">What visitors see: the customer website</a></li><li><a href="#what-the-owner-uses-the-dashboard">What the owner uses: the dashboard</a></li><li><a href="#behind-the-scenes-the-back-end-and-api">Behind the scenes: the back end and API</a></li><li><a href="#where-the-data-lives-the-database-and-file-storage">Where the data lives: the database and file storage</a></li><li><a href="#services-it-plugs-into">Services it plugs into</a></li><li><a href="#who-looks-after-what">Who looks after what</a></li><li><a href="#for-the-three-examples">For the three examples</a></li><li><a href="#questions-to-ask-the-client">Questions to ask the client</a></li><li><a href="#sources">Sources</a></li></ol></li><li><a href="../modules/"><span class="n">02</span><span class="t">Modules by business type</span></a></li><li><a href="../design-and-ux/"><span class="n">03</span><span class="t">Design and user experience</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a></li><li><a href="../owner-dashboard/"><span class="n">04</span><span class="t">The owner dashboard</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a></li><li><a href="../modern-features/"><span class="n">05</span><span class="t">Modern features for 2026</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a></li><li><a href="../platform-or-custom/"><span class="n">06</span><span class="t">Platform or custom build</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a></li><li><a href="../uk-essentials/"><span class="n">07</span><span class="t">UK essentials</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a></li><li><a href="../client-journey/"><span class="n">08</span><span class="t">From first call to launch</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a></li><li><a href="../care-and-maintenance/"><span class="n">09</span><span class="t">Care and maintenance</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a></li><li><a href="../pitch/"><span class="n">10</span><span class="t">How to talk about it</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a></li><li><a href="../glossary/"><span class="n">11</span><span class="t">Plain-English glossary</span> <span class="vh">(being written)</span><span class="dot" aria-hidden="true"></span></a></li></ol>
 </nav>
 </details>
 <main id="content">
-<p class="kicker">Chapter 01</p><h1>The common base</h1><p class="summary">The shared foundation every business website is built on: the customer site, the owner dashboard, the back end, the database and the services it connects to.</p><p class="notice"><strong>Being written.</strong> This chapter is an outline for now. The full chapter is on its way.</p><div class="prose"><h2 id="what-this-chapter-will-cover">What this chapter will cover</h2>
+<p class="kicker">Chapter 01</p><h1>The common base</h1><p class="summary">The shared foundation every business website is built on: the customer site, the owner dashboard, the back end, the database and the services it connects to.</p><aside class="in-short" aria-label="In short"><p class="label">In short</p><ul><li>Every business website does the same four jobs. It shows what's on offer, takes something in (a booking, an order or a question), lets the owner change things, and remembers it all.</li><li>So I build the same <strong>base</strong> every time and add <strong>modules</strong> on top for each business. The base is proven, quicker to deliver and cheaper to look after.</li><li>The base has five parts. The <strong>customer website</strong> and the <strong>owner dashboard</strong> are what people see. The <strong>back end</strong>, the <strong>database</strong> and the <strong>connected services</strong> make it work.</li><li>The owner runs day-to-day changes from the dashboard without calling me. I look after everything underneath.</li></ul></aside><div class="prose"><h2 id="one-base-many-businesses">One base, many businesses</h2>
+<p>A dog walker, a yoga studio and a primary school look nothing alike, but their websites do the same four jobs:</p>
+<ol>
+<li><strong>Show</strong> what's on offer, clearly, on a phone.</li>
+<li><strong>Take something in:</strong> a booking, an order, a payment or a question.</li>
+<li><strong>Let the owner change things:</strong> prices, photos, the timetable, opening hours.</li>
+<li><strong>Remember it all:</strong> customers, bookings, orders and messages, kept safe.</li>
+</ol>
+<p>Because those jobs never change, I don't start from a blank page. Every site gets the same tested base, and each business adds the <a href="../modules/">modules</a> it needs on top: a shop, bookings, memberships and so on. For the client, that means a faster build, fewer surprises and a site that's easy to extend later.</p>
+<figure class="figure diagram" id="figure-system-map"><div class="scroll"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" class="dg" role="img" aria-labelledby="sys-title sys-desc">
+  <title id="sys-title">How a business website fits together</title>
+  <desc id="sys-desc">Two groups of people use the system: customers and the owner with their staff. Customers use the customer website and the owner uses the owner dashboard. Both talk to one back end, which applies the business rules and reads and writes the database and file storage. The back end also connects to outside services: payments, email and text messages, calendars and maps, and search and reviews. A booking follows the highlighted path from the customer, through the website and the back end, into the database.</desc>
+  <defs>
+    <marker id="sys-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="dg-head" d="M0 0 10 5 0 10z"/>
+    </marker>
+    <marker id="sys-arrow-acc" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="dg-head-acc" d="M0 0 10 5 0 10z"/>
+    </marker>
+  </defs>
+
+  <!-- Bands -->
+  <g class="dg-band">
+    <text x="0" y="56">PEOPLE</text>
+    <text x="0" y="166">FRONT END</text>
+    <text x="0" y="292">BACK END</text>
+    <text x="0" y="418">DATA</text>
+    <line x1="0" y1="96" x2="760" y2="96"/>
+    <line x1="0" y1="230" x2="760" y2="230"/>
+    <line x1="0" y1="350" x2="760" y2="350"/>
+  </g>
+
+  <!-- People -->
+  <g class="dg-person">
+    <rect x="110" y="28" width="200" height="48" rx="24"/>
+    <text x="210" y="57">Customers</text>
+    <rect x="360" y="28" width="200" height="48" rx="24"/>
+    <text x="460" y="57">Owner and staff</text>
+  </g>
+
+  <!-- Front end -->
+  <g class="dg-box">
+    <rect class="dg-acc" x="110" y="122" width="200" height="82" rx="14"/>
+    <text class="dg-h" x="210" y="152">Customer website</text>
+    <text class="dg-s" x="210" y="176">browse · book · buy · ask</text>
+    <rect x="360" y="122" width="200" height="82" rx="14"/>
+    <text class="dg-h" x="460" y="152">Owner dashboard</text>
+    <text class="dg-s" x="460" y="176">prices · stock · timetable</text>
+  </g>
+
+  <!-- Back end -->
+  <g class="dg-box">
+    <rect class="dg-acc" x="110" y="256" width="450" height="72" rx="14"/>
+    <text class="dg-h" x="335" y="286">Back end and API</text>
+    <text class="dg-s" x="335" y="309">the business rules: logins, prices, what's free, confirmations</text>
+  </g>
+
+  <!-- Data -->
+  <g class="dg-box">
+    <path class="dg-acc" d="M110 380 a100 12 0 0 1 200 0 v64 a100 12 0 0 1 -200 0z"/>
+    <path class="dg-rim" d="M110 380 a100 12 0 0 0 200 0"/>
+    <text class="dg-h" x="210" y="414">Database</text>
+    <text class="dg-s" x="210" y="436">bookings · orders · customers</text>
+    <rect x="360" y="376" width="200" height="76" rx="14"/>
+    <text class="dg-h" x="460" y="408">File storage</text>
+    <text class="dg-s" x="460" y="431">photos · menus · documents</text>
+  </g>
+
+  <!-- Connected services -->
+  <g class="dg-services">
+    <rect class="dg-frame" x="600" y="122" width="160" height="330" rx="16"/>
+    <text class="dg-k" x="680" y="146">CONNECTED SERVICES</text>
+    <g class="dg-pill">
+      <rect x="614" y="160" width="132" height="58" rx="12"/>
+      <text class="dg-h" x="680" y="185">Payments</text>
+      <text class="dg-s" x="680" y="204">wallets · cards</text>
+      <rect x="614" y="230" width="132" height="58" rx="12"/>
+      <text class="dg-h" x="680" y="255">Email and SMS</text>
+      <text class="dg-s" x="680" y="274">confirmations</text>
+      <rect x="614" y="300" width="132" height="58" rx="12"/>
+      <text class="dg-h" x="680" y="325">Calendars, maps</text>
+      <text class="dg-s" x="680" y="344">sync · directions</text>
+      <rect x="614" y="370" width="132" height="58" rx="12"/>
+      <text class="dg-h" x="680" y="395">Search, reviews</text>
+      <text class="dg-s" x="680" y="414">Google profile</text>
+    </g>
+  </g>
+
+  <!-- Links -->
+  <g class="dg-link">
+    <path d="M460 76 V118" marker-end="url(#sys-arrow)"/>
+    <path d="M460 204 V252" marker-end="url(#sys-arrow)" marker-start="url(#sys-arrow)"/>
+    <path d="M460 328 V372" marker-end="url(#sys-arrow)" marker-start="url(#sys-arrow)"/>
+    <path d="M560 292 H596" marker-end="url(#sys-arrow)" marker-start="url(#sys-arrow)"/>
+  </g>
+  <g class="dg-link dg-link-acc">
+    <path d="M210 76 V118" marker-end="url(#sys-arrow-acc)"/>
+    <path d="M210 204 V252" marker-end="url(#sys-arrow-acc)" marker-start="url(#sys-arrow-acc)"/>
+    <path d="M210 328 V364" marker-end="url(#sys-arrow-acc)" marker-start="url(#sys-arrow-acc)"/>
+  </g>
+
+  <!-- Key -->
+  <g class="dg-key">
+    <line class="dg-link-acc" x1="110" y1="484" x2="140" y2="484"/>
+    <text x="148" y="488">the path a booking takes</text>
+  </g>
+</svg></div><figcaption>How a business website fits together</figcaption></figure>
+<h2 id="what-visitors-see-the-customer-website">What visitors see: the customer website</h2>
+<p>This is the <strong>front end</strong>: the pages, the look and the buttons people tap. It's what most people mean by "the website".</p>
+<p>Phones come first. In November 2026, 52% of web page views in the UK were on a mobile, against 44% on desktop (<a href="https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/united-kingdom">StatCounter</a>, November 2026). So I design every page for a thumb first and a mouse second.</p>
+<p>Every customer website I build does these well:</p>
 <ul>
-<li>What visitors see: the front end</li>
-<li>What the owner uses: the dashboard</li>
-<li>What happens behind the scenes: the back end and API</li>
-<li>Where the data lives: the database</li>
-<li>Services it plugs into: payments, images, email and SMS, maps, calendars</li>
-<li>Diagram: how the whole system fits together</li>
-<li>Diagram: front end and back end, side by side</li>
+<li><strong>Answers the first questions at a glance:</strong> what you do, where, when and how much.</li>
+<li><strong>Has one main action per page,</strong> such as <em>Book a walk</em>, <em>Buy now</em> or <em>Arrange a visit</em>, always within reach.</li>
+<li><strong>Loads fast</strong> on a normal phone connection.</li>
+<li><strong>Works for everyone,</strong> including people using a keyboard, a screen reader or larger text.</li>
+</ul>
+<p><a href="../design-and-ux/">Design and user experience</a> goes into how.</p>
+<h2 id="what-the-owner-uses-the-dashboard">What the owner uses: the dashboard</h2>
+<p>The <strong>owner dashboard</strong> is a private part of the site, behind a login. The owner and their staff use it to run the business online: change a price, add a class, swap a photo, see today's bookings and answer a message.</p>
+<p>It's a second front end on the same system, so there's one set of data and nothing to copy between places. A change saved in the dashboard is live on the website straight away. Staff can have their own logins with only the access they need. <a href="../owner-dashboard/">The owner dashboard</a> covers it in detail.</p>
+<h2 id="behind-the-scenes-the-back-end-and-api">Behind the scenes: the back end and API</h2>
+<p>The <strong>back end</strong> is the part nobody sees. It holds the business rules and checks every request against them:</p>
+<ul>
+<li>Is Tuesday at 10:00 still free, and how long can we hold it while they pay?</li>
+<li>What's the price today, with any discount, shown in full before checkout?</li>
+<li>Is the item in stock?</li>
+<li>Is this person allowed to see this page or change this booking?</li>
+</ul>
+<p>The <strong>API</strong> is how the front end and the back end talk. Think of it as a counter: the website asks a question or places an order there, and the back end answers. Because both the website and the dashboard use the same counter, the rules are applied the same way every time.</p>
+<figure class="figure diagram" id="figure-front-and-back"><div class="scroll"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" class="dg" role="img" aria-labelledby="fab-title fab-desc">
+  <title id="fab-title">Front end and back end, side by side</title>
+  <desc id="fab-desc">The front end is what people see and touch. It runs in the visitor's browser, on their phone or computer, and is made of pages and layout, the look and feel, and interactions. Examples are the menu, a product page, a booking calendar and the checkout. The back end is what happens behind the scenes. It runs on a server or cloud service and holds the business rules, the database and the files. Examples are checking a slot is free, taking a payment, sending a confirmation and updating stock. They talk in requests and answers: the front end asks whether Tuesday at 10:00 is free, and the back end answers yes, held for 10 minutes. The owner dashboard is a second front end on the same back end.</desc>
+  <defs>
+    <marker id="fab-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path class="dg-head-acc" d="M0 0 10 5 0 10z"/>
+    </marker>
+  </defs>
+
+  <!-- Front end -->
+  <g class="dg-box">
+    <rect class="dg-acc" x="0" y="0" width="300" height="400" rx="18"/>
+    <text class="dg-k" x="150" y="34">FRONT END</text>
+    <text class="dg-h dg-big" x="150" y="62">What people see and touch</text>
+    <text class="dg-s" x="150" y="86">runs in the visitor's browser</text>
+  </g>
+  <g class="dg-pill">
+    <rect x="22" y="108" width="256" height="48" rx="12"/>
+    <text class="dg-h" x="150" y="129">Pages and layout</text>
+    <text class="dg-s" x="150" y="147">HTML: the structure</text>
+    <rect x="22" y="166" width="256" height="48" rx="12"/>
+    <text class="dg-h" x="150" y="187">Look and feel</text>
+    <text class="dg-s" x="150" y="205">CSS: colour, type, spacing</text>
+    <rect x="22" y="224" width="256" height="48" rx="12"/>
+    <text class="dg-h" x="150" y="245">Interactions</text>
+    <text class="dg-s" x="150" y="263">JavaScript: menus, calendars, forms</text>
+  </g>
+  <g class="dg-eg">
+    <text x="150" y="304">FOR EXAMPLE</text>
+    <text class="dg-s" x="150" y="328">the menu · a product page</text>
+    <text class="dg-s" x="150" y="350">a booking calendar · the checkout</text>
+    <text class="dg-s" x="150" y="372">all of it designed phone first</text>
+  </g>
+
+  <!-- Back end -->
+  <g class="dg-box">
+    <rect x="460" y="0" width="300" height="400" rx="18"/>
+    <text class="dg-k" x="610" y="34">BACK END</text>
+    <text class="dg-h dg-big" x="610" y="62">What happens behind the scenes</text>
+    <text class="dg-s" x="610" y="86">runs on a server or cloud service</text>
+  </g>
+  <g class="dg-pill">
+    <rect x="482" y="108" width="256" height="48" rx="12"/>
+    <text class="dg-h" x="610" y="129">Business rules and logins</text>
+    <text class="dg-s" x="610" y="147">the API: who can do what, and when</text>
+    <rect x="482" y="166" width="256" height="48" rx="12"/>
+    <text class="dg-h" x="610" y="187">Database</text>
+    <text class="dg-s" x="610" y="205">bookings, orders, customers, stock</text>
+    <rect x="482" y="224" width="256" height="48" rx="12"/>
+    <text class="dg-h" x="610" y="245">Files and services</text>
+    <text class="dg-s" x="610" y="263">photos, payments, email and SMS</text>
+  </g>
+  <g class="dg-eg">
+    <text x="610" y="304">FOR EXAMPLE</text>
+    <text class="dg-s" x="610" y="328">is 10:00 still free? · take the payment</text>
+    <text class="dg-s" x="610" y="350">send the confirmation · update stock</text>
+    <text class="dg-s" x="610" y="372">never shown, always checked</text>
+  </g>
+
+  <!-- The conversation -->
+  <g class="dg-talk">
+    <path class="dg-link-acc" d="M304 150 H456" marker-end="url(#fab-arrow)"/>
+    <text class="dg-s" x="380" y="128">asks</text>
+    <text class="dg-q" x="380" y="174">“Is Tue 10:00 free?”</text>
+    <path class="dg-link-acc" d="M456 250 H304" marker-end="url(#fab-arrow)"/>
+    <text class="dg-s" x="380" y="228">answers</text>
+    <text class="dg-q" x="380" y="274">“Yes, held 10 min”</text>
+  </g>
+
+  <!-- Dashboard note -->
+  <g class="dg-note">
+    <rect x="0" y="418" width="760" height="52" rx="14"/>
+    <text x="380" y="449">The owner dashboard is a second front end on the same back end: one set of data, two views.</text>
+  </g>
+</svg></div><figcaption>Front end and back end, side by side</figcaption></figure>
+<h2 id="where-the-data-lives-the-database-and-file-storage">Where the data lives: the database and file storage</h2>
+<p>The <strong>database</strong> is the business's memory: customers, bookings, orders, products, members and messages, each in its own table and linked together. A booking knows which customer made it, which session it's for and whether it's paid.</p>
+<p><strong>File storage</strong> holds photos, menus and documents. Images are stored once and resized automatically for each screen, which keeps pages fast.</p>
+<p>Two rules I follow from day one:</p>
+<ul>
+<li><strong>Keep only what's needed.</strong> Personal data is a responsibility under UK data protection law, so the form asks for what the business actually uses. <a href="../uk-essentials/">UK essentials</a> explains the rules.</li>
+<li><strong>Back it up and test the backups.</strong> <a href="../care-and-maintenance/">Care and maintenance</a> covers how.</li>
+</ul>
+<h2 id="services-it-plugs-into">Services it plugs into</h2>
+<p>Some jobs are done better by specialist services than by anything built from scratch. The back end connects to them, so the owner never has to juggle separate logins.</p>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>What it does</th>
+<th>Why I connect it rather than build it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Payments</strong></td>
+<td>Takes card and wallet payments, refunds and deposits</td>
+<td>Digital wallets such as Apple Pay and Google Pay already account for 40% of UK online spending (<a href="https://worldpay.com/en-GB/insights/articles/what-63000-shoppers-just-told-us-about-paying">Worldpay</a>, 2026). The provider handles card details, so the site never touches them.</td>
+</tr>
+<tr>
+<td><strong>Email and SMS</strong></td>
+<td>Confirmations, reminders and receipts</td>
+<td>Reliable delivery to inboxes is a specialist job.</td>
+</tr>
+<tr>
+<td><strong>Calendars and maps</strong></td>
+<td>Syncs bookings with the owner's calendar and shows directions</td>
+<td>Fits the tools the owner already uses.</td>
+</tr>
+<tr>
+<td><strong>Search and reviews</strong></td>
+<td>Google Business Profile, reviews and local search</td>
+<td>It's where most customers find a local business first.</td>
+</tr>
+<tr>
+<td><strong>Visitor statistics</strong></td>
+<td>Shows which pages work and where people drop off</td>
+<td>A privacy-friendly, first-party option keeps cookie banners simple.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="who-looks-after-what">Who looks after what</h2>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Customers</th>
+<th>Owner and staff</th>
+<th>Me</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Customer website</td>
+<td>Use it</td>
+<td>Change the words, photos and prices</td>
+<td>Design, build and improve it</td>
+</tr>
+<tr>
+<td>Owner dashboard</td>
+<td>Never see it</td>
+<td>Use it every day</td>
+<td>Design, build and train them on it</td>
+</tr>
+<tr>
+<td>Back end and API</td>
+<td>Never see it</td>
+<td>Set the rules (opening times, prices)</td>
+<td>Build and maintain it</td>
+</tr>
+<tr>
+<td>Database and files</td>
+<td>Their own details, through their account</td>
+<td>See and export their data</td>
+<td>Security, backups and updates</td>
+</tr>
+<tr>
+<td>Connected services</td>
+<td>Pay, get emails</td>
+<td>Own the accounts</td>
+<td>Set up and connect them</td>
+</tr>
+</tbody>
+</table>
+<p>The owner owns their data and their accounts with the payment and email services. If we ever part ways, they keep everything.</p>
+<h2 id="for-the-three-examples">For the three examples</h2>
+<p>Three fictional businesses run through the blueprint. Any resemblance to a real business is a mistake.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Wagtail &amp; Co</th>
+<th>Still Room Yoga</th>
+<th>Fernbrook Primary School</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>What it is</strong></td>
+<td>Dog walking and day care that also sells food, treats and grooming products</td>
+<td>A yoga studio with a class timetable, class packs and memberships, and a small shop</td>
+<td>A primary school for families and the local community</td>
+</tr>
+<tr>
+<td><strong>Main job of the customer site</strong></td>
+<td>Book a walk or a day-care place, and add treats to the same checkout</td>
+<td>Find a class, book it, and buy a pack or membership</td>
+<td>Find term dates and news, enquire about admissions, and pay for trips and clubs</td>
+</tr>
+<tr>
+<td><strong>Main job of the dashboard</strong></td>
+<td>See today's walks by area, manage stock</td>
+<td>Edit the timetable, see who's booked, manage packs</td>
+<td>Post news and dates, keep required information up to date, see enquiries</td>
+</tr>
+<tr>
+<td><strong>Key services</strong></td>
+<td>Payments, SMS reminders, calendar</td>
+<td>Payments, email reminders, calendar</td>
+<td>Email, payments for trips, calendar</td>
+</tr>
+</tbody>
+</table>
+<p>The base is the same for all three. What changes is the modules on top, which the <a href="../modules/">next chapter</a> works through.</p>
+<h2 id="questions-to-ask-the-client">Questions to ask the client</h2>
+<ul>
+<li>What do customers most often phone or email you about? That's what the site should answer or handle.</li>
+<li>What do you want people to <em>do</em> on the site: book, buy, enquire or visit?</li>
+<li>Who will update the site, and how comfortable are they with computers and phones?</li>
+<li>Which tools do you already use for payments, email, calendars and bookings? Which of them do you like?</li>
+<li>Do you already have a domain name, a Google Business Profile and accounts with any payment providers?</li>
+<li>What information do you collect from customers today, and what do you actually use?</li>
+<li>Who else needs access: staff, a bookkeeper, a marketing helper?</li>
+<li>What would make you say in six months' time that the site was worth it?</li>
+</ul>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>StatCounter Global Stats, <a href="https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet/united-kingdom">desktop, mobile and tablet share, United Kingdom</a>, November 2026, checked 2 December 2026.</li>
+<li>Worldpay (Global Payments), <a href="https://worldpay.com/en-GB/insights/articles/what-63000-shoppers-just-told-us-about-paying">What 63,000 shoppers just told us about paying</a>, from the Global Payments Report 2026, published 31 March 2026.</li>
+<li>More detail on both is in the <a href="https://github.com/ShazMoghaddam/website-blueprint/blob/main/research/sources.md">research notes</a>.</li>
 </ul></div><nav class="pager" aria-label="Previous and next"><a class="prev" href=".././" rel="prev"><span>Previous</span>Home</a><a class="next" href="../modules/" rel="next"><span>Next</span>02 · Modules by business type</a></nav>
 </main>
 </div>
@@ -59,7 +400,7 @@
 <div class="wrap">
 <p>Created by <strong>Shaz Moghaddam</strong> · London<br>
 <a href="https://shazmoghaddam.github.io/">Website</a> · <a href="https://www.linkedin.com/in/shazmoghaddam/">LinkedIn</a> · <a href="https://github.com/ShazMoghaddam/website-blueprint">Source on GitHub</a></p>
-<p>The example businesses are fictional. Nothing here is legal advice.</p>
+<p>Charts by <a href="https://github.com/ShazMoghaddam/bezel-charts">Bezel Charts</a>. The example businesses are fictional. Nothing here is legal advice.</p>
 </div>
 </footer>
 </body>

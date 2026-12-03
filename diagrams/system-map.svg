@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" class="dg" role="img" aria-labelledby="sys-title sys-desc">
+  <title id="sys-title">How a business website fits together</title>
+  <desc id="sys-desc">Two groups of people use the system: customers and the owner with their staff. Customers use the customer website and the owner uses the owner dashboard. Both talk to one back end, which applies the business rules and reads and writes the database and file storage. The back end also connects to outside services: payments, email and text messages, calendars and maps, and search and reviews. A booking follows the highlighted path from the customer, through the website and the back end, into the database.</desc>
+  <defs>
+    <marker id="sys-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="dg-head" d="M0 0 10 5 0 10z"/>
+    </marker>
+    <marker id="sys-arrow-acc" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path class="dg-head-acc" d="M0 0 10 5 0 10z"/>
+    </marker>
+  </defs>
+
+  <!-- Bands -->
+  <g class="dg-band">
+    <text x="0" y="56">PEOPLE</text>
+    <text x="0" y="166">FRONT END</text>
+    <text x="0" y="292">BACK END</text>
+    <text x="0" y="418">DATA</text>
+    <line x1="0" y1="96" x2="760" y2="96"/>
+    <line x1="0" y1="230" x2="760" y2="230"/>
+    <line x1="0" y1="350" x2="760" y2="350"/>
+  </g>
+
+  <!-- People -->
+  <g class="dg-person">
+    <rect x="110" y="28" width="200" height="48" rx="24"/>
+    <text x="210" y="57">Customers</text>
+    <rect x="360" y="28" width="200" height="48" rx="24"/>
+    <text x="460" y="57">Owner and staff</text>
+  </g>
+
+  <!-- Front end -->
+  <g class="dg-box">
+    <rect class="dg-acc" x="110" y="122" width="200" height="82" rx="14"/>
+    <text class="dg-h" x="210" y="152">Customer website</text>
+    <text class="dg-s" x="210" y="176">browse · book · buy · ask</text>
+    <rect x="360" y="122" width="200" height="82" rx="14"/>
+    <text class="dg-h" x="460" y="152">Owner dashboard</text>
+    <text class="dg-s" x="460" y="176">prices · stock · timetable</text>
+  </g>
+
+  <!-- Back end -->
+  <g class="dg-box">
+    <rect class="dg-acc" x="110" y="256" width="450" height="72" rx="14"/>
+    <text class="dg-h" x="335" y="286">Back end and API</text>
+    <text class="dg-s" x="335" y="309">the business rules: logins, prices, what's free, confirmations</text>
+  </g>
+
+  <!-- Data -->
+  <g class="dg-box">
+    <path class="dg-acc" d="M110 380 a100 12 0 0 1 200 0 v64 a100 12 0 0 1 -200 0z"/>
+    <path class="dg-rim" d="M110 380 a100 12 0 0 0 200 0"/>
+    <text class="dg-h" x="210" y="414">Database</text>
+    <text class="dg-s" x="210" y="436">bookings · orders · customers</text>
+    <rect x="360" y="376" width="200" height="76" rx="14"/>
+    <text class="dg-h" x="460" y="408">File storage</text>
+    <text class="dg-s" x="460" y="431">photos · menus · documents</text>
+  </g>
+
+  <!-- Connected services -->
+  <g class="dg-services">
+    <rect class="dg-frame" x="600" y="122" width="160" height="330" rx="16"/>
+    <text class="dg-k" x="680" y="146">CONNECTED SERVICES</text>
+    <g class="dg-pill">
+      <rect x="614" y="160" width="132" height="58" rx="12"/>
+      <text class="dg-h" x="680" y="185">Payments</text>
+      <text class="dg-s" x="680" y="204">wallets · cards</text>
+      <rect x="614" y="230" width="132" height="58" rx="12"/>
+      <text class="dg-h" x="680" y="255">Email and SMS</text>
+      <text class="dg-s" x="680" y="274">confirmations</text>
+      <rect x="614" y="300" width="132" height="58" rx="12"/>
+      <text class="dg-h" x="680" y="325">Calendars, maps</text>
+      <text class="dg-s" x="680" y="344">sync · directions</text>
+      <rect x="614" y="370" width="132" height="58" rx="12"/>
+      <text class="dg-h" x="680" y="395">Search, reviews</text>
+      <text class="dg-s" x="680" y="414">Google profile</text>
+    </g>
+  </g>
+
+  <!-- Links -->
+  <g class="dg-link">
+    <path d="M460 76 V118" marker-end="url(#sys-arrow)"/>
+    <path d="M460 204 V252" marker-end="url(#sys-arrow)" marker-start="url(#sys-arrow)"/>
+    <path d="M460 328 V372" marker-end="url(#sys-arrow)" marker-start="url(#sys-arrow)"/>
+    <path d="M560 292 H596" marker-end="url(#sys-arrow)" marker-start="url(#sys-arrow)"/>
+  </g>
+  <g class="dg-link dg-link-acc">
+    <path d="M210 76 V118" marker-end="url(#sys-arrow-acc)"/>
+    <path d="M210 204 V252" marker-end="url(#sys-arrow-acc)" marker-start="url(#sys-arrow-acc)"/>
+    <path d="M210 328 V364" marker-end="url(#sys-arrow-acc)" marker-start="url(#sys-arrow-acc)"/>
+  </g>
+
+  <!-- Key -->
+  <g class="dg-key">
+    <line class="dg-link-acc" x1="110" y1="484" x2="140" y2="484"/>
+    <text x="148" y="488">the path a booking takes</text>
+  </g>
+</svg>

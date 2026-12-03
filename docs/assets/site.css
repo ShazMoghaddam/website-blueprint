@@ -126,6 +126,52 @@ main h1 { font-size: clamp(34px, 5vw, 50px); line-height: 1.08; letter-spacing: 
 .prose figcaption { font-size: 14.5px; color: var(--sub); margin-top: 10px; }
 .home .prose h2:first-child { margin-top: 4px; }
 
+/* In short: the summary box at the top of every finished chapter */
+.in-short { margin: 8px 0 8px; padding: 18px 22px 8px; border-radius: var(--radius); background: var(--panel);
+  border: 1px solid var(--line); box-shadow: inset 4px 0 0 var(--accent); }
+.in-short .label { margin: 0 0 6px; font: 500 12px var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); }
+.in-short ul { margin: 0; padding-left: 20px; }
+.in-short li { margin: 0 0 10px; }
+
+/* Figures: diagrams and charts */
+.figure { margin: 32px 0; }
+.figure .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.figure svg { display: block; width: 100%; height: auto; }
+.figure figcaption { font-size: 14.5px; color: var(--sub); margin-top: 12px; line-height: 1.55; }
+.figure .source { display: block; margin-top: 4px; font: 12.5px var(--mono); }
+.chart .theme-dark { display: none; }
+@media (prefers-color-scheme: dark) { .chart .theme-light { display: none; } .chart .theme-dark { display: block; } }
+.data { margin-top: 10px; font-size: 14.5px; }
+.data summary { cursor: pointer; color: var(--accent); font-weight: 600; width: max-content; }
+.data table { margin-top: 10px; }
+
+/* Hand-drawn diagrams: blueprint lines, mono labels, orange for the path that matters */
+.chart svg { min-width: 560px; }
+.diagram svg { min-width: 640px; font-family: var(--sans); }
+.dg text { fill: var(--fg); font-size: 14px; text-anchor: middle; }
+.dg .dg-band text { fill: var(--sub); font: 600 10.5px var(--mono); letter-spacing: .14em; text-anchor: start; }
+.dg .dg-band line { stroke: var(--line); stroke-dasharray: 3 5; }
+.dg .dg-box rect, .dg .dg-box path, .dg .dg-pill rect, .dg .dg-person rect { fill: var(--panel); stroke: var(--sub); stroke-width: 1.2; }
+.dg .dg-person rect { fill: var(--bg); }
+.dg .dg-person text { font-weight: 600; }
+.dg .dg-box .dg-acc { stroke: var(--accent); stroke-width: 2; }
+.dg .dg-rim { fill: none !important; }
+.dg .dg-pill rect { fill: var(--bg); }
+.dg .dg-frame { fill: none; stroke: var(--line); stroke-width: 1.2; stroke-dasharray: 4 4; }
+.dg .dg-h { font-weight: 650; font-size: 14.5px; }
+.dg .dg-big { font-size: 17px; }
+.dg .dg-s { fill: var(--sub); font-size: 12.5px; }
+.dg .dg-k, .dg .dg-eg text:first-child { fill: var(--accent); font: 600 10.5px var(--mono); letter-spacing: .14em; }
+.dg .dg-eg .dg-s { font-size: 13px; }
+.dg .dg-q { font-weight: 600; font-size: 13.5px; }
+.dg .dg-link path, .dg .dg-key line { fill: none; stroke: var(--sub); stroke-width: 1.5; }
+.dg .dg-link-acc path, .dg path.dg-link-acc, .dg line.dg-link-acc { fill: none; stroke: var(--accent); stroke-width: 2.2; }
+.dg .dg-head { fill: var(--sub); }
+.dg .dg-head-acc { fill: var(--accent); }
+.dg .dg-key text { fill: var(--sub); font-size: 12.5px; text-anchor: start; }
+.dg .dg-note rect { fill: var(--accent-soft); stroke: none; }
+.dg .dg-note text { font-size: 14px; }
+
 /* Home: chapter cards */
 .chapters-grid h2 { font-size: 27px; letter-spacing: -0.01em; margin: 52px 0 16px; scroll-margin-top: 80px; }
 .cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
