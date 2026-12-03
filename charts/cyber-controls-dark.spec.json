@@ -1,0 +1,40 @@
+{
+  "options": {
+    "color": "#4DA3FF,#3DD39A,#3DD39A,#3DD39A,#3DD39A,#3DD39A,#4DA3FF,#3DD39A,#4DA3FF,#4DA3FF",
+    "heading": "UK businesses with each basic security control",
+    "horizontal": true,
+    "id": "cyber-controls-dark",
+    "labels": [
+      "Up-to-date malware protection",
+      "Secure cloud backups",
+      "Password rules",
+      "Network firewalls",
+      "Restricted admin rights",
+      "Two-factor sign-in",
+      "VPN for remote staff",
+      "Monitoring who does what",
+      "Formal risk assessment",
+      "Cyber Essentials certificate"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": "dark",
+    "values": [
+      [
+        81,
+        74,
+        74,
+        74,
+        73,
+        47,
+        36,
+        30,
+        30,
+        5
+      ]
+    ],
+    "width": 720
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

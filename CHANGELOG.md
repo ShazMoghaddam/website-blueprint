@@ -4,6 +4,12 @@ All notable changes to this project are listed here. The format follows [Keep a 
 
 ## [Unreleased]
 
+### Chapter 07: UK essentials
+- Written: business details on the site, privacy and the ICO fee, cookies after the 2025 Act, marketing emails and the soft opt-in, accessibility (including schools and the public sector rules), prices, cancellation rights and reviews, taking payments safely, and a checklist before launch.
+- A launch checklist diagram: six groups of checks, plus what schools need on top.
+- Two charts from the UK Cyber Security Breaches Survey 2025/2026: businesses hit by a breach or attack, by size (a colour per size), and basic security controls (horizontal bars, coloured by whether the site or the business covers them).
+- New research notes on trading disclosures, the ICO fee, marketing emails, cancellation rights, schools, school payments, card payments and cyber breaches.
+
 ### Chapter 06: Platform or custom build
 - Written: the five routes, what platforms do well, where they get in the way (app stacks, speed, design limits, leaving), what a custom build gives and asks of the owner, the middle ground of a custom front with a platform behind, and how I decide.
 - A decision flowchart: four questions, asked in order, leading to one of five routes.

@@ -1,0 +1,67 @@
+{
+  "name": "cyber-controls",
+  "caption": "Most businesses have the basics, but fewer than half use two-factor sign-in. Green is what a well-built site and dashboard take care of, and blue is down to the business itself (my grouping).",
+  "source": "DSIT and Home Office, Cyber Security Breaches Survey, 2026-04-30.",
+  "alt": "UK businesses with each basic security control: highest Up-to-date malware protection 81%. Up-to-date malware protection 81%, Secure cloud backups 74%, Password rules 74%, Network firewalls 74%, Restricted admin rights 73%, Two-factor sign-in 47%, VPN for remote staff 36%, Monitoring who does what 30%, Formal risk assessment 30%, Cyber Essentials certificate 5%",
+  "width": 720,
+  "height": 366,
+  "table": {
+    "columns": [
+      "Control",
+      "Share of businesses",
+      "Covered by (my grouping)"
+    ],
+    "rows": [
+      [
+        "Up-to-date malware protection",
+        "81%",
+        "The business"
+      ],
+      [
+        "Secure cloud backups",
+        "74%",
+        "The website"
+      ],
+      [
+        "Password rules",
+        "74%",
+        "The website"
+      ],
+      [
+        "Network firewalls",
+        "74%",
+        "The website"
+      ],
+      [
+        "Restricted admin rights",
+        "73%",
+        "The website"
+      ],
+      [
+        "Two-factor sign-in",
+        "47%",
+        "The website"
+      ],
+      [
+        "VPN for remote staff",
+        "36%",
+        "The business"
+      ],
+      [
+        "Monitoring who does what",
+        "30%",
+        "The website"
+      ],
+      [
+        "Formal risk assessment",
+        "30%",
+        "The business"
+      ],
+      [
+        "Cyber Essentials certificate",
+        "5%",
+        "The business"
+      ]
+    ]
+  }
+}

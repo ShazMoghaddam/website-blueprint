@@ -1,0 +1,36 @@
+{
+  "name": "cyber-breaches",
+  "caption": "Four in ten UK businesses found a cyber breach or attack in the past year, most often a phishing email. Micro is under 10 staff, small 10 to 49, medium 50 to 249 and large 250 or more. Bigger businesses find more, partly because they look harder. Only breaches that businesses spotted and reported are counted.",
+  "source": "DSIT and Home Office, Cyber Security Breaches Survey, 2026-04-30.",
+  "alt": "UK businesses hit by a breach or attack in a year: highest Large 69%. All 43%, Micro 42%, Small 46%, Medium 65%, Large 69%",
+  "width": 720,
+  "height": 212,
+  "table": {
+    "columns": [
+      "Business size",
+      "Share with a breach or attack"
+    ],
+    "rows": [
+      [
+        "All",
+        "43%"
+      ],
+      [
+        "Micro",
+        "42%"
+      ],
+      [
+        "Small",
+        "46%"
+      ],
+      [
+        "Medium",
+        "65%"
+      ],
+      [
+        "Large",
+        "69%"
+      ]
+    ]
+  }
+}
